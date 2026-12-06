@@ -1,0 +1,1738 @@
+{
+ "since": "2026-08-01",
+ "queries": [
+  "how malaysia is building",
+  "malaysia economy explained",
+  "why malaysia",
+  "malaysia megaprojects",
+  "how indonesia is building",
+  "indonesia economy explained",
+  "why indonesia",
+  "indonesia megaprojects",
+  "how philippines is building",
+  "philippines economy explained",
+  "why philippines",
+  "philippines megaprojects",
+  "how pakistan is building",
+  "pakistan economy explained",
+  "why pakistan",
+  "pakistan megaprojects",
+  "how nigeria is building",
+  "nigeria economy explained",
+  "why nigeria",
+  "nigeria megaprojects",
+  "how kenya is building",
+  "kenya economy explained",
+  "why kenya",
+  "kenya megaprojects",
+  "how south africa is building",
+  "south africa economy explained",
+  "why south africa",
+  "south africa megaprojects",
+  "how vietnam is building",
+  "vietnam economy explained",
+  "why vietnam",
+  "vietnam megaprojects",
+  "how bangladesh is building",
+  "bangladesh economy explained",
+  "why bangladesh",
+  "bangladesh megaprojects",
+  "how ghana is building",
+  "ghana economy explained",
+  "why ghana",
+  "ghana megaprojects",
+  "how ethiopia is building",
+  "ethiopia economy explained",
+  "why ethiopia",
+  "ethiopia megaprojects"
+ ],
+ "videos_scanned": 722,
+ "channels_scanned": 507,
+ "channels_without_join_date": 0,
+ "per_query": {
+  "how malaysia is building": {
+   "channels": 10,
+   "new_channels": 3
+  },
+  "malaysia economy explained": {
+   "channels": 10,
+   "new_channels": 0
+  },
+  "why malaysia": {
+   "channels": 32,
+   "new_channels": 7
+  },
+  "malaysia megaprojects": {
+   "channels": 8,
+   "new_channels": 1
+  },
+  "how indonesia is building": {
+   "channels": 16,
+   "new_channels": 2
+  },
+  "indonesia economy explained": {
+   "channels": 10,
+   "new_channels": 3
+  },
+  "why indonesia": {
+   "channels": 30,
+   "new_channels": 8
+  },
+  "indonesia megaprojects": {
+   "channels": 5,
+   "new_channels": 0
+  },
+  "how philippines is building": {
+   "channels": 15,
+   "new_channels": 1
+  },
+  "philippines economy explained": {
+   "channels": 9,
+   "new_channels": 0
+  },
+  "why philippines": {
+   "channels": 32,
+   "new_channels": 7
+  },
+  "philippines megaprojects": {
+   "channels": 10,
+   "new_channels": 0
+  },
+  "how pakistan is building": {
+   "channels": 29,
+   "new_channels": 2
+  },
+  "pakistan economy explained": {
+   "channels": 18,
+   "new_channels": 1
+  },
+  "why pakistan": {
+   "channels": 51,
+   "new_channels": 6
+  },
+  "pakistan megaprojects": {
+   "channels": 12,
+   "new_channels": 3
+  },
+  "how nigeria is building": {
+   "channels": 17,
+   "new_channels": 1
+  },
+  "nigeria economy explained": {
+   "channels": 2,
+   "new_channels": 0
+  },
+  "why nigeria": {
+   "channels": 17,
+   "new_channels": 2
+  },
+  "nigeria megaprojects": {
+   "channels": 1,
+   "new_channels": 0
+  },
+  "how kenya is building": {
+   "channels": 18,
+   "new_channels": 3
+  },
+  "kenya economy explained": {
+   "channels": 3,
+   "new_channels": 0
+  },
+  "why kenya": {
+   "channels": 13,
+   "new_channels": 1
+  },
+  "kenya megaprojects": {
+   "channels": 10,
+   "new_channels": 0
+  },
+  "how south africa is building": {
+   "channels": 21,
+   "new_channels": 1
+  },
+  "south africa economy explained": {
+   "channels": 9,
+   "new_channels": 0
+  },
+  "why south africa": {
+   "channels": 33,
+   "new_channels": 2
+  },
+  "south africa megaprojects": {
+   "channels": 8,
+   "new_channels": 1
+  },
+  "how vietnam is building": {
+   "channels": 9,
+   "new_channels": 0
+  },
+  "vietnam economy explained": {
+   "channels": 15,
+   "new_channels": 1
+  },
+  "why vietnam": {
+   "channels": 35,
+   "new_channels": 7
+  },
+  "vietnam megaprojects": {
+   "channels": 0,
+   "new_channels": 0
+  },
+  "how bangladesh is building": {
+   "channels": 12,
+   "new_channels": 1
+  },
+  "bangladesh economy explained": {
+   "channels": 10,
+   "new_channels": 0
+  },
+  "why bangladesh": {
+   "channels": 24,
+   "new_channels": 1
+  },
+  "bangladesh megaprojects": {
+   "channels": 3,
+   "new_channels": 0
+  },
+  "how ghana is building": {
+   "channels": 10,
+   "new_channels": 2
+  },
+  "ghana economy explained": {
+   "channels": 3,
+   "new_channels": 1
+  },
+  "why ghana": {
+   "channels": 11,
+   "new_channels": 2
+  },
+  "ghana megaprojects": {
+   "channels": 1,
+   "new_channels": 0
+  },
+  "how ethiopia is building": {
+   "channels": 14,
+   "new_channels": 1
+  },
+  "ethiopia economy explained": {
+   "channels": 3,
+   "new_channels": 0
+  },
+  "why ethiopia": {
+   "channels": 2,
+   "new_channels": 0
+  },
+  "ethiopia megaprojects": {
+   "channels": 3,
+   "new_channels": 0
+  }
+ },
+ "new_channels": [
+  {
+   "channel_id": "UCk-FXYHRDn4ZC7u3nH1ybnA",
+   "channel": "Where America Sleeps",
+   "name": "Where America Sleeps",
+   "joined": "2026-11-01",
+   "subscribers": "3.64K",
+   "video_count": 34,
+   "total_views": 4567520,
+   "country": "United States",
+   "queries": [
+    "why philippines"
+   ],
+   "hits": [
+    {
+     "video_id": "JWFZWQyF4P0",
+     "title": "Why So Many Americans REGRET Moving to the Philippines",
+     "views": 405228,
+     "minutes": 19.6,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCn4Zo4CA2QsoRzi9lBoXyqw",
+   "channel": "Mitos Sandekala",
+   "name": "Mitos Sandekala",
+   "joined": "2026-11-10",
+   "subscribers": "14.6K",
+   "video_count": 45,
+   "total_views": 4285303,
+   "country": "Indonesia",
+   "queries": [
+    "how indonesia is building"
+   ],
+   "hits": [
+    {
+     "video_id": "76mzTBR6AV4",
+     "title": "Kenapa Lawang Sewu Disebut Paling Angker? Sejarah Kelam Gedung Seribu Pintu",
+     "views": 320472,
+     "minutes": 15.8,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCSC_ZYUB2_wqrpW_1R1ZpLQ",
+   "channel": "Signal & Nonsense",
+   "name": "Signal &amp; Nonsense",
+   "joined": "2026-10-10",
+   "subscribers": "14K",
+   "video_count": 82,
+   "total_views": 3017277,
+   "country": "Tunisia",
+   "queries": [
+    "why philippines"
+   ],
+   "hits": [
+    {
+     "video_id": "VRkdDWG0tuw",
+     "title": "Every Country Came From Pangaea... Except the Philippines \ud83d\ude22 | Countryballs",
+     "views": 121387,
+     "minutes": 8.8,
+     "published": "6d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCRVRqZAEnxqQGKwz_Buc8_Q",
+   "channel": "Exploration World",
+   "name": "Exploration World",
+   "joined": "2026-11-10",
+   "subscribers": "5.72K",
+   "video_count": 10,
+   "total_views": 2957581,
+   "country": "Pakistan",
+   "queries": [
+    "how pakistan is building",
+    "pakistan megaprojects",
+    "why pakistan"
+   ],
+   "hits": [
+    {
+     "video_id": "Tm1Tdllw9IU",
+     "title": "Why China Is Building a Massive Mega Tunnel in Pakistan\u2019s Mountains!",
+     "views": 902126,
+     "minutes": 10.8,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "iAtvkdaqhQU",
+     "title": "Pakistan's New Railway Construction Method Is Leaving the World Stunned!",
+     "views": 269581,
+     "minutes": 12.2,
+     "published": "6d ago"
+    },
+    {
+     "video_id": "-6p6MO_znW0",
+     "title": "Pakistan's New Bridge Construction Method Is Leaving the World Stunned!",
+     "views": 82379,
+     "minutes": 14.1,
+     "published": "4d ago"
+    },
+    {
+     "video_id": "kdFioqwbVY0",
+     "title": "How Pakistan Prints Billions of Rupees | Inside the Secret Money Factory!",
+     "views": 53398,
+     "minutes": 15.6,
+     "published": "12 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCRHTjCVDKFzgjhe9jxl8VJA",
+   "channel": "Shehar Nama",
+   "name": "Shehar Nama",
+   "joined": "2026-08-13",
+   "subscribers": "6.51K",
+   "video_count": 147,
+   "total_views": 2431190,
+   "country": "Pakistan",
+   "queries": [
+    "pakistan megaprojects"
+   ],
+   "hits": [
+    {
+     "video_id": "gfZl0TsHbe4",
+     "title": "Missan Kalar Railway Bridge 2026 | First Train Trial Run After Reconstruction!",
+     "views": 36383,
+     "minutes": 18.4,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCG_EfLiuWZzc_Y71gChm6gA",
+   "channel": "GeoLogika",
+   "name": "GeoLogika",
+   "joined": "2026-10-19",
+   "subscribers": "3.77K",
+   "video_count": 24,
+   "total_views": 2067066,
+   "country": "Indonesia",
+   "queries": [
+    "why indonesia"
+   ],
+   "hits": [
+    {
+     "video_id": "Uf4n5oQQi-0",
+     "title": "Why Do Typhoons NEVER Hit Indonesia? While Neighbors Get Hit Every Year!",
+     "views": 750650,
+     "minutes": 10.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC_gzVSoLuneYS6tg-mLvO4A",
+   "channel": "The Entire War",
+   "name": "The Entire War",
+   "joined": "2026-09-30",
+   "subscribers": "9.83K",
+   "video_count": 24,
+   "total_views": 2022427,
+   "country": "United Kingdom",
+   "queries": [
+    "why vietnam"
+   ],
+   "hits": [
+    {
+     "video_id": "OqKTrSlQXSA",
+     "title": "The ENTIRE History of the Vietnam War in 17 Minutes",
+     "views": 1011583,
+     "minutes": 17.0,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCmyrCp5XxLTL-_m0bbeNVew",
+   "channel": "FoodFacts South Africa and Best & Worst SA",
+   "name": "FoodFacts South Africa",
+   "joined": "2026-10-28",
+   "subscribers": "10.7K",
+   "video_count": 18,
+   "total_views": 2002945,
+   "country": "Brazil",
+   "queries": [
+    "why south africa"
+   ],
+   "hits": [
+    {
+     "video_id": "c2JrwbijtpE",
+     "title": "6 Coffee Brands to AVOID in South Africa (And 3 That Are ACTUALLY Safe!)",
+     "views": 1277870,
+     "minutes": 17.5,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCaK2P_aZZcJdGmAaaRtWgPg",
+   "channel": "SPORTS-\u09ac\u09be\u0982\u09b2\u09be",
+   "name": "SPORTS-\u09ac\u09be\u0982\u09b2\u09be",
+   "joined": "2026-10-03",
+   "subscribers": "3.88K",
+   "video_count": 124,
+   "total_views": 1966860,
+   "country": "Bangladesh",
+   "queries": [
+    "why bangladesh"
+   ],
+   "hits": [
+    {
+     "video_id": "1CDAyAe7xYY",
+     "title": "Always losing, when will we ever win! 3 reasons why Bangladesh lost an easily winnable match today?",
+     "views": 31527,
+     "minutes": 8.1,
+     "published": "1 day ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC6bjVjf2c-sfgJmKc5k4pMw",
+   "channel": "Plain Paisa",
+   "name": "Plain Paisa",
+   "joined": "2026-10-30",
+   "subscribers": "4.81K",
+   "video_count": 49,
+   "total_views": 1869517,
+   "country": "India",
+   "queries": [
+    "why pakistan"
+   ],
+   "hits": [
+    {
+     "video_id": "UuW0xEOb6HY",
+     "title": "Why India Boomed and Pakistan Didn't",
+     "views": 29251,
+     "minutes": 9.2,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC4wwAY3DIwMh9I5JvsJTnNg",
+   "channel": "Afro sonic Studios  and 4 more",
+   "name": "Afro sonic Studios ",
+   "joined": "2026-11-03",
+   "subscribers": "11.2K",
+   "video_count": 42,
+   "total_views": 1422324,
+   "country": "",
+   "queries": [
+    "why south africa"
+   ],
+   "hits": [
+    {
+     "video_id": "K8VRFLuKjOM",
+     "title": "KATUMBA \ud83d\udd25 South African Amapiano x Makossa | African Dance Music Video 2026",
+     "views": 577123,
+     "minutes": 13.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCwSVzFVBraiyeFsWIjIswLw",
+   "channel": "Arise Ghana",
+   "name": "Arise Ghana",
+   "joined": "2026-08-25",
+   "subscribers": "3.68K",
+   "video_count": 83,
+   "total_views": 1368872,
+   "country": "Ghana",
+   "queries": [
+    "how ghana is building"
+   ],
+   "hits": [
+    {
+     "video_id": "HK4xWRRBWvs",
+     "title": "Ghana Is Building Massive New Drainage Channels at Kaneshie | GARID Project Update",
+     "views": 41810,
+     "minutes": 12.4,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "g8mt4zHzjNY",
+     "title": "What is this Mysterious Building Rising Up in Accra",
+     "views": 22306,
+     "minutes": 10.2,
+     "published": "7d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCNU2NCLEO70Mdz6FWk4XZ1g",
+   "channel": "Slava in the Philippines ",
+   "name": "Slava in the Philippines ",
+   "joined": "2026-08-14",
+   "subscribers": "4.55K",
+   "video_count": 164,
+   "total_views": 1194844,
+   "country": "",
+   "queries": [
+    "how philippines is building"
+   ],
+   "hits": [
+    {
+     "video_id": "rmkhxVYnkM8",
+     "title": "Building My Daughter Her Own Kubo \u2014 No Nails! | Part 1: Plan & \u20b110,146 of Wood",
+     "views": 16287,
+     "minutes": 11.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCBmIsUs5UI5iNFzzIDNWsZA",
+   "channel": "IZ Clock ",
+   "name": "IZ Clock ",
+   "joined": "2026-09-03",
+   "subscribers": "2.03K",
+   "video_count": 22,
+   "total_views": 1139505,
+   "country": "Pakistan",
+   "queries": [
+    "how pakistan is building"
+   ],
+   "hits": [
+    {
+     "video_id": "Cnfq1sHLgQc",
+     "title": "Why China Is a building a Massive Tunnel in Pakistan\u2019s Mountains!",
+     "views": 148540,
+     "minutes": 12.3,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCTkAAbSK2f-IQSA1w6wWhvQ",
+   "channel": "honest.  and Chef Edward",
+   "name": "honest. ",
+   "joined": "2026-10-01",
+   "subscribers": "5.82K",
+   "video_count": 13,
+   "total_views": 1024519,
+   "country": "",
+   "queries": [
+    "why philippines"
+   ],
+   "hits": [
+    {
+     "video_id": "eJtG3d9gLME",
+     "title": "Why Restaurants in the Philippines Are Dying \u2013 Chef Edward Bugia",
+     "views": 257435,
+     "minutes": 22.1,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbjyMXyEjusAjCX7RFuItag",
+   "channel": "The Odd Decision",
+   "name": "The Odd Decision",
+   "joined": "2026-10-12",
+   "subscribers": "1.16K",
+   "video_count": 72,
+   "total_views": 922505,
+   "country": "India",
+   "queries": [
+    "how bangladesh is building",
+    "why indonesia"
+   ],
+   "hits": [
+    {
+     "video_id": "1kPrIwngW3E",
+     "title": "Why India Chose Japan's Bullet Train and Indonesia Chose China's",
+     "views": 638345,
+     "minutes": 14.2,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "nArNHSsrzDw",
+     "title": "What Is China Really Building on the Brahmaputra?",
+     "views": 35851,
+     "minutes": 13.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCegslMRU8azwLGFhEta6HiQ",
+   "channel": "Fifth Tiger",
+   "name": "Fifth Tiger",
+   "joined": "2026-10-21",
+   "subscribers": "2.71K",
+   "video_count": 60,
+   "total_views": 920791,
+   "country": "Singapore",
+   "queries": [
+    "why malaysia"
+   ],
+   "hits": [
+    {
+     "video_id": "7JSP0VHiZHc",
+     "title": "The US Just Labelled Singapore and Malaysia an AI Chip Risk",
+     "views": 19186,
+     "minutes": 12.0,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCkfiWhwRApzuRYK5NSgPzqQ",
+   "channel": "Dominomics",
+   "name": "Dominomics",
+   "joined": "2026-10-17",
+   "subscribers": "3.75K",
+   "video_count": 49,
+   "total_views": 878502,
+   "country": "Taiwan",
+   "queries": [
+    "indonesia economy explained",
+    "why indonesia"
+   ],
+   "hits": [
+    {
+     "video_id": "7I4H1IgBPHc",
+     "title": "Who Loses More If Indonesia and Singapore Fall Out?",
+     "views": 56813,
+     "minutes": 13.1,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "ukSVaW6qB7Y",
+     "title": "Is Indonesia About to Break?",
+     "views": 26277,
+     "minutes": 11.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3Ty-DfaBItealugRDG7hLQ",
+   "channel": "WIDER",
+   "name": "WIDER",
+   "joined": "2026-10-06",
+   "subscribers": "1.76K",
+   "video_count": 17,
+   "total_views": 870118,
+   "country": "",
+   "queries": [
+    "how kenya is building"
+   ],
+   "hits": [
+    {
+     "video_id": "walYtsqtOmg",
+     "title": "We Rebuilt Nairobi's 11-Story Collapse in 3D",
+     "views": 44552,
+     "minutes": 17.0,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCfYI534nVMaLLRI-swdaPTQ",
+   "channel": "North Vault Films",
+   "name": "North Vault Films",
+   "joined": "2026-10-01",
+   "subscribers": "1.43K",
+   "video_count": 86,
+   "total_views": 860436,
+   "country": "",
+   "queries": [
+    "why pakistan"
+   ],
+   "hits": [
+    {
+     "video_id": "iRz5uwE90dI",
+     "title": "Are They Speaking Tamil in the Mountains of Pakistan?",
+     "views": 666021,
+     "minutes": 8.2,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCD5ol8PExLYV_vB7_BFTDVQ",
+   "channel": "Kenya Political News Only",
+   "name": "Kenya Political News Only",
+   "joined": "2026-11-04",
+   "subscribers": "2.81K",
+   "video_count": 28,
+   "total_views": 758585,
+   "country": "",
+   "queries": [
+    "how kenya is building"
+   ],
+   "hits": [
+    {
+     "video_id": "bZ3XtbAxpfE",
+     "title": "LEO PARLIAMENT KIMEUMANA, RUTO'S MPS FORCED TO LEAVE PARLIAMENT BUILDINGS AFTER SIFUNA CHANTS ERUPT",
+     "views": 98422,
+     "minutes": 9.5,
+     "published": "4d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCuHIcktZnAqeN2XYYVDmVHw",
+   "channel": "Mutnan Explains",
+   "name": "Mutnan Explains",
+   "joined": "2026-10-11",
+   "subscribers": "843",
+   "video_count": 33,
+   "total_views": 710213,
+   "country": "United States",
+   "queries": [
+    "why vietnam"
+   ],
+   "hits": [
+    {
+     "video_id": "guSFDOpHwaM",
+     "title": "Vietnam Was Bombed to Ruins. Now It\u2019s Richer Than the Philippines.",
+     "views": 22552,
+     "minutes": 8.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCJ2wrl7KLdu9UkmIBR-l2jw",
+   "channel": "Africa Unfiltered ",
+   "name": "Africa Unfiltered ",
+   "joined": "2026-10-09",
+   "subscribers": "5.56K",
+   "video_count": 49,
+   "total_views": 706231,
+   "country": "",
+   "queries": [
+    "how ethiopia is building"
+   ],
+   "hits": [
+    {
+     "video_id": "nbtepeUB7_A",
+     "title": "Ethiopia Is Building 1.5 Million Homes. Here's Why",
+     "views": 19881,
+     "minutes": 14.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2Yzu7Smi4RY9xpUaB9IyJA",
+   "channel": "Malaysia Unmapped",
+   "name": "Malaysia Unmapped",
+   "joined": "2026-11-11",
+   "subscribers": "2.46K",
+   "video_count": 15,
+   "total_views": 638978,
+   "country": "Brazil",
+   "queries": [
+    "why malaysia"
+   ],
+   "hits": [
+    {
+     "video_id": "w-IYS4lgoJ8",
+     "title": "Sarawak Is Hiding Something Most Malaysians Don\u2019t Know Exists",
+     "views": 72324,
+     "minutes": 16.6,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "EzDgTCqwi5M",
+     "title": "Penang Is Hiding Something Most Malaysians Never Notice",
+     "views": 45407,
+     "minutes": 18.8,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2ExstBjP-3SxCmwfFpM34w",
+   "channel": "The War Helipad and BritishWarArmory",
+   "name": "The War Helipad",
+   "joined": "2026-10-07",
+   "subscribers": "1.15K",
+   "video_count": 23,
+   "total_views": 637592,
+   "country": "",
+   "queries": [
+    "why nigeria"
+   ],
+   "hits": [
+    {
+     "video_id": "m_fj83Uj0JY",
+     "title": "Why Nigeria Is Buying 12 AH-1Z Vipers and 12 Turkish T129 ATAKs",
+     "views": 32683,
+     "minutes": 13.9,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC41rM15mYfN5dih5WmEcyRg",
+   "channel": "Weirdly Mapped",
+   "name": "Weirdly Mapped",
+   "joined": "2026-10-29",
+   "subscribers": "380",
+   "video_count": 66,
+   "total_views": 587772,
+   "country": "Moldova",
+   "queries": [
+    "why philippines"
+   ],
+   "hits": [
+    {
+     "video_id": "3w-vLpkx_KE",
+     "title": "28 Reasons the Philippines Feels Unlike Asia \ud83c\uddf5\ud83c\udded",
+     "views": 15263,
+     "minutes": 11.9,
+     "published": "1d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCMo6wF1_95Ek2UEiVfX6Jlw",
+   "channel": "Explain Chale",
+   "name": "Explain Chale",
+   "joined": "2026-10-21",
+   "subscribers": "6.62K",
+   "video_count": 12,
+   "total_views": 567609,
+   "country": "",
+   "queries": [
+    "ghana economy explained",
+    "why ghana"
+   ],
+   "hits": [
+    {
+     "video_id": "jKUk_HImK1U",
+     "title": "Why Is Ghana\u2019s DRINKING WATER in a Bag? Pure Water",
+     "views": 24366,
+     "minutes": 8.4,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "jusPo0uuVeY",
+     "title": "The Hidden System of Ghana Markets You Didn't Know",
+     "views": 23027,
+     "minutes": 14.8,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "oS-cnZFdzSE",
+     "title": "Things You Didn't Know About Ghana's Cashless System: Mobile Money",
+     "views": 18265,
+     "minutes": 10.3,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCFqlDMzewlG3kWms3l_HIEg",
+   "channel": "The Script Map",
+   "name": "The Script Map",
+   "joined": "2026-10-25",
+   "subscribers": "1.91K",
+   "video_count": 10,
+   "total_views": 481818,
+   "country": "India",
+   "queries": [
+    "why vietnam"
+   ],
+   "hits": [
+    {
+     "video_id": "Q4K8IXgLMn0",
+     "title": "Why Does Vietnamese Have So Many Accent Marks? (In 15 minutes)",
+     "views": 174010,
+     "minutes": 14.9,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCZu7NAuouZ_5EWWJOM0Pr3Q",
+   "channel": "IZ Compass",
+   "name": "IZ Compass",
+   "joined": "2026-10-27",
+   "subscribers": "740",
+   "video_count": 25,
+   "total_views": 459699,
+   "country": "United States",
+   "queries": [
+    "pakistan megaprojects"
+   ],
+   "hits": [
+    {
+     "video_id": "7SJRQMLzHc0",
+     "title": "Pakistan\u2019s New Oil Discovery Is Shocking the Entire World!",
+     "views": 56346,
+     "minutes": 19.8,
+     "published": "3d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCWLZgQymjC1fgV2HiHpmbBg",
+   "channel": "Leaving Dutchland",
+   "name": "Leaving Dutchland",
+   "joined": "2026-09-01",
+   "subscribers": "1.5K",
+   "video_count": 203,
+   "total_views": 427979,
+   "country": "Netherlands",
+   "queries": [
+    "why malaysia"
+   ],
+   "hits": [
+    {
+     "video_id": "gvr2BJE1KVw",
+     "title": "Born in Singapore, He Chose Malaysia. Now He Fishes Here Every Morning",
+     "views": 49417,
+     "minutes": 11.2,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCODG-DBrZ_TefFpmhVUX-_A",
+   "channel": "Then How",
+   "name": "Then How",
+   "joined": "2026-10-11",
+   "subscribers": "1.26K",
+   "video_count": 45,
+   "total_views": 413232,
+   "country": "Singapore",
+   "queries": [
+    "how indonesia is building"
+   ],
+   "hits": [
+    {
+     "video_id": "7Si4IX5Tp5k",
+     "title": "Why Indonesia's Plan to Build Another Singapore Failed",
+     "views": 245372,
+     "minutes": 9.2,
+     "published": "5d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3Nox0M1QTknGds1NxcQdBg",
+   "channel": "THE OPEN CASE FILES",
+   "name": "THE OPEN CASE FILES",
+   "joined": "2026-08-24",
+   "subscribers": "787",
+   "video_count": 106,
+   "total_views": 380588,
+   "country": "",
+   "queries": [
+    "why pakistan"
+   ],
+   "hits": [
+    {
+     "video_id": "LTY-gF_vQXE",
+     "title": "Is Pakistan Running Out of Money? How Did It Get This Poor?",
+     "views": 66169,
+     "minutes": 11.4,
+     "published": "9 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCA00Fr-VUoebkj7qRnYOFug",
+   "channel": "Zain M",
+   "name": "Zain M",
+   "joined": "2026-11-16",
+   "subscribers": "1.47K",
+   "video_count": 10,
+   "total_views": 366780,
+   "country": "",
+   "queries": [
+    "pakistan economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "9neuAZ4LKYE",
+     "title": "Pakistan's Most Expensive Railway Project Begins | ML-1 Explained",
+     "views": 194239,
+     "minutes": 8.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCztpWiyvgdM6l0SDz0OKIvA",
+   "channel": "Vietnam Frontlines and Vietnam Armory",
+   "name": "Vietnam Frontlines",
+   "joined": "2026-10-16",
+   "subscribers": "3.5K",
+   "video_count": 14,
+   "total_views": 359464,
+   "country": "",
+   "queries": [
+    "why vietnam"
+   ],
+   "hits": [
+    {
+     "video_id": "xHl1FNYJdFc",
+     "title": "The Real Reason America Got Involved in Vietnam - It Wasn't Just Communism",
+     "views": 106050,
+     "minutes": 26.7,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXvOSLmV0OR4lhI1uTseUGA",
+   "channel": "MS STUDIO 2.0",
+   "name": "MS STUDIO 2.0",
+   "joined": "2026-11-16",
+   "subscribers": "1.81K",
+   "video_count": 25,
+   "total_views": 357196,
+   "country": "Pakistan",
+   "queries": [
+    "why pakistan"
+   ],
+   "hits": [
+    {
+     "video_id": "w-K8eWX1n4Q",
+     "title": "US Recognizes ISI's Role! \ud83d\ude31 Why Pakistan Matters in Regional Security",
+     "views": 29253,
+     "minutes": 11.1,
+     "published": "2 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCp_4jPuOy1m0zJnpL02wtyQ",
+   "channel": "Maritime Ledger",
+   "name": "Maritime Ledger",
+   "joined": "2026-11-25",
+   "subscribers": "1.6K",
+   "video_count": 18,
+   "total_views": 348462,
+   "country": "United States",
+   "queries": [
+    "how malaysia is building"
+   ],
+   "hits": [
+    {
+     "video_id": "KWJjVWiGuIM",
+     "title": "How Malaysia Built a Shipping Powerhouse (without anyone noticing)",
+     "views": 174470,
+     "minutes": 15.8,
+     "published": "7d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCwrBHhvVhmgc_j_8kYHU9kg",
+   "channel": "Nigeria Unleashed",
+   "name": "Nigeria Unleashed",
+   "joined": "2026-11-05",
+   "subscribers": "982",
+   "video_count": 28,
+   "total_views": 343529,
+   "country": "",
+   "queries": [
+    "why nigeria"
+   ],
+   "hits": [
+    {
+     "video_id": "UGrB5-FmzG8",
+     "title": "NIGERIA HAS CAPTURED THE WORLD! Afrobeats Has Reached Places YOU won\u2019t believe! CR7 Vibes to it!",
+     "views": 34233,
+     "minutes": 10.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCfTD0djrN-pAnt1rYAMKS6A",
+   "channel": "TheMamakThoughts",
+   "name": "TheMamakThoughts",
+   "joined": "2026-11-18",
+   "subscribers": "1.47K",
+   "video_count": 17,
+   "total_views": 318515,
+   "country": "Malaysia",
+   "queries": [
+    "why malaysia"
+   ],
+   "hits": [
+    {
+     "video_id": "hvCXIzt5Oao",
+     "title": "10 Facts You Didn't Know About Malaysia",
+     "views": 20176,
+     "minutes": 10.5,
+     "published": "1d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC4uVLJeGAqrLQUl63ycI8Aw",
+   "channel": "Global Engineering",
+   "name": "Global Engineering",
+   "joined": "2026-09-23",
+   "subscribers": "1.59K",
+   "video_count": 39,
+   "total_views": 285620,
+   "country": "United States",
+   "queries": [
+    "how nigeria is building"
+   ],
+   "hits": [
+    {
+     "video_id": "0AbAbBbUdu8",
+     "title": "How Nigeria Is Building a 750 km Concrete Highway Along an Eroding Coast",
+     "views": 44545,
+     "minutes": 23.2,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCAQktspqG_-93px31o3lNKQ",
+   "channel": "Economyths",
+   "name": "Economyths",
+   "joined": "2026-10-06",
+   "subscribers": "626",
+   "video_count": 53,
+   "total_views": 246097,
+   "country": "Israel",
+   "queries": [
+    "why pakistan"
+   ],
+   "hits": [
+    {
+     "video_id": "H9Cwxz7kX8o",
+     "title": "Pakistan Was Richer Than India for 40 Years. So What Happened?",
+     "views": 129180,
+     "minutes": 18.5,
+     "published": "4 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqxkDYsmulnahrfd5MTpHXg",
+   "channel": "Malaysia Secrets and 2 more",
+   "name": "Malaysia Secrets",
+   "joined": "2026-11-25",
+   "subscribers": "1.03K",
+   "video_count": 11,
+   "total_views": 231706,
+   "country": "Brazil",
+   "queries": [
+    "malaysia megaprojects"
+   ],
+   "hits": [
+    {
+     "video_id": "RjNBW2ul0Ak",
+     "title": "Malaysia Megaprojects That Are Going To Transform the Country",
+     "views": 73936,
+     "minutes": 27.2,
+     "published": "10 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCwg6DElXgHt5zWLwz8Lx0hg",
+   "channel": "World Explained",
+   "name": "World Explained",
+   "joined": "2026-10-06",
+   "subscribers": "272",
+   "video_count": 58,
+   "total_views": 224709,
+   "country": "India",
+   "queries": [
+    "vietnam economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "IKEoWYvk3PY",
+     "title": "How Did Vietnam Get Richer Than India?",
+     "views": 19346,
+     "minutes": 9.4,
+     "published": "13d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCJ8ywVTmnt0T1-rWXChNs6A",
+   "channel": "ScientiaTree",
+   "name": "ScientiaTree",
+   "joined": "2026-10-17",
+   "subscribers": "249",
+   "video_count": 16,
+   "total_views": 219973,
+   "country": "",
+   "queries": [
+    "why indonesia"
+   ],
+   "hits": [
+    {
+     "video_id": "bMHYTF8DC9A",
+     "title": "The Pillow Indonesians Can't Live Without (You've Never Heard Of It)",
+     "views": 215440,
+     "minutes": 8.3,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC6o8ZsNGRfgRM1tgLcEl6Kg",
+   "channel": "The\u00a0Unspoken\u00a0Map and Rural Ledger",
+   "name": "The\u00a0Unspoken\u00a0Map",
+   "joined": "2026-11-11",
+   "subscribers": "542",
+   "video_count": 18,
+   "total_views": 205472,
+   "country": "United Kingdom",
+   "queries": [
+    "why vietnam"
+   ],
+   "hits": [
+    {
+     "video_id": "x8SzHnpriXk",
+     "title": "France Ruled Vietnam for 96 Years and Senegal for 100. Why Did Only Senegal Keep French?",
+     "views": 94657,
+     "minutes": 10.3,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqxC2Qp7TtPFNuw21CL2Sgg",
+   "channel": "Dora and 2 more",
+   "name": "Dora",
+   "joined": "2026-11-01",
+   "subscribers": "590",
+   "video_count": 36,
+   "total_views": 202258,
+   "country": "United States",
+   "queries": [
+    "why malaysia"
+   ],
+   "hits": [
+    {
+     "video_id": "UL1j283K-JE",
+     "title": "Thousands of British Muslims Are Moving to Malaysia \u2014 Here's The Reason",
+     "views": 31071,
+     "minutes": 16.9,
+     "published": "2 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCht5er4BedgiDUvP9ToZMRQ",
+   "channel": "Stray User",
+   "name": "Stray User",
+   "joined": "2026-10-20",
+   "subscribers": "633",
+   "video_count": 33,
+   "total_views": 199462,
+   "country": "United States",
+   "queries": [
+    "why indonesia"
+   ],
+   "hits": [
+    {
+     "video_id": "AYdjAB06zxk",
+     "title": "Why Is Indonesia's Richest Family Sending $1.4 BILLION Abroad?",
+     "views": 64175,
+     "minutes": 8.6,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCaDG4Bht3FificW2-PtQtmw",
+   "channel": "South Africa Atlas",
+   "name": "South Africa Atlas",
+   "joined": "2026-08-13",
+   "subscribers": "721",
+   "video_count": 14,
+   "total_views": 186853,
+   "country": "",
+   "queries": [
+    "south africa megaprojects"
+   ],
+   "hits": [
+    {
+     "video_id": "7q94UloJd3M",
+     "title": "Pretoria Is Hiding Something Most South Africans Don\u2019t Know Exists",
+     "views": 39978,
+     "minutes": 19.7,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2jQmI6vdJE7M0HP0n2N7Xg",
+   "channel": "Backbone Secrets",
+   "name": "Backbone Secrets",
+   "joined": "2026-11-29",
+   "subscribers": "569",
+   "video_count": 5,
+   "total_views": 175776,
+   "country": "Malaysia",
+   "queries": [
+    "how malaysia is building",
+    "why malaysia"
+   ],
+   "hits": [
+    {
+     "video_id": "iGbUK_cSkhM",
+     "title": "How Malaysia Built an Aviation Powerhouse (without anyone noticing)",
+     "views": 161392,
+     "minutes": 14.1,
+     "published": "3d ago"
+    },
+    {
+     "video_id": "axOcYlFilxI",
+     "title": "Why Does Malaysia Keep Building Skyscrapers?",
+     "views": 19340,
+     "minutes": 11.9,
+     "published": "2d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCPi9Pu0WIDGBiFAEX0GBV-w",
+   "channel": "The Asia Ledger",
+   "name": "The Asia Ledger",
+   "joined": "2026-11-18",
+   "subscribers": "194",
+   "video_count": 17,
+   "total_views": 160678,
+   "country": "",
+   "queries": [
+    "why malaysia"
+   ],
+   "hits": [
+    {
+     "video_id": "OluDHHY_TaI",
+     "title": "Why Is a Malaysian Oil Company on Every Mercedes F1 Car?",
+     "views": 151200,
+     "minutes": 12.9,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCAQPO9l9L96llj7gNaOgliw",
+   "channel": "Urban Frontier",
+   "name": "Urban Frontier",
+   "joined": "2026-11-25",
+   "subscribers": "405",
+   "video_count": 10,
+   "total_views": 158850,
+   "country": "Brazil",
+   "queries": [
+    "how south africa is building"
+   ],
+   "hits": [
+    {
+     "video_id": "yDn1YxQH7Dc",
+     "title": "How Pretoria Is Slowly Building South Africa's Next Mega-City",
+     "views": 55824,
+     "minutes": 25.7,
+     "published": "7 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLw6DlgRtNWVOwEzZSUNwEg",
+   "channel": "Market Autopsy",
+   "name": "Market Autopsy",
+   "joined": "2026-10-30",
+   "subscribers": "446",
+   "video_count": 23,
+   "total_views": 148167,
+   "country": "",
+   "queries": [
+    "indonesia economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "8_ev2jMZTaU",
+     "title": "Indonesia's Currency Just Hit a Record Low. It's Getting Worse.",
+     "views": 22192,
+     "minutes": 10.3,
+     "published": "2 weeks ago"
+    },
+    {
+     "video_id": "4XE2OLDiLlw",
+     "title": "Indonesia's Stock Market Is Collapsing. Who Really Broke It?",
+     "views": 15699,
+     "minutes": 8.8,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC6L0ZlRPXM8KmqnlMiNxjbQ",
+   "channel": "Erichson Kostelnik",
+   "name": "Erichson Kostelnik",
+   "joined": "2026-10-17",
+   "subscribers": "1.02K",
+   "video_count": 13,
+   "total_views": 139366,
+   "country": "",
+   "queries": [
+    "why vietnam"
+   ],
+   "hits": [
+    {
+     "video_id": "sczkJe4z04A",
+     "title": "Why Did China Rule Vietnam for 1,000 Years but Leave Almost No Chinese Behind?",
+     "views": 128092,
+     "minutes": 13.8,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCRxoa_xxUqdFyaQLXYxbt8w",
+   "channel": "3D DOCUMENTARY TUTORIAL",
+   "name": "3D DOCUMENTARY TUTORIAL",
+   "joined": "2026-10-10",
+   "subscribers": "303",
+   "video_count": 48,
+   "total_views": 139137,
+   "country": "",
+   "queries": [
+    "why philippines"
+   ],
+   "hits": [
+    {
+     "video_id": "6g077H62BUM",
+     "title": "Why Is the Philippines So Different From Other Asian Countries?",
+     "views": 104490,
+     "minutes": 14.8,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3UUwsYKeQ-kSNFPjDoyrrQ",
+   "channel": "Blueprint Zero",
+   "name": "Blueprint Zero",
+   "joined": "2026-10-21",
+   "subscribers": "270",
+   "video_count": 10,
+   "total_views": 130417,
+   "country": "United States",
+   "queries": [
+    "how ghana is building",
+    "why ghana"
+   ],
+   "hits": [
+    {
+     "video_id": "E_i9DxzsL0o",
+     "title": "Ghana's New Road Construction Method Is Leaving Everyone Speechless!",
+     "views": 30509,
+     "minutes": 12.1,
+     "published": "13d ago"
+    },
+    {
+     "video_id": "KIWloJKnzlo",
+     "title": "Ghana Just Found A Fuel That Shouldn't Exist",
+     "views": 25224,
+     "minutes": 10.4,
+     "published": "2 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCPljG7SmMI-aOBz9USMU01g",
+   "channel": "Capital Shift ",
+   "name": "Capital Shift ",
+   "joined": "2026-10-19",
+   "subscribers": "196",
+   "video_count": 27,
+   "total_views": 123852,
+   "country": "United States",
+   "queries": [
+    "indonesia economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "NkODsAKLV_E",
+     "title": "Indonesia's Biggest Economic Gamble Is About to Backfire ? Its Not What You Think",
+     "views": 72731,
+     "minutes": 18.6,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "fI3tNZv9HS0",
+     "title": "What Is Happening To the Indonesian Rupiah? (MSCI? Foreign Investors? Or...)",
+     "views": 42328,
+     "minutes": 15.3,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCxek721-E3kDqIsFQCvu1Fw",
+   "channel": "TerraQuant",
+   "name": "TerraQuant",
+   "joined": "2026-11-16",
+   "subscribers": "541",
+   "video_count": 19,
+   "total_views": 88278,
+   "country": "Kenya",
+   "queries": [
+    "why kenya"
+   ],
+   "hits": [
+    {
+     "video_id": "TgrvTzmGDIU",
+     "title": "Why Northern Kenya Is Still Dark From Space (And What Could Change It)",
+     "views": 15378,
+     "minutes": 13.4,
+     "published": "13 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCrJ6-nRW2opJewzNvppajPA",
+   "channel": "The Layers Below",
+   "name": "The Layers Below",
+   "joined": "2026-11-11",
+   "subscribers": "272",
+   "video_count": 16,
+   "total_views": 87475,
+   "country": "Singapore",
+   "queries": [
+    "why indonesia"
+   ],
+   "hits": [
+    {
+     "video_id": "yerV7z4IG3k",
+     "title": "Why Indonesia\u2019s Stock Market Crashed 40%",
+     "views": 29983,
+     "minutes": 16.2,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCCr1vb_A_ddm3znwXbL1jQA",
+   "channel": "Palimpsest History",
+   "name": "Palimpsest History",
+   "joined": "2026-11-11",
+   "subscribers": "1.09K",
+   "video_count": 17,
+   "total_views": 80140,
+   "country": "United States",
+   "queries": [
+    "why philippines"
+   ],
+   "hits": [
+    {
+     "video_id": "pbdXnRoTIiM",
+     "title": "The Real Reason the Philippines Never Became a U.S. State.",
+     "views": 75800,
+     "minutes": 16.5,
+     "published": "12d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCfUtWjLyS99iFa6DbFgoz3g",
+   "channel": "Unreal Structures and Discovery District",
+   "name": "Unreal Structures",
+   "joined": "2026-10-07",
+   "subscribers": "139",
+   "video_count": 11,
+   "total_views": 69402,
+   "country": "",
+   "queries": [
+    "how malaysia is building"
+   ],
+   "hits": [
+    {
+     "video_id": "VzDWj2f_RPQ",
+     "title": "Why Engineers Couldn't Build Malaysia's Twin Towers the Same Way",
+     "views": 65874,
+     "minutes": 10.3,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCrozrj5qlgt0OlD-0V_X8Qw",
+   "channel": "Sports Mate Official",
+   "name": "Sports Mate Official",
+   "joined": "2026-09-25",
+   "subscribers": "447",
+   "video_count": 10,
+   "total_views": 65873,
+   "country": "",
+   "queries": [
+    "how kenya is building"
+   ],
+   "hits": [
+    {
+     "video_id": "cCybWQ4yYVY",
+     "title": "Inside Kenya's International Football Academy | Building Africa's Next Stars",
+     "views": 35330,
+     "minutes": 8.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCHWtZTqX6sK5fTdwFtVO-yA",
+   "channel": "Prosperline",
+   "name": "Prosperline",
+   "joined": "2026-11-05",
+   "subscribers": "127",
+   "video_count": 29,
+   "total_views": 62972,
+   "country": "United States",
+   "queries": [
+    "why vietnam"
+   ],
+   "hits": [
+    {
+     "video_id": "yUzjTi94bp4",
+     "title": "Vietnam Was 6x Poorer Than Indonesia. Now It's Ahead.",
+     "views": 46040,
+     "minutes": 10.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCtwje1DJKiCDobFEltFwFWw",
+   "channel": "WONK & ROLL",
+   "name": "WONK &amp; ROLL",
+   "joined": "2026-11-17",
+   "subscribers": "230",
+   "video_count": 17,
+   "total_views": 45774,
+   "country": "South Korea",
+   "queries": [
+    "why philippines"
+   ],
+   "hits": [
+    {
+     "video_id": "IzhXsu7N7s4",
+     "title": "Why the Filipino Nurses in Your Hospital Are Disappearing",
+     "views": 25679,
+     "minutes": 8.9,
+     "published": "1d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCACiiPjo65UsAGuXXo60jTA",
+   "channel": "SFA | Simply Finance Asia",
+   "name": "SFA | Simply Finance Asia",
+   "joined": "2026-11-03",
+   "subscribers": "77",
+   "video_count": 7,
+   "total_views": 29563,
+   "country": "Singapore",
+   "queries": [
+    "why indonesia"
+   ],
+   "hits": [
+    {
+     "video_id": "006M3jKMdL4",
+     "title": "Did Singapore Just Put Indonesia in Its Place?",
+     "views": 27157,
+     "minutes": 13.1,
+     "published": "4 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCMcoXGS5HkzrX47k-fIbpCA",
+   "channel": "Split Fortune",
+   "name": "Split Fortune",
+   "joined": "2026-11-29",
+   "subscribers": "53",
+   "video_count": 2,
+   "total_views": 14498,
+   "country": "United States",
+   "queries": [
+    "why indonesia"
+   ],
+   "hits": [
+    {
+     "video_id": "X89WJFRknQE",
+     "title": "Why Did Indonesia Unify as One Country But Yugoslavia Split Into Seven?",
+     "views": 15326,
+     "minutes": 13.9,
+     "published": "5d ago"
+    }
+   ]
+  }
+ ]
+}
