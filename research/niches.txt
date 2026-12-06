@@ -1,37 +1,37 @@
-# label | search query | second query. Used by hit_rate.py.
-WW2 history | ww2 documentary | what german soldiers thought
-Cold War and Vietnam | cold war documentary | vietnam war documentary
-Ancient and medieval history | roman empire documentary | medieval life documentary
-Entire history of X | the entire history of | complete history explained
-History for sleep | boring history for sleep | history to fall asleep to
-Bible stories | bible stories explained | bible documentary
-Mythology | mythology explained | greek mythology stories
-Shipwrecks and sea survival | shipwreck documentary | survival at sea true story
-Disasters and air crashes | disaster documentary | air crash investigation
-True crime | true crime documentary | missing person case solved
-Bodycam and court | bodycam documentary | courtroom sentencing documentary
-Scary stories | true scary stories | horror stories narrated
-Wildlife | wildlife documentary | animal documentary
-Ocean and deep sea | deep sea documentary | ocean documentary
-Space | space documentary | universe documentary
-Science explained | science explained documentary | physics explained
-Engineering and megaprojects | megaprojects explained | how it's made factory
-Life inside machines and jobs | life inside the world's biggest | what it's like to work on
-Business rise and fall | the rise and fall of documentary | business documentary
-Economy and finance news | economy explained | financial crisis explained
-Personal finance | personal finance explained | how to invest for beginners
-Geopolitics | geopolitics explained | why this country is collapsing
-Africa documentaries | africa documentary | african history documentary
-Geography | geography explained | why nobody lives here
-Psychology and stoicism | dark psychology | stoicism
-Philosophy | philosophy explained | carl jung explained
-Advice for seniors | advice for over 60 | retirement psychology explained
-Celebrity and Hollywood stories | old hollywood stories | the tragic story of
-Music artist stories | music documentary | the story of the band
-Football (soccer) stories | football documentary | football legend story
-American sports stories | nba documentary | nfl documentary
-Cars | car documentary | car history
-Tech and AI | tech documentary | ai explained
-Gaming | video game documentary | game lore explained
-Movie and TV recaps | movie recap | full series recap
-Sci-fi and revenge story narration | hfy sci-fi story | revenge story narrated
+# label | kw: title patterns (regex, matched at word start) | search queries. Used by hit_rate.py.
+WW2 history | kw: ww2, wwii, world war, german, hitler, nazi, 194\d, d-day, panzer, luftwaffe, sherman, b-17, u-boat, stalingrad, kamikaze, wehrmacht | ww2 documentary | what german soldiers thought | ww2 untold stories | world war 2 story
+Cold War and Vietnam | kw: cold war, vietnam, soviet, ussr, korean war, cia\b, kgb | cold war documentary | vietnam war documentary | soviet union documentary
+Ancient and medieval history | kw: rome, roman, medieval, ancient, egypt, viking, byzantine, mongol, pharaoh, sparta | roman empire documentary | medieval life documentary | ancient egypt documentary
+Entire history of X | kw: entire history, complete history, whole history, full history | the entire history of | complete history explained | entire history in minutes
+History for sleep | kw: sleep | boring history for sleep | history to fall asleep to | sleep documentary history
+Bible stories | kw: bible, biblical, jesus, scripture, gospel, moses, revelation, god\b, christ | bible stories explained | bible documentary | book of revelation explained
+Mythology | kw: myth, zeus, odin, norse, olymp, hercules, gods\b | mythology explained | greek mythology stories | norse mythology
+Shipwrecks and sea survival | kw: ship, wreck, raft, titanic, sank, sunk, adrift, lifeboat, lost at sea, vessel | shipwreck documentary | survival at sea true story | ship sinking documentary
+Disasters and air crashes | kw: crash, disaster, flight, mayday, explosion, catastrophe, collapse, derail | disaster documentary | air crash investigation | plane crash documentary
+True crime | kw: murder, killer, crime, missing, detective, killed, solved, vanish, disappear, homicide, cold case | true crime documentary | missing person case solved | cold case solved | murder case documentary
+Bodycam and court | kw: bodycam, police, cop\b, cops, arrest, court, judge, sentenc, trial, interrogat, officer | bodycam documentary | courtroom sentencing documentary | police interrogation
+Scary stories | kw: scary, horror, creepy, terrifying, paranormal | true scary stories | horror stories narrated | creepy stories
+Wildlife | kw: wildlife, animal, lion, predator, wild\b, leopard, wolf, wolves, bear\b, elephant, hyena | wildlife documentary | animal documentary | predator documentary
+Ocean and deep sea | kw: ocean, deep sea, underwater, shark, whale, abyss, marine, sea creature | deep sea documentary | ocean documentary | shark documentary
+Space | kw: space, nasa, universe, galaxy, voyager, james webb, mars\b, planet, moon\b, telescope, cosmic, black hole, 3i | space documentary | universe documentary | james webb telescope
+Science explained | kw: physics, science, quantum, gravity, einstein, feynman, scientist, relativity, atom | science explained documentary | physics explained | quantum physics explained
+Engineering and megaprojects | kw: megaproject, engineering, factory, bridge, tunnel, how it's made, construction, skyscraper, dam\b | megaprojects explained | how it's made factory | engineering documentary
+Life inside machines and jobs | kw: life inside, living at, living on, life on, life aboard, what it's like, a day in the life, inside the world | life inside the world's biggest | what it's like to work on | life aboard documentary
+Business rise and fall | kw: rise and fall, company, billion, bankrupt, ceo\b, brand, collapse of, downfall, went broke, empire | the rise and fall of documentary | business documentary | why this company failed
+Economy and finance news | kw: econom, recession, crisis, debt, dollar, inflation, market, fed\b, bubble, crash | economy explained | financial crisis explained | stock market crash explained
+Personal finance | kw: invest, money, financ, retire, saving, wealth, budget, rich\b, income | personal finance explained | how to invest for beginners | how to build wealth
+Geopolitics | kw: geopolit, china, russia, nato, iran, india, ukraine, taiwan, superpower, sanction | geopolitics explained | why this country is collapsing | china explained
+Africa documentaries | kw: africa, nigeria, kenya, ghana, ethiopia, congo, zimbabwe, sahara, tanzania, uganda, sudan | africa documentary | african history documentary | nigeria documentary
+Geography | kw: geography, nobody lives, map\b, border, island, empty, why .* live, country, countries | geography explained | why nobody lives here | why this country is empty
+Psychology and stoicism | kw: psycholog, stoic, marcus aurelius, narciss, manipulat, machiavelli, robert greene | dark psychology | stoicism | psychology of people who
+Philosophy | kw: philosoph, jung\b, nietzsche, schopenhauer, alan watts, dostoevsky, kafka | philosophy explained | carl jung explained | nietzsche explained
+Advice for seniors | kw: over 60, over 70, after 60, after 70, senior, retire, elderly, old age, 60s, 70s | advice for over 60 | retirement psychology explained | life after 70
+Celebrity and Hollywood stories | kw: hollywood, tragic, actor, actress, celebrit, legend, star\b, stars\b | old hollywood stories | the tragic story of | what happened to actor
+Music artist stories | kw: band\b, singer, music, album, rock\b, rapper, song | music documentary | the story of the band | the tragic story of singer
+Football (soccer) stories | kw: football, soccer, messi, ronaldo, premier league, world cup, fifa | football documentary | football legend story | soccer documentary
+American sports stories | kw: nba, nfl, mlb, basketball, quarterback, super bowl | nba documentary | nfl documentary | nba legend story
+Cars | kw: car\b, cars\b, engine, ford\b, ferrari, toyota, automo, truck, porsche | car documentary | car history | why this car failed
+Tech and AI | kw: ai\b, tech, software, chip, computer, openai, apple, google, nvidia, robot | tech documentary | ai explained | artificial intelligence documentary
+Gaming | kw: game, gaming, lore, playstation, nintendo, xbox | video game documentary | game lore explained | gaming history
+Movie and TV recaps | kw: recap, movie, series, episode, season | movie recap | full series recap | movie explained
+Sci-fi and revenge story narration | kw: hfy, sci-fi, revenge, story, stories | hfy sci-fi story | revenge story narrated | reddit stories

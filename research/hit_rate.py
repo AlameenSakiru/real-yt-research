@@ -10,7 +10,10 @@ Usage:
     python3 research/hit_rate.py --niches research/niches.txt \
         --since 2026-08-01 --today 2026-12-06 --out research/data/hit_rate.json
 
-niches.txt: one niche per line, "label | search query | another query ...".
+niches.txt: one niche per line,
+"label | kw: regex1, regex2 | search query | another query ...".
+Only videos whose title matches one of the kw patterns count for that niche,
+because YouTube pads these searches with unrelated uploads.
 """
 import argparse
 import concurrent.futures as cf
@@ -46,17 +49,25 @@ def main():
     with open(args.niches, encoding="utf-8") as f:
         for line in f:
             parts = [p.strip() for p in line.split("|")]
-            if len(parts) >= 2 and not line.startswith("#"):
-                niches.append((parts[0], parts[1:]))
+            if len(parts) >= 3 and not line.startswith("#"):
+                kws = [k.strip() for k in parts[1].removeprefix("kw:").split(",") if k.strip()]
+                pattern = re.compile(r"\b(?:" + "|".join(kws) + ")", re.I)
+                niches.append((parts[0], parts[2:], pattern))
 
     sp = fb.search_params(upload_date=2, sort=0)  # uploaded today, over 20 min
-    jobs = [(label, q) for label, qs in niches for q in qs]
-    by_niche = {label: set() for label, _ in niches}
+    jobs = [(label, q) for label, qs, _ in niches for q in qs]
+    patterns = {label: pattern for label, _, pattern in niches}
+    by_niche = {label: set() for label, _, _ in niches}
+    examples = {}
     with cf.ThreadPoolExecutor(4) as pool:
         for (label, q), vids in zip(jobs, pool.map(lambda j: fb.search(j[1], args.pages, sp), jobs)):
             fresh = [v for v in vids if TODAY_ONLY.search(v["published"])]
-            by_niche[label] |= {v["channel_id"] for v in fresh}
-            print(f"{label} / {q}: {len(fresh)} uploads today", file=sys.stderr)
+            on_topic = [v for v in fresh if patterns[label].search(v["title"])]
+            by_niche[label] |= {v["channel_id"] for v in on_topic}
+            for v in on_topic:
+                examples.setdefault((label, v["channel_id"]), v["title"])
+            print(f"{label} / {q}: {len(on_topic)} on-topic of {len(fresh)} uploads today",
+                  file=sys.stderr)
 
     ids = sorted(set().union(*by_niche.values()))
     print(f"reading {len(ids)} channel pages", file=sys.stderr)
@@ -64,8 +75,9 @@ def main():
         info = dict(zip(ids, pool.map(fb.channel_info, ids)))
 
     rows = []
-    for label, _ in niches:
-        chans = [dict(info[c], channel_id=c) for c in by_niche[label] if info[c]["joined"]]
+    for label, _, _ in niches:
+        chans = [dict(info[c], channel_id=c, sample_title=examples[(label, c)])
+                 for c in by_niche[label] if info[c]["joined"]]
         for c in chans:
             c["age_days"] = (today - dt.date.fromisoformat(c["joined"])).days
             c["subs"] = subs_to_int(c["subscribers"])

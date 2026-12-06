@@ -165,6 +165,7 @@ def channel_info(channel_id):
         except ValueError:
             pass
     return {
+        "name": grab(r'<meta property="og:title" content="([^"]*)"'),
         "joined": joined,
         "subscribers": grab(r'"subscriberCountText":"([^"]+) subscribers?"'),
         "video_count": to_int(grab(r'"videoCountText":"([^"]+)"')),
