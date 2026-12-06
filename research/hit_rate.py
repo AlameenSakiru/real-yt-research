@@ -41,6 +41,8 @@ def main():
     ap.add_argument("--since", required=True, help="a channel is 'new' if created on/after this date")
     ap.add_argument("--today", required=True)
     ap.add_argument("--pages", type=int, default=6)
+    ap.add_argument("--duration", type=int, default=2, choices=(2, 3),
+                    help="2 = over 20 min (default), 3 = 4-20 min")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
     today = dt.date.fromisoformat(args.today)
@@ -54,7 +56,7 @@ def main():
                 pattern = re.compile(r"\b(?:" + "|".join(kws) + ")", re.I)
                 niches.append((parts[0], parts[2:], pattern))
 
-    sp = fb.search_params(upload_date=2, sort=0)  # uploaded today, over 20 min
+    sp = fb.search_params(upload_date=2, duration=args.duration, sort=0)  # uploaded today
     jobs = [(label, q) for label, qs, _ in niches for q in qs]
     patterns = {label: pattern for label, _, pattern in niches}
     by_niche = {label: set() for label, _, _ in niches}

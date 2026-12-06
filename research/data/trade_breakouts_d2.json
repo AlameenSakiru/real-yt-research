@@ -1,0 +1,641 @@
+{
+ "since": "2026-08-01",
+ "queries": [
+  "shipping industry explained",
+  "port economics explained",
+  "strait of malacca explained",
+  "global trade chokepoints explained",
+  "container shipping documentary",
+  "suez canal explained",
+  "logistics explained",
+  "how malaysia built",
+  "why singapore is so rich",
+  "malaysia economy explained",
+  "indonesia economy explained",
+  "vietnam economy explained",
+  "philippines economy explained",
+  "thailand economy explained",
+  "southeast asia economy explained",
+  "how this country became rich",
+  "why this country is so rich",
+  "the insane economics of",
+  "becoming the next superpower",
+  "without anyone noticing economy"
+ ],
+ "videos_scanned": 380,
+ "channels_scanned": 265,
+ "channels_without_join_date": 0,
+ "per_query": {
+  "shipping industry explained": {
+   "channels": 13,
+   "new_channels": 0
+  },
+  "port economics explained": {
+   "channels": 8,
+   "new_channels": 2
+  },
+  "strait of malacca explained": {
+   "channels": 7,
+   "new_channels": 0
+  },
+  "global trade chokepoints explained": {
+   "channels": 7,
+   "new_channels": 0
+  },
+  "container shipping documentary": {
+   "channels": 27,
+   "new_channels": 1
+  },
+  "suez canal explained": {
+   "channels": 1,
+   "new_channels": 0
+  },
+  "logistics explained": {
+   "channels": 5,
+   "new_channels": 0
+  },
+  "how malaysia built": {
+   "channels": 13,
+   "new_channels": 5
+  },
+  "why singapore is so rich": {
+   "channels": 19,
+   "new_channels": 2
+  },
+  "malaysia economy explained": {
+   "channels": 32,
+   "new_channels": 1
+  },
+  "indonesia economy explained": {
+   "channels": 24,
+   "new_channels": 3
+  },
+  "vietnam economy explained": {
+   "channels": 15,
+   "new_channels": 1
+  },
+  "philippines economy explained": {
+   "channels": 19,
+   "new_channels": 0
+  },
+  "thailand economy explained": {
+   "channels": 9,
+   "new_channels": 0
+  },
+  "southeast asia economy explained": {
+   "channels": 26,
+   "new_channels": 2
+  },
+  "how this country became rich": {
+   "channels": 20,
+   "new_channels": 4
+  },
+  "why this country is so rich": {
+   "channels": 20,
+   "new_channels": 0
+  },
+  "the insane economics of": {
+   "channels": 8,
+   "new_channels": 0
+  },
+  "becoming the next superpower": {
+   "channels": 4,
+   "new_channels": 1
+  },
+  "without anyone noticing economy": {
+   "channels": 41,
+   "new_channels": 3
+  }
+ },
+ "new_channels": [
+  {
+   "channel_id": "UCG4Du2Vw0Tj-T8_Pt90qJwg",
+   "channel": "Hypo Room",
+   "name": "Hypo Room",
+   "joined": "2026-11-01",
+   "subscribers": "44.1K",
+   "video_count": 47,
+   "total_views": 8434706,
+   "country": "Serbia",
+   "queries": [
+    "becoming the next superpower"
+   ],
+   "hits": [
+    {
+     "video_id": "C69iHjMUzCo",
+     "title": "What If You Had Every Anime Hero's Superpower?",
+     "views": 93622,
+     "minutes": 20.7,
+     "published": "1d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC_iZHiSZPWNWv2U9vxVpTFg",
+   "channel": "Colossal Feats",
+   "name": "Colossal Feats",
+   "joined": "2026-10-28",
+   "subscribers": "14.1K",
+   "video_count": 12,
+   "total_views": 6518355,
+   "country": "United States",
+   "queries": [
+    "container shipping documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "FqUNH-Qxrrc",
+     "title": "Life Inside the World's Biggest Container Ship: Where the Crew Hides From Pirates",
+     "views": 63142,
+     "minutes": 20.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC0D2w4MJDTzx8ceT1YSbiTw",
+   "channel": "Ziro History",
+   "name": "Ziro History",
+   "joined": "2026-10-03",
+   "subscribers": "32.8K",
+   "video_count": 64,
+   "total_views": 4502049,
+   "country": "",
+   "queries": [
+    "why singapore is so rich"
+   ],
+   "hits": [
+    {
+     "video_id": "OwvHEXjmJ8g",
+     "title": "Why SINGAPORE Got Rich While MALAYSIA Stayed Poor in 47 minutes ",
+     "views": 13154,
+     "minutes": 47.1,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC01lusyy6kY3J2C6Gqzp1RQ",
+   "channel": "Beyond The Book",
+   "name": "Beyond The Book",
+   "joined": "2026-09-20",
+   "subscribers": "2.9K",
+   "video_count": 6,
+   "total_views": 3315856,
+   "country": "India",
+   "queries": [
+    "how this country became rich"
+   ],
+   "hits": [
+    {
+     "video_id": "wtLS8BTalaI",
+     "title": "Dubai History Documentary | How Dubai Became Rich | Dubai Documentary | Beyond The Book",
+     "views": 180971,
+     "minutes": 20.7,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCdyNZcgs1ZcFFM1cy4g04og",
+   "channel": "TSCS",
+   "name": "TSCS",
+   "joined": "2026-10-15",
+   "subscribers": "17K",
+   "video_count": 35,
+   "total_views": 3058367,
+   "country": "",
+   "queries": [
+    "indonesia economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "21-G0C_bXYI",
+     "title": "WTF Just Happened to Indonesia? (Worst Crash Since 1998)",
+     "views": 1457205,
+     "minutes": 18.2,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCnIBcNI7y8R3jqmHfVLbHVw",
+   "channel": "economy lives matter",
+   "name": "economy lives matter",
+   "joined": "2026-11-01",
+   "subscribers": "8.8K",
+   "video_count": 30,
+   "total_views": 2998177,
+   "country": "Germany",
+   "queries": [
+    "without anyone noticing economy"
+   ],
+   "hits": [
+    {
+     "video_id": "2Dbfs4mw0_I",
+     "title": "By 2030, Half of Men Will STOP Paying for Dates - Here\u2019s Who Really Pays the Price",
+     "views": 73771,
+     "minutes": 24.4,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCIu6wclO0k6SKhQX_OCOsyg",
+   "channel": "AmuniOS Decoded",
+   "name": "AmuniOS Decoded",
+   "joined": "2026-10-19",
+   "subscribers": "9.01K",
+   "video_count": 89,
+   "total_views": 2621537,
+   "country": "India",
+   "queries": [
+    "without anyone noticing economy"
+   ],
+   "hits": [
+    {
+     "video_id": "IeMYtcjuRYY",
+     "title": "Beyond Bollywood! Inside Shah Rukh Khan's Real Business Empire | Decoded",
+     "views": 15854,
+     "minutes": 20.1,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCkfiWhwRApzuRYK5NSgPzqQ",
+   "channel": "Dominomics",
+   "name": "Dominomics",
+   "joined": "2026-10-17",
+   "subscribers": "3.75K",
+   "video_count": 49,
+   "total_views": 878502,
+   "country": "Taiwan",
+   "queries": [
+    "southeast asia economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "dfO4XNpl49o",
+     "title": "Which Southeast Asian Economy Breaks First?",
+     "views": 102973,
+     "minutes": 12.0,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "2Ck8VNTNJMU",
+     "title": "Which Southeast Asian Economy Is Really Winning?",
+     "views": 80173,
+     "minutes": 10.6,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCZjHpEP6cRzEbg1uSkTkDdA",
+   "channel": "Billionaire Files",
+   "name": "Billionaire Files",
+   "joined": "2026-11-13",
+   "subscribers": "3.09K",
+   "video_count": 17,
+   "total_views": 642864,
+   "country": "",
+   "queries": [
+    "without anyone noticing economy"
+   ],
+   "hits": [
+    {
+     "video_id": "eOIF370IyIM",
+     "title": "How the Economy Actually Works (And Why Nobody Understands It)",
+     "views": 53518,
+     "minutes": 19.2,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCt_TJE1kOvcDQ4DldMVBjMg",
+   "channel": "Werk and Neu",
+   "name": "Werk",
+   "joined": "2026-10-29",
+   "subscribers": "476",
+   "video_count": 22,
+   "total_views": 369522,
+   "country": "France",
+   "queries": [
+    "indonesia economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "fLBnfxOkOAM",
+     "title": "Inside Indonesia's Economic Crisis",
+     "views": 67999,
+     "minutes": 9.4,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCztpWiyvgdM6l0SDz0OKIvA",
+   "channel": "Vietnam Frontlines and Vietnam Armory",
+   "name": "Vietnam Frontlines",
+   "joined": "2026-10-16",
+   "subscribers": "3.5K",
+   "video_count": 14,
+   "total_views": 359464,
+   "country": "",
+   "queries": [
+    "vietnam economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "xHl1FNYJdFc",
+     "title": "The Real Reason America Got Involved in Vietnam - It Wasn't Just Communism",
+     "views": 106024,
+     "minutes": 26.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCp_4jPuOy1m0zJnpL02wtyQ",
+   "channel": "Maritime Ledger",
+   "name": "Maritime Ledger",
+   "joined": "2026-11-25",
+   "subscribers": "1.6K",
+   "video_count": 18,
+   "total_views": 348462,
+   "country": "United States",
+   "queries": [
+    "how malaysia built",
+    "how this country became rich",
+    "port economics explained"
+   ],
+   "hits": [
+    {
+     "video_id": "KWJjVWiGuIM",
+     "title": "How Malaysia Built a Shipping Powerhouse (without anyone noticing)",
+     "views": 174470,
+     "minutes": 15.8,
+     "published": "7 days ago"
+    },
+    {
+     "video_id": "sOy-tL_yB18",
+     "title": "How Singapore Became The ONLY Developed Country In South East Asia",
+     "views": 31580,
+     "minutes": 20.4,
+     "published": "6d ago"
+    },
+    {
+     "video_id": "HGRlznh4bzU",
+     "title": "The Insane Economics of Singapore Ports",
+     "views": 30649,
+     "minutes": 15.7,
+     "published": "8 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLVrVQVEV1QIBYt7bRo-hSA",
+   "channel": "Knighted Fortunes",
+   "name": "Knighted Fortunes",
+   "joined": "2026-10-25",
+   "subscribers": "1.06K",
+   "video_count": 12,
+   "total_views": 270454,
+   "country": "United States",
+   "queries": [
+    "how malaysia built"
+   ],
+   "hits": [
+    {
+     "video_id": "mYKtRrqlcQc",
+     "title": "These Are The RICHEST MALAYSIAN Families In Australia...One Taxi Driver Built A CITY",
+     "views": 29651,
+     "minutes": 22.8,
+     "published": "12d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqxkDYsmulnahrfd5MTpHXg",
+   "channel": "Malaysia Secrets and 2 more",
+   "name": "Malaysia Secrets",
+   "joined": "2026-11-25",
+   "subscribers": "1.03K",
+   "video_count": 11,
+   "total_views": 231706,
+   "country": "Brazil",
+   "queries": [
+    "how malaysia built"
+   ],
+   "hits": [
+    {
+     "video_id": "RjNBW2ul0Ak",
+     "title": "Malaysia Megaprojects That Are Going To Transform the Country",
+     "views": 73936,
+     "minutes": 27.2,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3oTqYbDmkIA1NeMof8pIBw",
+   "channel": "In The Margins",
+   "name": "In The Margins",
+   "joined": "2026-10-29",
+   "subscribers": "719",
+   "video_count": 13,
+   "total_views": 186672,
+   "country": "",
+   "queries": [
+    "southeast asia economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "UJOCgiN11Oc",
+     "title": "Japan Was Broke \u2014 So How Did It Pay for Pearl Harbor?",
+     "views": 32954,
+     "minutes": 31.7,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2jQmI6vdJE7M0HP0n2N7Xg",
+   "channel": "Backbone Secrets",
+   "name": "Backbone Secrets",
+   "joined": "2026-11-29",
+   "subscribers": "569",
+   "video_count": 5,
+   "total_views": 175776,
+   "country": "Malaysia",
+   "queries": [
+    "how malaysia built"
+   ],
+   "hits": [
+    {
+     "video_id": "iGbUK_cSkhM",
+     "title": "How Malaysia Built an Aviation Powerhouse (without anyone noticing)",
+     "views": 161195,
+     "minutes": 14.1,
+     "published": "3 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLw6DlgRtNWVOwEzZSUNwEg",
+   "channel": "Market Autopsy",
+   "name": "Market Autopsy",
+   "joined": "2026-10-30",
+   "subscribers": "446",
+   "video_count": 23,
+   "total_views": 148167,
+   "country": "",
+   "queries": [
+    "indonesia economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "sRGvGXhCFd0",
+     "title": "Indonesia's $900 Billion Fund Just Lost Its Investment Chief. Who Broke Danantara?",
+     "views": 50149,
+     "minutes": 30.0,
+     "published": "3d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCmA1hsK5upFpetR8okKzbIQ",
+   "channel": "Tagalo and Motorsport33",
+   "name": "Tagalo",
+   "joined": "2026-11-15",
+   "subscribers": "559",
+   "video_count": 8,
+   "total_views": 136579,
+   "country": "Brazil",
+   "queries": [
+    "how malaysia built"
+   ],
+   "hits": [
+    {
+     "video_id": "5WDdpQJLNPg",
+     "title": "Why MAZDA Is Ending in Malaysia - And No One Can Save It",
+     "views": 24384,
+     "minutes": 20.1,
+     "published": "2d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCBtqW1GygalwSxB7OLScnpg",
+   "channel": "Malaysia After 55 and Faded Malaysia",
+   "name": "Malaysia After 55",
+   "joined": "2026-10-20",
+   "subscribers": "1.42K",
+   "video_count": 10,
+   "total_views": 133095,
+   "country": "Malaysia",
+   "queries": [
+    "malaysia economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "-ZBVnzFvDaU",
+     "title": "EPF Changes 2027: 5 New Rules That Hit Malaysians Over 50 the Hardest",
+     "views": 19660,
+     "minutes": 22.2,
+     "published": "7d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbWXgBWoNvWpjsKwr_ngRNg",
+   "channel": "Zeno History",
+   "name": "Zeno History",
+   "joined": "2026-11-08",
+   "subscribers": "623",
+   "video_count": 28,
+   "total_views": 133022,
+   "country": "United States",
+   "queries": [
+    "how this country became rich"
+   ],
+   "hits": [
+    {
+     "video_id": "LcbsEWhi_lI",
+     "title": "Why MAURITIUS Got Rich While FIJI Stayed Poor in 21 minutes",
+     "views": 67079,
+     "minutes": 20.9,
+     "published": "13d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC93k12wYBhaReJQrl3BSKiA",
+   "channel": "Britain Revealed",
+   "name": "Britain Revealed",
+   "joined": "2026-11-06",
+   "subscribers": "1.01K",
+   "video_count": 7,
+   "total_views": 115056,
+   "country": "Brazil",
+   "queries": [
+    "port economics explained"
+   ],
+   "hits": [
+    {
+     "video_id": "enINv2z7OXU",
+     "title": "The UK Is Planning a Mega Port That Could Transform Its Global Trade",
+     "views": 24479,
+     "minutes": 26.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCapEJwEIOuR0u4S2HT0_gYg",
+   "channel": "Catching Knives ",
+   "name": "Catching Knives ",
+   "joined": "2026-10-17",
+   "subscribers": "201",
+   "video_count": 8,
+   "total_views": 67161,
+   "country": "",
+   "queries": [
+    "how this country became rich"
+   ],
+   "hits": [
+    {
+     "video_id": "GqdUqYEDET4",
+     "title": "Which Poor Country Will Get Rich First?",
+     "views": 14319,
+     "minutes": 26.2,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqVMYl5u9JhzoN9mzF3owKw",
+   "channel": "Lost History",
+   "name": "Lost History",
+   "joined": "2026-11-04",
+   "subscribers": "200",
+   "video_count": 14,
+   "total_views": 26444,
+   "country": "United States",
+   "queries": [
+    "why singapore is so rich"
+   ],
+   "hits": [
+    {
+     "video_id": "hXwE6hBGL8k",
+     "title": "Why Did Singapore Get Rich While Jamaica Stayed Poor? In 34 Minutes",
+     "views": 23335,
+     "minutes": 34.0,
+     "published": "4w ago"
+    }
+   ]
+  }
+ ]
+}

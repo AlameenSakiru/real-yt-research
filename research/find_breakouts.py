@@ -181,6 +181,9 @@ def main():
     ap.add_argument("--since", required=True, help="keep channels created on/after YYYY-MM-DD")
     ap.add_argument("--pages", type=int, default=3, help="result pages per query (~20 each)")
     ap.add_argument("--min-views", type=int, default=20000, help="ignore videos below this")
+    ap.add_argument("--duration", type=int, default=2, choices=(2, 3),
+                    help="2 = over 20 min (default), 3 = 4-20 min")
+    ap.add_argument("--min-minutes", type=float, default=15, help="ignore shorter videos")
     args = ap.parse_args()
 
     with open(args.queries, encoding="utf-8") as f:
@@ -188,11 +191,11 @@ def main():
 
     videos = {}
     for sort in (3, 0):  # most viewed, then most relevant
-        sp = search_params(sort=sort)
+        sp = search_params(duration=args.duration, sort=sort)
         with cf.ThreadPoolExecutor(4) as pool:
             for q, vids in zip(queries, pool.map(lambda q: search(q, args.pages, sp), queries)):
                 for v in vids:
-                    if v["views"] >= args.min_views and v["minutes"] >= 15:
+                    if v["views"] >= args.min_views and v["minutes"] >= args.min_minutes:
                         videos.setdefault(v["video_id"], dict(v, query=q))
                 print(f"[{'views' if sort else 'relevance'}] {q}: {len(vids)} videos", file=sys.stderr)
 
