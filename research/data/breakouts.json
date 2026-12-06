@@ -1,0 +1,2636 @@
+{
+ "since": "2026-08-01",
+ "queries": [
+  "history documentary",
+  "the entire history of",
+  "what life was like in medieval times",
+  "boring history for sleep",
+  "ancient civilizations documentary",
+  "ww2 documentary",
+  "true crime documentary",
+  "unsolved mysteries documentary",
+  "internet mysteries iceberg explained",
+  "lost media documentary",
+  "business documentary rise and fall",
+  "the rise and fall of company",
+  "scam documentary",
+  "how he made billions documentary",
+  "personal finance explained",
+  "economics explained",
+  "geopolitics explained",
+  "why this country is collapsing",
+  "space documentary",
+  "science explained documentary",
+  "engineering disaster documentary",
+  "how it's made factory documentary",
+  "disaster documentary",
+  "shipwreck documentary",
+  "survival story explained",
+  "mountaineering disaster documentary",
+  "cave diving disaster",
+  "plane crash investigation documentary",
+  "ai explained documentary",
+  "tech documentary",
+  "video game documentary",
+  "video game retrospective",
+  "the downfall of youtuber documentary",
+  "movie franchise retrospective",
+  "anime lore explained",
+  "football documentary",
+  "nba documentary",
+  "car documentary",
+  "mythology explained",
+  "philosophy explained",
+  "psychology explained",
+  "dark psychology",
+  "bible stories explained",
+  "horror stories narrated",
+  "reddit stories narrated",
+  "animal documentary",
+  "deep sea documentary"
+ ],
+ "videos_scanned": 1726,
+ "channels_scanned": 1088,
+ "channels_without_join_date": 0,
+ "per_query": {
+  "history documentary": {
+   "channels": 42,
+   "new_channels": 3
+  },
+  "the entire history of": {
+   "channels": 34,
+   "new_channels": 4
+  },
+  "what life was like in medieval times": {
+   "channels": 17,
+   "new_channels": 0
+  },
+  "boring history for sleep": {
+   "channels": 15,
+   "new_channels": 2
+  },
+  "ancient civilizations documentary": {
+   "channels": 26,
+   "new_channels": 1
+  },
+  "ww2 documentary": {
+   "channels": 35,
+   "new_channels": 7
+  },
+  "true crime documentary": {
+   "channels": 50,
+   "new_channels": 6
+  },
+  "unsolved mysteries documentary": {
+   "channels": 22,
+   "new_channels": 1
+  },
+  "internet mysteries iceberg explained": {
+   "channels": 18,
+   "new_channels": 1
+  },
+  "lost media documentary": {
+   "channels": 22,
+   "new_channels": 1
+  },
+  "business documentary rise and fall": {
+   "channels": 27,
+   "new_channels": 4
+  },
+  "the rise and fall of company": {
+   "channels": 16,
+   "new_channels": 3
+  },
+  "scam documentary": {
+   "channels": 44,
+   "new_channels": 3
+  },
+  "how he made billions documentary": {
+   "channels": 17,
+   "new_channels": 1
+  },
+  "personal finance explained": {
+   "channels": 27,
+   "new_channels": 1
+  },
+  "economics explained": {
+   "channels": 25,
+   "new_channels": 2
+  },
+  "geopolitics explained": {
+   "channels": 35,
+   "new_channels": 1
+  },
+  "why this country is collapsing": {
+   "channels": 19,
+   "new_channels": 1
+  },
+  "space documentary": {
+   "channels": 34,
+   "new_channels": 1
+  },
+  "science explained documentary": {
+   "channels": 24,
+   "new_channels": 4
+  },
+  "engineering disaster documentary": {
+   "channels": 13,
+   "new_channels": 0
+  },
+  "how it's made factory documentary": {
+   "channels": 11,
+   "new_channels": 2
+  },
+  "disaster documentary": {
+   "channels": 37,
+   "new_channels": 4
+  },
+  "shipwreck documentary": {
+   "channels": 32,
+   "new_channels": 8
+  },
+  "survival story explained": {
+   "channels": 36,
+   "new_channels": 3
+  },
+  "mountaineering disaster documentary": {
+   "channels": 23,
+   "new_channels": 0
+  },
+  "cave diving disaster": {
+   "channels": 3,
+   "new_channels": 0
+  },
+  "plane crash investigation documentary": {
+   "channels": 20,
+   "new_channels": 2
+  },
+  "ai explained documentary": {
+   "channels": 28,
+   "new_channels": 0
+  },
+  "tech documentary": {
+   "channels": 26,
+   "new_channels": 0
+  },
+  "video game documentary": {
+   "channels": 37,
+   "new_channels": 1
+  },
+  "video game retrospective": {
+   "channels": 41,
+   "new_channels": 0
+  },
+  "the downfall of youtuber documentary": {
+   "channels": 26,
+   "new_channels": 0
+  },
+  "movie franchise retrospective": {
+   "channels": 23,
+   "new_channels": 0
+  },
+  "anime lore explained": {
+   "channels": 33,
+   "new_channels": 0
+  },
+  "football documentary": {
+   "channels": 35,
+   "new_channels": 1
+  },
+  "nba documentary": {
+   "channels": 33,
+   "new_channels": 3
+  },
+  "car documentary": {
+   "channels": 26,
+   "new_channels": 0
+  },
+  "mythology explained": {
+   "channels": 12,
+   "new_channels": 1
+  },
+  "philosophy explained": {
+   "channels": 31,
+   "new_channels": 2
+  },
+  "psychology explained": {
+   "channels": 24,
+   "new_channels": 4
+  },
+  "dark psychology": {
+   "channels": 29,
+   "new_channels": 5
+  },
+  "bible stories explained": {
+   "channels": 31,
+   "new_channels": 9
+  },
+  "horror stories narrated": {
+   "channels": 18,
+   "new_channels": 0
+  },
+  "reddit stories narrated": {
+   "channels": 14,
+   "new_channels": 1
+  },
+  "animal documentary": {
+   "channels": 28,
+   "new_channels": 5
+  },
+  "deep sea documentary": {
+   "channels": 25,
+   "new_channels": 6
+  }
+ },
+ "new_channels": [
+  {
+   "channel_id": "UCqFxTO3kiOaKtDGoFt7HimQ",
+   "channel": "Nino",
+   "joined": "2026-09-26",
+   "subscribers": "20.4K",
+   "video_count": 123,
+   "total_views": 18116759,
+   "country": "Germany",
+   "queries": [
+    "the entire history of"
+   ],
+   "hits": [
+    {
+     "video_id": "OyeRd6-wGkA",
+     "title": "the entire history of gta 5, i guess",
+     "views": 496128,
+     "minutes": 52.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCFGjZVRPYVGfJzdOSrUzrdQ",
+   "channel": "Ani Explainer Hindi",
+   "joined": "2026-08-19",
+   "subscribers": "14.8K",
+   "video_count": 34,
+   "total_views": 12840588,
+   "country": "India",
+   "queries": [
+    "business documentary rise and fall"
+   ],
+   "hits": [
+    {
+     "video_id": "2Ii_2TntY64",
+     "title": "How Hero Honda Split | Fall of a Legendary Partnership | Business Case Study",
+     "views": 749782,
+     "minutes": 20.0,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC0V06QlUO2llXXZKhJ4kc0A",
+   "channel": "CEO Drama Hindi",
+   "joined": "2026-10-12",
+   "subscribers": "24K",
+   "video_count": 4,
+   "total_views": 7377820,
+   "country": "India",
+   "queries": [
+    "survival story explained"
+   ],
+   "hits": [
+    {
+     "video_id": "mk0FK_Djx98",
+     "title": "Poor Guy Stranded On Desert Island Activates Survival System, 4 Beauties Fight To \"Battle\" Him!",
+     "views": 2679656,
+     "minutes": 174.3,
+     "published": "9d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCfDPwaVu8uF1_C4_uy6ntVw",
+   "channel": "Rewynd3D",
+   "joined": "2026-10-18",
+   "subscribers": "15K",
+   "video_count": 119,
+   "total_views": 6837952,
+   "country": "India",
+   "queries": [
+    "disaster documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "Q_FxACX_0Qw",
+     "title": "The Challenger Disaster: What Happened Inside the Crew Cabin",
+     "views": 551892,
+     "minutes": 25.1,
+     "published": "12d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXuajBBk_lhdQH3FRQfd5GA",
+   "channel": "Finance Stack and 2 more",
+   "joined": "2026-10-26",
+   "subscribers": "18.9K",
+   "video_count": 37,
+   "total_views": 6585557,
+   "country": "United Kingdom",
+   "queries": [
+    "why this country is collapsing"
+   ],
+   "hits": [
+    {
+     "video_id": "y2yzWyB6mWM",
+     "title": "If The AI Bubble Pops, Does The Global Economy Collapse?",
+     "views": 333644,
+     "minutes": 20.6,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "iGXXZrr4qew",
+     "title": "When The AI Bubble Pops, These Countries Go Bankrupt First",
+     "views": 135539,
+     "minutes": 24.2,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "nVmyOBcm06E",
+     "title": "Every Financial Bubble Explained (including AI)",
+     "views": 23753,
+     "minutes": 28.6,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC_iZHiSZPWNWv2U9vxVpTFg",
+   "channel": "Colossal Feats",
+   "joined": "2026-10-28",
+   "subscribers": "14.1K",
+   "video_count": 12,
+   "total_views": 6518355,
+   "country": "United States",
+   "queries": [
+    "disaster documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "ynSoy3NtHYA",
+     "title": "Life Inside the World\u2019s Biggest Nuclear Icebreaker: Trapped in Arctic Ice at -40\u00b0",
+     "views": 525408,
+     "minutes": 20.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCtJ0DuSqk9r6utUA7Fwoa4Q",
+   "channel": "The War They Filmed",
+   "joined": "2026-10-22",
+   "subscribers": "10.4K",
+   "video_count": 43,
+   "total_views": 6506892,
+   "country": "Thailand",
+   "queries": [
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "GcBoV-RO-j0",
+     "title": "Midway 1942: The Morning America Turned the Tide | Real Color Footage",
+     "views": 1302211,
+     "minutes": 29.2,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "I5qNlOhOcdI",
+     "title": "Iwo Jima 1945: 36 Days of Savage Fighting | Real Color WW2 Documentary",
+     "views": 608400,
+     "minutes": 32.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCUBJdJFqZJdSkEGJ96-hPxQ",
+   "channel": "Bodycam Rico",
+   "joined": "2026-10-16",
+   "subscribers": "10.9K",
+   "video_count": 15,
+   "total_views": 6461989,
+   "country": "",
+   "queries": [
+    "scam documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "QJEONo4G17I",
+     "title": "Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce",
+     "views": 349665,
+     "minutes": 20.6,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCIKlsCSxKHNADQgNEyLY1tQ",
+   "channel": "The Backstory",
+   "joined": "2026-10-16",
+   "subscribers": "19.9K",
+   "video_count": 31,
+   "total_views": 5154400,
+   "country": "United States",
+   "queries": [
+    "business documentary rise and fall",
+    "history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "W-qb_e2nXBE",
+     "title": "What Really Happened to Every Product Trump Put His Name On",
+     "views": 907834,
+     "minutes": 28.6,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "W5t4gKJUD0c",
+     "title": "What Really Happened to Every Casino Trump Put His Name On",
+     "views": 480111,
+     "minutes": 28.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCR1p6wj-IYFiZ77D5zPy0jA",
+   "channel": "Captain Factory and Captain Discovery",
+   "joined": "2026-08-18",
+   "subscribers": "21.9K",
+   "video_count": 41,
+   "total_views": 5036475,
+   "country": "United States",
+   "queries": [
+    "how it's made factory documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "Tiia4ljHCOM",
+     "title": "How It\u2019s Made: Cigarettes, Coffee Pods & Tea Bags",
+     "views": 439502,
+     "minutes": 31.9,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "Jy-a6dfLE_k",
+     "title": "How It\u2019s Made: Levi\u2019s Jeans, Leather Boots & Carhartt Work Jackets",
+     "views": 211748,
+     "minutes": 34.9,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "P_XLID-9Q38",
+     "title": "How It\u2019s Made: Gold, Diamonds & Rolex Watches",
+     "views": 161466,
+     "minutes": 32.8,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "b8kPuRS4V5c",
+     "title": "How It\u2019s Made: Macy\u2019s Thanksgiving Day Parade Floats & Giant Balloons",
+     "views": 152507,
+     "minutes": 35.3,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "DFMEq2bcCQc",
+     "title": "How It\u2019s Made: Michelin Tires, Car Batteries & Golf Balls",
+     "views": 111746,
+     "minutes": 30.9,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "S7WZrPd6ZLI",
+     "title": "How It\u2019s Made: Natural Diamonds, Platinum & Copper",
+     "views": 72747,
+     "minutes": 64.1,
+     "published": "13d ago"
+    },
+    {
+     "video_id": "axUAB0zxgmE",
+     "title": "How It\u2019s Made: Rolls Royce, Wheels, BMW Cars, Armored Beast & Tanks",
+     "views": 71459,
+     "minutes": 62.7,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "zj21SyTQ-Ew",
+     "title": "How It\u2019s Made: Adidas Shoes, The North Face Backpack & Nitrile Gloves",
+     "views": 31189,
+     "minutes": 34.3,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCoZEncvPKBa4aXzeY-2Feow",
+   "channel": "Nature Decoded Lab",
+   "joined": "2026-09-01",
+   "subscribers": "11.8K",
+   "video_count": 19,
+   "total_views": 4703212,
+   "country": "India",
+   "queries": [
+    "deep sea documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "HQglEzAKbLw",
+     "title": "The  Darkest Secret of Pacific Ocean | \u092a\u094d\u0930\u0936\u093e\u0902\u0924 \u092e\u0939\u093e\u0938\u093e\u0917\u0930 \u0915\u0940 \u0917\u0939\u0930\u093e\u0907\u092f\u094b\u0902 \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u091b\u093f\u092a\u093e \u0939\u0948?",
+     "views": 461772,
+     "minutes": 25.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC0D2w4MJDTzx8ceT1YSbiTw",
+   "channel": "Ziro History",
+   "joined": "2026-10-03",
+   "subscribers": "32.8K",
+   "video_count": 64,
+   "total_views": 4502049,
+   "country": "",
+   "queries": [
+    "the entire history of"
+   ],
+   "hits": [
+    {
+     "video_id": "LU4ug80Kj0M",
+     "title": "The ENTIRE History of Greek Mythology in 55 minutes ",
+     "views": 238669,
+     "minutes": 55.0,
+     "published": "1mo ago"
+    },
+    {
+     "video_id": "6CBTbeid4Fo",
+     "title": "The ENTIRE History of Native America in 38 minutes ",
+     "views": 50561,
+     "minutes": 38.3,
+     "published": "2d ago"
+    },
+    {
+     "video_id": "5q4ucXPqWsw",
+     "title": "The Entire History of the United Kingdom in 37 minutes ",
+     "views": 43681,
+     "minutes": 37.7,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "E7X5xcAfJK4",
+     "title": "The Entire History of Saudi Arabia in 41 minutes ",
+     "views": 32944,
+     "minutes": 41.0,
+     "published": "7 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCD1BasgnltyEaAuaePjEjwA",
+   "channel": "Lived Inside",
+   "joined": "2026-10-01",
+   "subscribers": "13.8K",
+   "video_count": 17,
+   "total_views": 4313047,
+   "country": "",
+   "queries": [
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "5cucoNoffvw",
+     "title": "The Real Life Inside a T-34 in the Russian Winter",
+     "views": 1349495,
+     "minutes": 23.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3BTP2FmssM9YAt2QIe6u4A",
+   "channel": "The Unseen Earth",
+   "joined": "2026-08-07",
+   "subscribers": "8.29K",
+   "video_count": 61,
+   "total_views": 4155637,
+   "country": "United States",
+   "queries": [
+    "animal documentary",
+    "deep sea documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "cby3dSdJUbc",
+     "title": "DEEP SEA CREATURES | The World Beyond The Searchlight | FULL DOCUMENTARY",
+     "views": 152278,
+     "minutes": 180.0,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "iNu481UBv4s",
+     "title": "SEAFLOOR CREATURES | Where the Ocean's Strangest Animals Hide in Plain Sight | FULL DOCUMENTARY",
+     "views": 91860,
+     "minutes": 193.4,
+     "published": "10 days ago"
+    },
+    {
+     "video_id": "g3V4y7z2VIc",
+     "title": "OCEAN CAMOUFLAGE | The Ocean's Most Mysterious Masters of Disguise | FULL DOCUMENTARY",
+     "views": 22484,
+     "minutes": 183.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2YHYn047fkAob8Od3leQjw",
+   "channel": "Ethos",
+   "joined": "2026-10-07",
+   "subscribers": "34.7K",
+   "video_count": 45,
+   "total_views": 4024825,
+   "country": "India",
+   "queries": [
+    "the entire history of"
+   ],
+   "hits": [
+    {
+     "video_id": "oxkl8knOUgw",
+     "title": "The ENTIRE History of the Crusades in 54 minutes ",
+     "views": 443201,
+     "minutes": 54.5,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "6uefVelF9sI",
+     "title": "The ENTIRE History of the VIKINGS in 50 minutes ",
+     "views": 290989,
+     "minutes": 50.2,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "gwWvgvo9_DQ",
+     "title": "The ENTIRE History of PRUSSIA in 50 minutes",
+     "views": 272538,
+     "minutes": 50.4,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "S-74wZUZdMg",
+     "title": "The ENTIRE History of  PERSIAN Empire in 58 minutes",
+     "views": 71308,
+     "minutes": 58.6,
+     "published": "1mo ago"
+    },
+    {
+     "video_id": "nylHaRDnIBY",
+     "title": "The ENTIRE History of the Pirates (Golden Age of Piracy) in 45 minutes",
+     "views": 44600,
+     "minutes": 45.0,
+     "published": "9d ago"
+    },
+    {
+     "video_id": "6WJX3b5dyBE",
+     "title": "The ENTIRE history of Attila and the Huns in 50 minutes",
+     "views": 26386,
+     "minutes": 50.1,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCAKhP83DFTK-YxySFRCOenw",
+   "channel": "CrimeTV and 2 more",
+   "joined": "2026-08-12",
+   "subscribers": "8.92K",
+   "video_count": 124,
+   "total_views": 3545186,
+   "country": "United States",
+   "queries": [
+    "scam documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "ju0XNuigyTE",
+     "title": "She Thought She\u2019d Found Love, Then the Scam Began | Love Rats 101",
+     "views": 804853,
+     "minutes": 45.2,
+     "published": "2 months ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC-Oj3LZFgZ6a7bL4umXKcQQ",
+   "channel": "Clara Vance Psychology",
+   "joined": "2026-09-13",
+   "subscribers": "22.5K",
+   "video_count": 33,
+   "total_views": 3503717,
+   "country": "",
+   "queries": [
+    "psychology explained"
+   ],
+   "hits": [
+    {
+     "video_id": "rl0-cGmCelQ",
+     "title": "Why Smart Retirees Just Want to Stay Home Psychology Explained",
+     "views": 412855,
+     "minutes": 22.2,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCTGtW0GJGYvkMdU1HDAPa3g",
+   "channel": "\u0628\u0633\u064a\u0637",
+   "joined": "2026-10-12",
+   "subscribers": "33.5K",
+   "video_count": 9,
+   "total_views": 3423512,
+   "country": "Canada",
+   "queries": [
+    "the entire history of"
+   ],
+   "hits": [
+    {
+     "video_id": "Fb4DWUi23Q8",
+     "title": "The Complete History of Russia \u2014 From Its Foundation to the Last Tsar",
+     "views": 285454,
+     "minutes": 25.2,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC25qgftg1KoQBA4AkKjDZzQ",
+   "channel": "EL ORIGEN and ALMENA",
+   "joined": "2026-10-30",
+   "subscribers": "9.21K",
+   "video_count": 17,
+   "total_views": 3081863,
+   "country": "Spain",
+   "queries": [
+    "ancient civilizations documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "udzlKEj87RE",
+     "title": "Before the Mayans and Aztecs: The Olmecs, Mexico's mother culture",
+     "views": 906231,
+     "minutes": 71.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCCV4lOCUGfgzKVbVrKC7Iug",
+   "channel": "Bible Spark and Paths of the Bible",
+   "joined": "2026-09-03",
+   "subscribers": "20.2K",
+   "video_count": 24,
+   "total_views": 2955843,
+   "country": "United States",
+   "queries": [
+    "bible stories explained"
+   ],
+   "hits": [
+    {
+     "video_id": "sJbpJPVrFCs",
+     "title": "The Book of REVELATION Like You've Never Seen It | Full Movie 4K (2026)",
+     "views": 574370,
+     "minutes": 114.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCB389sx-L4Jiy79-K0kGUiA",
+   "channel": "Fault Lines Official",
+   "joined": "2026-10-25",
+   "subscribers": "11.1K",
+   "video_count": 33,
+   "total_views": 2893042,
+   "country": "Brazil",
+   "queries": [
+    "plane crash investigation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "O2I5drYXV0k",
+     "title": "The Florida Learjet Crash: The Complete Investigation (New Details)",
+     "views": 91427,
+     "minutes": 38.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC6XttXfeDtVaCnEMCfmerAA",
+   "channel": "The Scripture Trail",
+   "joined": "2026-09-03",
+   "subscribers": "10.8K",
+   "video_count": 24,
+   "total_views": 2880717,
+   "country": "United States",
+   "queries": [
+    "bible stories explained"
+   ],
+   "hits": [
+    {
+     "video_id": "G5eX8kQILNg",
+     "title": "Who Are Gog and Magog? A Prophecy Scholars Still Can\u2019t Explain",
+     "views": 753752,
+     "minutes": 71.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCuuGwEPdcq38ZycoeI4T58g",
+   "channel": "Forever Moments",
+   "joined": "2026-08-01",
+   "subscribers": "2.06K",
+   "video_count": 66,
+   "total_views": 2803472,
+   "country": "",
+   "queries": [
+    "bible stories explained"
+   ],
+   "hits": [
+    {
+     "video_id": "Qj-SNsRaLDQ",
+     "title": "Samson (2026) The Strongest Man in the Bible | Full Biblical Movie 4K",
+     "views": 284610,
+     "minutes": 25.1,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC5sqx7PHoJ1qBmau7Zw74OA",
+   "channel": "YogiFlix",
+   "joined": "2026-08-31",
+   "subscribers": "3.16K",
+   "video_count": 24,
+   "total_views": 2602928,
+   "country": "",
+   "queries": [
+    "survival story explained"
+   ],
+   "hits": [
+    {
+     "video_id": "tzhuDnpldEI",
+     "title": "Centigrade",
+     "views": 309910,
+     "minutes": 20.1,
+     "published": "12d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCK8DqZ6fKD7V_Rs_vOguslA",
+   "channel": "The History Deco",
+   "joined": "2026-10-01",
+   "subscribers": "2.11K",
+   "video_count": 14,
+   "total_views": 2434252,
+   "country": "India",
+   "queries": [
+    "history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "KV9jEH_ociI",
+     "title": "India Without Electricity | What Were Nights Like 150 Years Ago? | Full Documentary",
+     "views": 1542955,
+     "minutes": 22.6,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCFu8guMI0-rd-ZNUFv-MK3Q",
+   "channel": "Cradle of the Wild",
+   "joined": "2026-10-26",
+   "subscribers": "7.47K",
+   "video_count": 9,
+   "total_views": 2140392,
+   "country": "United States",
+   "queries": [
+    "animal documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "x35KEv2TQg0",
+     "title": "Abandoned on His First Day of Life\u2026 His Own Mother Lets Him Fall | Golden Lion Tamarin Documentary",
+     "views": 481230,
+     "minutes": 32.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCZ30PyBGwK2xQ1X8bNZWBXA",
+   "channel": "Wildlife Wonders 4K",
+   "joined": "2026-08-17",
+   "subscribers": "7.56K",
+   "video_count": 39,
+   "total_views": 1896682,
+   "country": "United States",
+   "queries": [
+    "deep sea documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "rSpQPCLSuxU",
+     "title": "The Bermuda Triangle: What Really Lies Beneath the Mysterious Sea?",
+     "views": 259168,
+     "minutes": 226.3,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "obtpC_hFAEs",
+     "title": "The Deep Ocean: The Hidden World Living on the Seafloor",
+     "views": 44360,
+     "minutes": 205.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC98QQE08ZgIHCWF6V8WcQdg",
+   "channel": "Jam Ground",
+   "joined": "2026-10-02",
+   "subscribers": "3.48K",
+   "video_count": 4,
+   "total_views": 1637229,
+   "country": "",
+   "queries": [
+    "video game documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "wglOINHVWWo",
+     "title": "Complete Story of GTA VI Explained in Hindi",
+     "views": 689242,
+     "minutes": 40.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCNezNiDd1tp6t1ZMEsOZIoA",
+   "channel": "Panther & Film",
+   "joined": "2026-09-30",
+   "subscribers": "3.85K",
+   "video_count": 21,
+   "total_views": 1592801,
+   "country": "United States",
+   "queries": [
+    "disaster documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "gF4zC_UFbK4",
+     "title": "This Movie is Based on True Events! They get into a disaster and are forced to survive | Drama \ud83c\udfac",
+     "views": 559046,
+     "minutes": 94.0,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCT_gj1PLZNis4dSh2RZFZVg",
+   "channel": "Dozeology",
+   "joined": "2026-10-20",
+   "subscribers": "12K",
+   "video_count": 40,
+   "total_views": 1581394,
+   "country": "United States",
+   "queries": [
+    "science explained documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "8aCo8L7YhXM",
+     "title": "Coal: The Strangest Fuel Earth Ever Made",
+     "views": 84361,
+     "minutes": 123.5,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCCWCjmlfJe0M14Fy-iwHDBw",
+   "channel": "True Crime Outcome",
+   "joined": "2026-11-09",
+   "subscribers": "9.5K",
+   "video_count": 6,
+   "total_views": 1496018,
+   "country": "",
+   "queries": [
+    "true crime documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "bKx3OGC7rz4",
+     "title": "Investigators Couldn't Believe What They Found in The Bathtub | True Crime Documentary",
+     "views": 1107649,
+     "minutes": 25.9,
+     "published": "5 days ago"
+    },
+    {
+     "video_id": "-7xAcj7EgC4",
+     "title": "97% Of People Couldn't Finish Watching This Video | True Crime Documentary",
+     "views": 378563,
+     "minutes": 43.7,
+     "published": "10 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCet_fjbmYvPu8PPrL2uAhZg",
+   "channel": "Old History Nights and 3 more",
+   "joined": "2026-08-21",
+   "subscribers": "8.35K",
+   "video_count": 99,
+   "total_views": 1452046,
+   "country": "United Kingdom",
+   "queries": [
+    "boring history for sleep"
+   ],
+   "hits": [
+    {
+     "video_id": "KSIno36Llhw",
+     "title": "What Ordinary Life Was Like Inside an Ice Age Cave, 20,000 Years Ago | History for Sleep",
+     "views": 85001,
+     "minutes": 222.0,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCDPR44LfwCdTsm5rDGnzZQg",
+   "channel": "Whiteout Wildlife",
+   "joined": "2026-11-18",
+   "subscribers": "2.05K",
+   "video_count": 7,
+   "total_views": 1441730,
+   "country": "United States",
+   "queries": [
+    "animal documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "HZTmnDIekyY",
+     "title": "WILD MGAHINGA | Why a Baboon Troop Swarms a Silverback at the Last Tree | Wildlife Documentary",
+     "views": 761419,
+     "minutes": 30.4,
+     "published": "3d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC1ox1C-X1xqCEnYAox7IsAg",
+   "channel": "Science Retold and 2 more",
+   "joined": "2026-08-12",
+   "subscribers": "3.52K",
+   "video_count": 79,
+   "total_views": 1418500,
+   "country": "United States",
+   "queries": [
+    "science explained documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "QLnQFthLYi4",
+     "title": "How Avogadro's Number Was Discovered",
+     "views": 72330,
+     "minutes": 21.4,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCFLHDW57tDiazciFAKwtY6w",
+   "channel": "Lightbox Documentaries",
+   "joined": "2026-11-04",
+   "subscribers": "7.15K",
+   "video_count": 31,
+   "total_views": 1404654,
+   "country": "South Africa",
+   "queries": [
+    "business documentary rise and fall"
+   ],
+   "hits": [
+    {
+     "video_id": "yfcMmxEcTsQ",
+     "title": "They Sold the Dream: The Rise and Fall of Forex Gurus",
+     "views": 71756,
+     "minutes": 36.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbuIwamwduCLtuiG2NYVMQw",
+   "channel": "Airborne Aviation",
+   "joined": "2026-10-11",
+   "subscribers": "2.55K",
+   "video_count": 30,
+   "total_views": 1334794,
+   "country": "",
+   "queries": [
+    "plane crash investigation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "B2sMJKp1-XQ",
+     "title": "The Learjet Mystery Finally SOLVED? (It Was Not the Crew's Fault)",
+     "views": 86841,
+     "minutes": 21.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3GsUpgXMoL0ZbHlNQVjRmg",
+   "channel": "One Documentary",
+   "joined": "2026-09-02",
+   "subscribers": "6.11K",
+   "video_count": 34,
+   "total_views": 1302862,
+   "country": "United States",
+   "queries": [
+    "disaster documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "kjgOoCvmyOQ",
+     "title": "THE LISBON TRAGEDY: Europe\u2019s Richest City, Gone in a Single Morning",
+     "views": 554206,
+     "minutes": 52.5,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "Z7_P0tCpRIc",
+     "title": "THE VAJONT TRAGEDY: The 250-Meter Wave That Wiped Out a Town | Full Documentary",
+     "views": 114084,
+     "minutes": 47.3,
+     "published": "2 months ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCzG5opghptFgBPxyTDLys9g",
+   "channel": "InsideWorldWarTwo and 2 more",
+   "joined": "2026-08-10",
+   "subscribers": "8.91K",
+   "video_count": 17,
+   "total_views": 1257140,
+   "country": "United States",
+   "queries": [
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "B9aHz4XJGXg",
+     "title": "Battle of Midway in Color: Real Footage John Ford Filmed Under Fire",
+     "views": 426943,
+     "minutes": 42.2,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXXN4ViOUmQqW-Kj0ybEotw",
+   "channel": "Business Kadhaipom",
+   "joined": "2026-10-06",
+   "subscribers": "3.28K",
+   "video_count": 10,
+   "total_views": 1160701,
+   "country": "India",
+   "queries": [
+    "business documentary rise and fall"
+   ],
+   "hits": [
+    {
+     "video_id": "28qoiITB5Dg",
+     "title": "India's Biggest Eye Hospital Vasan \u0bb5\u0bc0\u0bb4\u0bcd\u0ba8\u0bcd\u0ba4 \u0b89\u0ba3\u0bcd\u0bae\u0bc8 \u0b95\u0ba4\u0bc8 | Tamil Business Case Study ",
+     "views": 879232,
+     "minutes": 21.8,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCUd4r3dx7qISkHklC_oB16w",
+   "channel": "Sleepy Lost World",
+   "joined": "2026-09-08",
+   "subscribers": "8.55K",
+   "video_count": 67,
+   "total_views": 1141913,
+   "country": "United States",
+   "queries": [
+    "boring history for sleep"
+   ],
+   "hits": [
+    {
+     "video_id": "rjvIB2QUhis",
+     "title": "How an Ordinary Family Survived the Great Blizzard of 1888 | History for Sleep",
+     "views": 118425,
+     "minutes": 183.5,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCiDorOLEiU0q22teqW2lpMw",
+   "channel": "\u042d\u0445\u043e \u0424\u0440\u043e\u043d\u0442\u0430",
+   "joined": "2026-10-24",
+   "subscribers": "1.27K",
+   "video_count": 10,
+   "total_views": 1113643,
+   "country": "Russia",
+   "queries": [
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "mRuYPIMtDEA",
+     "title": "\u042f\u043f\u043e\u043d\u0441\u043a\u0438\u0439 \u0421\u0430\u043c\u043e\u043b\u0451\u0442-\u0421\u043c\u0435\u0440\u0442\u043d\u0438\u043a \u00ab\u041e\u043a\u0430\u00bb: \u0427\u0442\u043e \u0427\u0443\u0432\u0441\u0442\u0432\u043e\u0432\u0430\u043b \u041f\u0438\u043b\u043e\u0442 \u041a\u0430\u043c\u0438\u043a\u0430\u0434\u0437\u0435 \u041f\u0435\u0440\u0435\u0434 \u041f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u043c \u041f\u043e\u043b\u0451\u0442\u043e\u043c?",
+     "views": 958283,
+     "minutes": 32.0,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLvFckmS3xBDoLdTmf4HinQ",
+   "channel": "\u0bb5\u0bbe\u0b9a\u0b95\u0ba9\u0bcd",
+   "joined": "2026-09-10",
+   "subscribers": "4.85K",
+   "video_count": 97,
+   "total_views": 1093782,
+   "country": "India",
+   "queries": [
+    "psychology explained"
+   ],
+   "hits": [
+    {
+     "video_id": "7vojgcqs97s",
+     "title": "Influence: The Psychology of Persuasion | Psychological Secrets to Make Anyone Agree",
+     "views": 268820,
+     "minutes": 22.9,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCOw_gRnSAX_nThf0SKOzDxA",
+   "channel": "Scripture Veil",
+   "joined": "2026-08-20",
+   "subscribers": "4.56K",
+   "video_count": 27,
+   "total_views": 1062467,
+   "country": "",
+   "queries": [
+    "bible stories explained"
+   ],
+   "hits": [
+    {
+     "video_id": "pWBWl4DTGx0",
+     "title": "The Nephilim \u2014 The Untold Story Before the Flood | Full Bible Movie ",
+     "views": 173925,
+     "minutes": 21.0,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCB7GLDrmawLR-4_o6l-jK8Q",
+   "channel": "GalacticEcho HFYy",
+   "joined": "2026-11-15",
+   "subscribers": "1.86K",
+   "video_count": 97,
+   "total_views": 1054951,
+   "country": "",
+   "queries": [
+    "reddit stories narrated"
+   ],
+   "hits": [
+    {
+     "video_id": "Td2cudWyaB4",
+     "title": "Earth's Last Warning: 'STOP ATTACKING OR WE STOP PRETENDING TO BE COURTEOUS' | HFY Sci-Fi Story",
+     "views": 113624,
+     "minutes": 44.6,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCHuT42wxxfhgtGY9y3DRuaw",
+   "channel": "Deeply Criminal",
+   "joined": "2026-08-17",
+   "subscribers": "4.54K",
+   "video_count": 48,
+   "total_views": 1013622,
+   "country": "United States",
+   "queries": [
+    "true crime documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "6xoS7RPBQ0M",
+     "title": "She Thought No One Would Ever Know Her Dark Secrets...But What Her Lover Did Changed Everything",
+     "views": 277380,
+     "minutes": 33.4,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "V8sdKZoEU4c",
+     "title": "CAUTION!!! This Story Is Extremely Disturbing | The Coleman Family Murder",
+     "views": 159232,
+     "minutes": 35.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCdmRW48Usqo_SzW6Tb9P3-w",
+   "channel": "Sargasso Films",
+   "joined": "2026-10-03",
+   "subscribers": "3.96K",
+   "video_count": 23,
+   "total_views": 986695,
+   "country": "United States",
+   "queries": [
+    "shipwreck documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "MMF6VVy-i9w",
+     "title": "The Terrifying Reality Of The Great Lake With The Most Shipwrecks",
+     "views": 33747,
+     "minutes": 127.0,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "y707TnSvNEk",
+     "title": "The Terrifying True Story Of America's Deadliest Shipwreck Dive",
+     "views": 21431,
+     "minutes": 120.3,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2OGp7GzAX46HTr2u7iD18Q",
+   "channel": "Explained Like You\u00b4re Five",
+   "joined": "2026-10-16",
+   "subscribers": "7.13K",
+   "video_count": 50,
+   "total_views": 926716,
+   "country": "Brazil",
+   "queries": [
+    "economics explained"
+   ],
+   "hits": [
+    {
+     "video_id": "ZLLGbbw3ylE",
+     "title": "Why China Had to Restart Its Entire Economy \u2014 Explained Like You\u2019re 5",
+     "views": 24219,
+     "minutes": 21.1,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbtmDYz9-FRwz68ONtc2sAw",
+   "channel": "Sparkeology",
+   "joined": "2026-09-07",
+   "subscribers": "3K",
+   "video_count": 36,
+   "total_views": 923447,
+   "country": "",
+   "queries": [
+    "science explained documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "WXxb0UK41zw",
+     "title": "The 150-Year-Old Paradox That Broke Thermodynamics | Jim Al-Khalili Documentary",
+     "views": 65357,
+     "minutes": 59.4,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCZ-15KCU1tMpM2OShEBPs8w",
+   "channel": "LOSTNODE",
+   "joined": "2026-09-15",
+   "subscribers": "2.38K",
+   "video_count": 10,
+   "total_views": 817818,
+   "country": "United Kingdom",
+   "queries": [
+    "internet mysteries iceberg explained"
+   ],
+   "hits": [
+    {
+     "video_id": "S0OvIf4lZqI",
+     "title": "The Chinese Internet Iceberg Explained (Gets Darker)",
+     "views": 81725,
+     "minutes": 39.5,
+     "published": "3d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCvFkZTrmpU7IYQmjkyTjzlw",
+   "channel": "Earth Origins",
+   "joined": "2026-09-24",
+   "subscribers": "3.16K",
+   "video_count": 14,
+   "total_views": 800088,
+   "country": "United States",
+   "queries": [
+    "deep sea documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "P5TJ99HBdbo",
+     "title": "DEEP SEA CREATURES | What Secrets Hide in Earth\u2019s Deepest Waters?",
+     "views": 82820,
+     "minutes": 210.7,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCJyCV9d21OCA3KhXrDOo46w",
+   "channel": "Ethiopian Bible Decoded",
+   "joined": "2026-10-21",
+   "subscribers": "3.57K",
+   "video_count": 32,
+   "total_views": 795955,
+   "country": "United States",
+   "queries": [
+    "bible stories explained"
+   ],
+   "hits": [
+    {
+     "video_id": "R0VDJp4T06o",
+     "title": "\u201cThe Ethiopian Bible Reveals the Real End Times\u201d \u2014 And It\u2019s Not What We Expected",
+     "views": 128998,
+     "minutes": 132.6,
+     "published": "7d ago"
+    },
+    {
+     "video_id": "DUG4G2w_6CI",
+     "title": "What the Ethiopian Bible Reveals About Christ\u2019s Return Will Shock You",
+     "views": 91067,
+     "minutes": 185.7,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "g2j_IKtCTrI",
+     "title": "The Ethiopian Bible Reveals a Side of Jesus Few People Understand",
+     "views": 82469,
+     "minutes": 145.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC9Zot3EFRKGZL9HXaigpe1w",
+   "channel": "The Missing Files",
+   "joined": "2026-11-02",
+   "subscribers": "3.22K",
+   "video_count": 2,
+   "total_views": 772237,
+   "country": "India",
+   "queries": [
+    "true crime documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "LTRErhwn-Jk",
+     "title": "The Abduction and Escape of Jayme Closs | True Crime Documentary",
+     "views": 757524,
+     "minutes": 50.2,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCPxZurAxB1xriSYypVfvOQA",
+   "channel": "SMR SI and Solving The Money Problem",
+   "joined": "2026-11-02",
+   "subscribers": "9.45K",
+   "video_count": 10,
+   "total_views": 754809,
+   "country": "Australia",
+   "queries": [
+    "science explained documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "xXpoQ2Zbafc",
+     "title": "How Starlink Actually Works",
+     "views": 299017,
+     "minutes": 30.8,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCAGZA5rgmnwnPAXaqgG8NQg",
+   "channel": "Financial Approach",
+   "joined": "2026-09-12",
+   "subscribers": "2.22K",
+   "video_count": 15,
+   "total_views": 741786,
+   "country": "India",
+   "queries": [
+    "personal finance explained"
+   ],
+   "hits": [
+    {
+     "video_id": "dTZIk0PBS44",
+     "title": "Get Rich by Taking Loans! Chanakya Niti | Chanakya Niti | Personal Finance Telugu",
+     "views": 45478,
+     "minutes": 25.4,
+     "published": "9d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCd0D8V2KDfj01ww6ZcXO5PQ",
+   "channel": "Courtside Legends",
+   "joined": "2026-10-11",
+   "subscribers": "1.33K",
+   "video_count": 23,
+   "total_views": 733282,
+   "country": "United States",
+   "queries": [
+    "nba documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "_ixhm-NKWLs",
+     "title": "When NBA legends were asked about Dennis Rodman",
+     "views": 186574,
+     "minutes": 25.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCA6NC3rN3MINQ0vlaP0on3Q",
+   "channel": "Feral Dossier",
+   "joined": "2026-10-30",
+   "subscribers": "3.91K",
+   "video_count": 19,
+   "total_views": 696775,
+   "country": "Australia",
+   "queries": [
+    "animal documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "qgqhC96-L18",
+     "title": "FORBIDDEN AMAZON: The Dangerous Animals Hiding in the World\u2019s Largest Rainforest | Wildlife Document",
+     "views": 530480,
+     "minutes": 30.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UClJ1B7jAnrjBaSRu_5J1Q6Q",
+   "channel": "Open Crime Cases",
+   "joined": "2026-10-19",
+   "subscribers": "1.55K",
+   "video_count": 21,
+   "total_views": 650495,
+   "country": "United States",
+   "queries": [
+    "true crime documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "u2H_DRj0rwQ",
+     "title": "Family Man Has No Idea His DNA Already Matched A 1993 MURDER",
+     "views": 372918,
+     "minutes": 24.6,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCcWXNG1qBJBnvHMYkQF2qsA",
+   "channel": "Hard Times Ahead",
+   "joined": "2026-11-17",
+   "subscribers": "5.12K",
+   "video_count": 28,
+   "total_views": 645935,
+   "country": "Malaysia",
+   "queries": [
+    "economics explained"
+   ],
+   "hits": [
+    {
+     "video_id": "ZtedXh8WuH4",
+     "title": "The Economist\u2019s 2027 Cover, Decoded: Who Makes the Deal and Who Pays? (Part 2)",
+     "views": 283954,
+     "minutes": 32.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCIPKubyvZ6TL5tN9ltkSyEg",
+   "channel": "The Awakening",
+   "joined": "2026-11-10",
+   "subscribers": "3.15K",
+   "video_count": 20,
+   "total_views": 607734,
+   "country": "United States",
+   "queries": [
+    "philosophy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "h6B1_hXzLRo",
+     "title": "You Live Without Knowing This \u2013 The True Meaning of Life | Michio Kushi",
+     "views": 35127,
+     "minutes": 30.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCvK_caYGCJWrwGX04MEs6zA",
+   "channel": "Cr\u00f3nicas Olvidadas",
+   "joined": "2026-10-30",
+   "subscribers": "4.21K",
+   "video_count": 4,
+   "total_views": 551455,
+   "country": "United States",
+   "queries": [
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "gT2uIEtMhZc",
+     "title": "Toda la SEGUNDA GUERRA MUNDIAL Explicada en 1 Hora | Documental Completo",
+     "views": 535137,
+     "minutes": 63.2,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC_zKBNPGWEggjNzTy-y03Gg",
+   "channel": "BBC Earth Oceans and 2 more",
+   "joined": "2026-10-29",
+   "subscribers": "1.13K",
+   "video_count": 9,
+   "total_views": 546025,
+   "country": "United Kingdom",
+   "queries": [
+    "deep sea documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "XFh7e93rbF4",
+     "title": "2+ Hours of Spectacular Ocean Wildlife in 4K | BBC Earth",
+     "views": 253977,
+     "minutes": 135.1,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "y4Z6683zEvE",
+     "title": "3+ Hours of Extraordinary Life Underwater | BBC Earth Oceans",
+     "views": 162584,
+     "minutes": 201.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3ktSkWSjEN8d3Ls-pFb5Ng",
+   "channel": "Philosophy Unpacked",
+   "joined": "2026-10-26",
+   "subscribers": "3.9K",
+   "video_count": 61,
+   "total_views": 543984,
+   "country": "United States",
+   "queries": [
+    "dark psychology"
+   ],
+   "hits": [
+    {
+     "video_id": "H7NxgarjlP0",
+     "title": "The Dark Truth About Why People Turn Against You \u2014 Schopenhauer",
+     "views": 33516,
+     "minutes": 26.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCJtb9-R0Tq5x9b9Rni3P93Q",
+   "channel": "Strata 7",
+   "joined": "2026-09-17",
+   "subscribers": "1.74K",
+   "video_count": 21,
+   "total_views": 490059,
+   "country": "Brazil",
+   "queries": [
+    "bible stories explained"
+   ],
+   "hits": [
+    {
+     "video_id": "IzvIA0E4TB8",
+     "title": "GARDEN OF EDEN: 7 Secrets in the Ethiopian Bible About What Happened Inside",
+     "views": 328691,
+     "minutes": 40.1,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCH_yg50P7uflAFkYRlwf4gg",
+   "channel": "History Nerds",
+   "joined": "2026-10-31",
+   "subscribers": "1.69K",
+   "video_count": 167,
+   "total_views": 468881,
+   "country": "United States",
+   "queries": [
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "Nf3RaTQYlwQ",
+     "title": "Did Hitler Almost Win WW2?",
+     "views": 64954,
+     "minutes": 70.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCQ9OwXIsuxYR2bl9pdyI86A",
+   "channel": "UNFLTRD",
+   "joined": "2026-10-17",
+   "subscribers": "3.38K",
+   "video_count": 6,
+   "total_views": 465578,
+   "country": "United Kingdom",
+   "queries": [
+    "dark psychology"
+   ],
+   "hits": [
+    {
+     "video_id": "ekqWvzqDSZQ",
+     "title": "The Dark Psychology Of Baddie Culture ",
+     "views": 181478,
+     "minutes": 24.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqQqlQGxGkWYs9BghKrFkXw",
+   "channel": "Bleeding Glory",
+   "joined": "2026-11-20",
+   "subscribers": "2.32K",
+   "video_count": 9,
+   "total_views": 462661,
+   "country": "United States",
+   "queries": [
+    "football documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "vz-DvWERJHA",
+     "title": "15 NFL Players Who Were Murdered \u2014 And What Happened to Their Killers",
+     "views": 210563,
+     "minutes": 67.2,
+     "published": "8d ago"
+    },
+    {
+     "video_id": "f1yKRq8dPas",
+     "title": "17 Black NFL Legends Who Paid a Brutal Price for Their Skin Color",
+     "views": 139843,
+     "minutes": 74.2,
+     "published": "4d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCk3YjTzLFg_uxVLV3RqJJmQ",
+   "channel": "Welcome Stranger",
+   "joined": "2026-11-06",
+   "subscribers": "1.89K",
+   "video_count": 10,
+   "total_views": 460190,
+   "country": "Brazil",
+   "queries": [
+    "shipwreck documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "od9cPSiz1ww",
+     "title": "They Said It Was Impossible \u2014 Until He Found Tons of Gold at Sea and Went to Prison (Tommy Thompson)",
+     "views": 156019,
+     "minutes": 33.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCF3nzkcFV-iaOrTLOXCRi_A",
+   "channel": "Bible Narratives",
+   "joined": "2026-10-29",
+   "subscribers": "6.09K",
+   "video_count": 32,
+   "total_views": 459135,
+   "country": "United States",
+   "queries": [
+    "bible stories explained"
+   ],
+   "hits": [
+    {
+     "video_id": "K9WUpZgp0AU",
+     "title": "The Parable of the 10 Virgins EXPLAINED: Why the OIL Could Never Be Shared",
+     "views": 73012,
+     "minutes": 24.7,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCkA7l4KXDu7bhDavJh4UKig",
+   "channel": "Psychology Unveiled",
+   "joined": "2026-10-30",
+   "subscribers": "1.51K",
+   "video_count": 34,
+   "total_views": 455697,
+   "country": "United States",
+   "queries": [
+    "dark psychology"
+   ],
+   "hits": [
+    {
+     "video_id": "iNXdDkM2dUI",
+     "title": "How to Make a Woman Choose You, Even If She Has Many Options | Robert Greene Motivational Speech",
+     "views": 217126,
+     "minutes": 21.1,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCmynHGRuOTLt5DWgbSFPiPw",
+   "channel": "Hadi History Tv and Hadi Jungle",
+   "joined": "2026-10-12",
+   "subscribers": "498",
+   "video_count": 15,
+   "total_views": 449319,
+   "country": "India",
+   "queries": [
+    "shipwreck documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "g99vR-EjuuA",
+     "title": "The SS Central America - Ship of Gold That Sank in the Ocean",
+     "views": 124083,
+     "minutes": 20.8,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "ArUcxx7N900",
+     "title": "Atocha's Treasure Found - The Lost Ship of Gold #shipwreck",
+     "views": 100046,
+     "minutes": 21.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCuD6KaJNeXsIrPJ9Vph2kIA",
+   "channel": "Bible Truth Decoded",
+   "joined": "2026-10-16",
+   "subscribers": "2.35K",
+   "video_count": 40,
+   "total_views": 431004,
+   "country": "United States",
+   "queries": [
+    "bible stories explained"
+   ],
+   "hits": [
+    {
+     "video_id": "lNPwwTqEg1U",
+     "title": "What \"Love Your Enemies\" Really Means in Matthew 5:44 Explained",
+     "views": 228847,
+     "minutes": 28.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqgzj9MLm1x3L6FERyVa1MQ",
+   "channel": "Philosophy Explained",
+   "joined": "2026-09-15",
+   "subscribers": "2.22K",
+   "video_count": 19,
+   "total_views": 397712,
+   "country": "United States",
+   "queries": [
+    "philosophy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "n981INrLsoI",
+     "title": "Frugal Living Philosophically Explained in 26 Minutes",
+     "views": 65789,
+     "minutes": 26.5,
+     "published": "10d ago"
+    },
+    {
+     "video_id": "xO3g_Zq9eyQ",
+     "title": "Why Frugal Living is the SMARTEST Decision You Can Make - Thoreau",
+     "views": 39461,
+     "minutes": 25.9,
+     "published": "3d ago"
+    },
+    {
+     "video_id": "uCwwV8AxmiE",
+     "title": "Consumer Culture is What Jean Baudrillard Warned Us About",
+     "views": 36540,
+     "minutes": 35.7,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "Fj4jj_OuuYU",
+     "title": "The Disturbing Philosophy of Luxury Explained",
+     "views": 21565,
+     "minutes": 31.0,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCdYnTWFVPNdTwLw1wA0i2tQ",
+   "channel": "Wildlife Frontiers",
+   "joined": "2026-11-18",
+   "subscribers": "724",
+   "video_count": 13,
+   "total_views": 384561,
+   "country": "",
+   "queries": [
+    "animal documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "a4jCWgcCHtA",
+     "title": "Zorilla vs Hyena: Strength Meets Chemical Defense | African Wildlife Documentary 4K",
+     "views": 131754,
+     "minutes": 33.8,
+     "published": "6d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCN_-zwADfz1N85es9GZVH-Q",
+   "channel": "Abismo C\u00f3smico and 2 more",
+   "joined": "2026-10-24",
+   "subscribers": "3.16K",
+   "video_count": 7,
+   "total_views": 373219,
+   "country": "United States",
+   "queries": [
+    "space documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "YfGJLIQlugc",
+     "title": "Voyager 1 just made an IMPOSSIBLE Encounter in Deep Space",
+     "views": 468758,
+     "minutes": 31.3,
+     "published": "1d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC7bt2dKcgtIlbBVCHXfbEaA",
+   "channel": "Kindle Meridian",
+   "joined": "2026-10-17",
+   "subscribers": "8.37K",
+   "video_count": 27,
+   "total_views": 361885,
+   "country": "United States",
+   "queries": [
+    "psychology explained"
+   ],
+   "hits": [
+    {
+     "video_id": "3d0vzva8B4o",
+     "title": "Carl Jung Explained Who You Become After Being Betrayed",
+     "views": 68967,
+     "minutes": 51.0,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "uUTPcehzTDc",
+     "title": "Carl Jung Explained Why You Feel Lost After 50 (And How to Return to Yourself)",
+     "views": 50257,
+     "minutes": 48.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXvOSLmV0OR4lhI1uTseUGA",
+   "channel": "MS STUDIO 2.0",
+   "joined": "2026-11-16",
+   "subscribers": "1.81K",
+   "video_count": 25,
+   "total_views": 357196,
+   "country": "Pakistan",
+   "queries": [
+    "geopolitics explained"
+   ],
+   "hits": [
+    {
+     "video_id": "cxZOL-S13fE",
+     "title": "Pakistan\u2019s RISING Global Power SHOCKS India! \ud83d\ude31 | Pravin Sawhney\u2019s BIG Analysis",
+     "views": 35480,
+     "minutes": 20.7,
+     "published": "7d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXkWqjbJG4SHWzUwcC_Jcgg",
+   "channel": "WW2 Lost Chronicles",
+   "joined": "2026-11-14",
+   "subscribers": "2.04K",
+   "video_count": 13,
+   "total_views": 324218,
+   "country": "",
+   "queries": [
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "AhJ2A2rylI4",
+     "title": "How Germans Actually Reacted When Hitler Declared War on America | WW2 Documentary",
+     "views": 66730,
+     "minutes": 55.1,
+     "published": "4 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbGmBUzaziryrHY2b5vacdg",
+   "channel": "Frozen Crime Files",
+   "joined": "2026-11-07",
+   "subscribers": "1.36K",
+   "video_count": 29,
+   "total_views": 306069,
+   "country": "",
+   "queries": [
+    "unsolved mysteries documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "34hGyrlH5Ng",
+     "title": "Ice Cold Killers 2026 \u2744\ufe0f\ud83d\udc80The Darkest of Nights\u2744\ufe0f\u2620\ufe0f Documentary True Crime Podcast",
+     "views": 56139,
+     "minutes": 134.6,
+     "published": "6d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UChqGoT4La7epVvLUsB1QHXQ",
+   "channel": "The Final Clue",
+   "joined": "2026-11-17",
+   "subscribers": "1.25K",
+   "video_count": 18,
+   "total_views": 301231,
+   "country": "",
+   "queries": [
+    "true crime documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "KWYrjGieiiQ",
+     "title": "Murdertown 2026 \ud83c\udfd9\ufe0f \ud83d\udd2a Wigan \ud83c\udfd9\ufe0f\ud83d\udd2aTrue Crime Documentary",
+     "views": 39733,
+     "minutes": 152.3,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCNWNxSUDd8jwz3a-fG5cbsA",
+   "channel": "OCEAN NYNX DOCS",
+   "joined": "2026-09-30",
+   "subscribers": "1.43K",
+   "video_count": 24,
+   "total_views": 267053,
+   "country": "United States",
+   "queries": [
+    "deep sea documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "TM4GTdpQOh0",
+     "title": "UNSEEN PACIFIC | Inside the Hidden World of Ocean Predators | Full Documentary",
+     "views": 26885,
+     "minutes": 215.4,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC1z5AsGd7GmRiTKjD95FNIA",
+   "channel": "The Glovebox Files",
+   "joined": "2026-09-27",
+   "subscribers": "687",
+   "video_count": 28,
+   "total_views": 254708,
+   "country": "Ukraine",
+   "queries": [
+    "the rise and fall of company"
+   ],
+   "hits": [
+    {
+     "video_id": "6Jwjki8sCbo",
+     "title": "The Rise and Fall of LIMOUSINES | What happened to them?",
+     "views": 218889,
+     "minutes": 30.1,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCPKzxffNgUFoIRubNKYMYFw",
+   "channel": "Apertyr",
+   "joined": "2026-09-18",
+   "subscribers": "776",
+   "video_count": 1,
+   "total_views": 222859,
+   "country": "United Kingdom",
+   "queries": [
+    "shipwreck documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "FRSASl-Czz4",
+     "title": "The Australian Titanic That Vanished Without a Trace",
+     "views": 223340,
+     "minutes": 29.6,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCky7jE2swZmwTE-YKBIVVeQ",
+   "channel": "The Keeper's Logbook",
+   "joined": "2026-08-23",
+   "subscribers": "550",
+   "video_count": 34,
+   "total_views": 219013,
+   "country": "Canada",
+   "queries": [
+    "shipwreck documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "XjRLWVFQX2A",
+     "title": "The Edmund Fitzgerald: From the First Rivet to the Bell",
+     "views": 86314,
+     "minutes": 99.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCDK1PuUp5PgHPgVQ-drVGWA",
+   "channel": "Once A Garage",
+   "joined": "2026-10-19",
+   "subscribers": "815",
+   "video_count": 23,
+   "total_views": 209615,
+   "country": "United Kingdom",
+   "queries": [
+    "nba documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "TnQY_ZMUmTE",
+     "title": "The ENTIRE History of Basketball in 25 Minutes",
+     "views": 40203,
+     "minutes": 25.3,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCBXU9seQWQ1gQ88jcFXvuRg",
+   "channel": "The Long Wait",
+   "joined": "2026-10-27",
+   "subscribers": "1.06K",
+   "video_count": 7,
+   "total_views": 183887,
+   "country": "United States",
+   "queries": [
+    "survival story explained"
+   ],
+   "hits": [
+    {
+     "video_id": "vz0dSvgCszk",
+     "title": "He Survived 133 Days Alone on a Tiny Raft: True Survival Story",
+     "views": 68227,
+     "minutes": 20.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2hncDtKcL4-d1BWacJApmQ",
+   "channel": "Bajo la superficie",
+   "joined": "2026-11-16",
+   "subscribers": "597",
+   "video_count": 7,
+   "total_views": 171961,
+   "country": "Brazil",
+   "queries": [
+    "shipwreck documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "lZ_W-eOWd78",
+     "title": "UN DRON SUBMARINO ENTR\u00d3 AL TITANIC \u2014 LO QUE GRAB\u00d3 EN EL CAMAROTE DEL CAPIT\u00c1N ES ESCALOFRIANTE",
+     "views": 115564,
+     "minutes": 21.5,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCnaEg0EttYHfGZaNkBtAEvg",
+   "channel": "Scripture Unveiled",
+   "joined": "2026-11-23",
+   "subscribers": "1.18K",
+   "video_count": 20,
+   "total_views": 167792,
+   "country": "United States",
+   "queries": [
+    "bible stories explained"
+   ],
+   "hits": [
+    {
+     "video_id": "OU8QZ9etHoU",
+     "title": "What Did Jesus REALLY Mean by Adultery? Matthew 5:28 Explained",
+     "views": 170084,
+     "minutes": 37.7,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCnnSD0B9DkQgOC-0CVKH5mg",
+   "channel": "The Last Fadeaway",
+   "joined": "2026-10-29",
+   "subscribers": "284",
+   "video_count": 21,
+   "total_views": 161715,
+   "country": "United States",
+   "queries": [
+    "nba documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "5sRN1aMyHvc",
+     "title": "Shawn Kemp: Why he walked away from Seattle",
+     "views": 139031,
+     "minutes": 33.4,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC0zYv931xOElYgFSg6J4_Cg",
+   "channel": "CRIME UNSPUN",
+   "joined": "2026-10-30",
+   "subscribers": "551",
+   "video_count": 7,
+   "total_views": 144143,
+   "country": "United States",
+   "queries": [
+    "true crime documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "6HzS_lzShR4",
+     "title": "4 Missing Women Found in a Michigan Garage 9 Years Later l True Crime Documentary",
+     "views": 150787,
+     "minutes": 20.3,
+     "published": "1 day ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCb7jFqCjeXY7zIZWlJTA5zQ",
+   "channel": "Mythology explainer",
+   "joined": "2026-11-10",
+   "subscribers": "818",
+   "video_count": 1,
+   "total_views": 142902,
+   "country": "",
+   "queries": [
+    "mythology explained"
+   ],
+   "hits": [
+    {
+     "video_id": "qUfnho40TlE",
+     "title": "Entire history of Indian gods (must watch)",
+     "views": 145525,
+     "minutes": 49.3,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCu1QFkan1ePG25WgzPpZ9bA",
+   "channel": "UK's Richest",
+   "joined": "2026-11-14",
+   "subscribers": "483",
+   "video_count": 5,
+   "total_views": 142250,
+   "country": "United States",
+   "queries": [
+    "how he made billions documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "GFUlIJlWnRU",
+     "title": "UK's Richest: The Jim Ratcliffe's \u00a315 Billion Empire (Documentary)",
+     "views": 80774,
+     "minutes": 21.1,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCH0dxNn9EEp1TPDWzgvACYQ",
+   "channel": "How Pirate Life Actually Was",
+   "joined": "2026-09-21",
+   "subscribers": "299",
+   "video_count": 16,
+   "total_views": 139646,
+   "country": "United States",
+   "queries": [
+    "shipwreck documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "G5itiHKG7E4",
+     "title": "25 REAL Objects Found in Blackbeard\u2019s Shipwreck \u2014 Beyond Guns and Gold",
+     "views": 114935,
+     "minutes": 43.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCUf8cFUPSSTFghcMXUjqNGA",
+   "channel": "Jung Nexa and 2 more",
+   "joined": "2026-10-19",
+   "subscribers": "1.02K",
+   "video_count": 47,
+   "total_views": 121039,
+   "country": "United States",
+   "queries": [
+    "psychology explained"
+   ],
+   "hits": [
+    {
+     "video_id": "sJlFIuCAUb4",
+     "title": "You've Entered the Chapter Where Everything Starts Falling Into Place | Carl Jung Psychology",
+     "views": 63953,
+     "minutes": 58.1,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCpKwb3JOcImt26HqOWmdgWw",
+   "channel": "Shadow Mind",
+   "joined": "2026-10-10",
+   "subscribers": "2.29K",
+   "video_count": 56,
+   "total_views": 113407,
+   "country": "United States",
+   "queries": [
+    "dark psychology"
+   ],
+   "hits": [
+    {
+     "video_id": "VYv06btffqk",
+     "title": "JUST US\u2026 THERE\u2019S SOMETHING YOU NEED TO UNDERSTAND! -- Joker Dark Psychology",
+     "views": 36381,
+     "minutes": 28.5,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCyipZE9KDDxjMis9vwzvH4g",
+   "channel": "Epoch History",
+   "joined": "2026-10-30",
+   "subscribers": "2.61K",
+   "video_count": 36,
+   "total_views": 112983,
+   "country": "India",
+   "queries": [
+    "history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "Wre9mhWncoI",
+     "title": "The Entire History of Ukraine in 46 Minutes ",
+     "views": 98910,
+     "minutes": 46.7,
+     "published": "13d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCgNeVW5XXbyIFtNIZosvWNw",
+   "channel": "facktoryhub",
+   "joined": "2026-09-13",
+   "subscribers": "215",
+   "video_count": 42,
+   "total_views": 104457,
+   "country": "",
+   "queries": [
+    "how it's made factory documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "aZ92QCNuiKw",
+     "title": "How Aloe Vera Soap Is Made in a Massive Factory | Inside a Modern Soap Factory | Factory Zone",
+     "views": 45281,
+     "minutes": 25.0,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCGnZ_B8DskmwrSufv-XSfOQ",
+   "channel": "Psyvoria and Psygrithm",
+   "joined": "2026-10-23",
+   "subscribers": "604",
+   "video_count": 19,
+   "total_views": 95998,
+   "country": "United States",
+   "queries": [
+    "dark psychology"
+   ],
+   "hits": [
+    {
+     "video_id": "0p820_AdS_Q",
+     "title": "The Psychology of Extreme Self-Control \u2014 How to Become Mentally Untouchable | Machiavelli",
+     "views": 45476,
+     "minutes": 26.4,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCiO3ekyb-DF4Fiy2AviYB6w",
+   "channel": "Unreal Abyss Planet",
+   "joined": "2026-10-28",
+   "subscribers": "1.19K",
+   "video_count": 38,
+   "total_views": 91265,
+   "country": "United States",
+   "queries": [
+    "shipwreck documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "E_L4Y9Q_VYs",
+     "title": "EXTREME OCEANS | Deadly Ocean Storms, Lost Ships & Mysteries of the Deep | FULL DOCUMENTARY",
+     "views": 66745,
+     "minutes": 201.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCH30nuFLcZiC47GVRJgo1xA",
+   "channel": "Southerly Almanac and Wattle Chronicles",
+   "joined": "2026-11-21",
+   "subscribers": "605",
+   "video_count": 14,
+   "total_views": 70463,
+   "country": "",
+   "queries": [
+    "the rise and fall of company"
+   ],
+   "hits": [
+    {
+     "video_id": "PMdnq53oQrg",
+     "title": "The Rise and Fall of Kerry Packer's Cattle Empire: Consolidated Pastoral",
+     "views": 58817,
+     "minutes": 26.4,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCEM0gTxKLQwkiO4k4zqueqw",
+   "channel": "Tan Media",
+   "joined": "2026-10-05",
+   "subscribers": "532",
+   "video_count": 6,
+   "total_views": 54350,
+   "country": "Germany",
+   "queries": [
+    "lost media documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "VYNBok7eOHU",
+     "title": "The Lost Media the CIA Erased",
+     "views": 45391,
+     "minutes": 73.7,
+     "published": "12d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCtJB6q4r2BqX6IXVbcPQnkQ",
+   "channel": "SEIZED",
+   "joined": "2026-10-12",
+   "subscribers": "1.26K",
+   "video_count": 2,
+   "total_views": 36549,
+   "country": "United States",
+   "queries": [
+    "scam documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "z95_rXVre0Q",
+     "title": "The Hunt for the $15 Billion Scam King",
+     "views": 36105,
+     "minutes": 41.4,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC7jv_zf9wD7SNbZNLb6LDtQ",
+   "channel": "Jean Vandermeer",
+   "joined": "2026-11-25",
+   "subscribers": "241",
+   "video_count": 5,
+   "total_views": 24470,
+   "country": "",
+   "queries": [
+    "the rise and fall of company"
+   ],
+   "hits": [
+    {
+     "video_id": "lwAZPIwvVSE",
+     "title": "The Rise and Fall of New Zealand's Only Oil Refinery: Marsden Point",
+     "views": 26959,
+     "minutes": 33.9,
+     "published": "7d ago"
+    }
+   ]
+  }
+ ]
+}
