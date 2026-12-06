@@ -1,0 +1,1480 @@
+{
+ "since": "2026-08-01",
+ "queries": [
+  "ww2 documentary",
+  "ww2 full documentary",
+  "ww2 real color footage",
+  "ww2 untold stories",
+  "what german soldiers thought of americans",
+  "german pow in america",
+  "what it was like ww2 soldier",
+  "life inside ww2 tank",
+  "ww2 pilot stories",
+  "d-day documentary",
+  "pacific war documentary",
+  "eastern front documentary",
+  "battle of stalingrad documentary",
+  "japanese soldiers reaction ww2",
+  "kamikaze documentary",
+  "ww2 submarine documentary",
+  "ww2 naval battle documentary",
+  "ww2 weapons explained",
+  "ww2 sniper story",
+  "ww2 veterans stories",
+  "ww2 what happened after the war",
+  "ww2 mistakes that changed the war"
+ ],
+ "videos_scanned": 456,
+ "channels_scanned": 252,
+ "channels_without_join_date": 0,
+ "per_query": {
+  "ww2 documentary": {
+   "channels": 33,
+   "new_channels": 5
+  },
+  "ww2 full documentary": {
+   "channels": 19,
+   "new_channels": 1
+  },
+  "ww2 real color footage": {
+   "channels": 12,
+   "new_channels": 2
+  },
+  "ww2 untold stories": {
+   "channels": 12,
+   "new_channels": 1
+  },
+  "what german soldiers thought of americans": {
+   "channels": 8,
+   "new_channels": 6
+  },
+  "german pow in america": {
+   "channels": 15,
+   "new_channels": 5
+  },
+  "what it was like ww2 soldier": {
+   "channels": 21,
+   "new_channels": 3
+  },
+  "life inside ww2 tank": {
+   "channels": 8,
+   "new_channels": 1
+  },
+  "ww2 pilot stories": {
+   "channels": 18,
+   "new_channels": 4
+  },
+  "d-day documentary": {
+   "channels": 22,
+   "new_channels": 5
+  },
+  "pacific war documentary": {
+   "channels": 19,
+   "new_channels": 3
+  },
+  "eastern front documentary": {
+   "channels": 23,
+   "new_channels": 4
+  },
+  "battle of stalingrad documentary": {
+   "channels": 26,
+   "new_channels": 5
+  },
+  "japanese soldiers reaction ww2": {
+   "channels": 9,
+   "new_channels": 2
+  },
+  "kamikaze documentary": {
+   "channels": 12,
+   "new_channels": 2
+  },
+  "ww2 submarine documentary": {
+   "channels": 31,
+   "new_channels": 4
+  },
+  "ww2 naval battle documentary": {
+   "channels": 23,
+   "new_channels": 3
+  },
+  "ww2 weapons explained": {
+   "channels": 12,
+   "new_channels": 1
+  },
+  "ww2 sniper story": {
+   "channels": 2,
+   "new_channels": 1
+  },
+  "ww2 veterans stories": {
+   "channels": 1,
+   "new_channels": 0
+  },
+  "ww2 what happened after the war": {
+   "channels": 32,
+   "new_channels": 7
+  },
+  "ww2 mistakes that changed the war": {
+   "channels": 2,
+   "new_channels": 2
+  }
+ },
+ "new_channels": [
+  {
+   "channel_id": "UCxb7o05-NujrJlw-KqQ01MQ",
+   "channel": "VEIN Material",
+   "joined": "2026-08-21",
+   "subscribers": "24.3K",
+   "video_count": 89,
+   "total_views": 9211402,
+   "country": "Bulgaria",
+   "queries": [
+    "ww2 what happened after the war"
+   ],
+   "hits": [
+    {
+     "video_id": "pyWYNMkTiko",
+     "title": "Why WWII Guns Crushed Their Own Shells to Fire Them Faster",
+     "views": 173365,
+     "minutes": 35.1,
+     "published": "2d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCtJ0DuSqk9r6utUA7Fwoa4Q",
+   "channel": "The War They Filmed",
+   "joined": "2026-10-22",
+   "subscribers": "10.4K",
+   "video_count": 43,
+   "total_views": 6506892,
+   "country": "Thailand",
+   "queries": [
+    "ww2 documentary",
+    "ww2 real color footage"
+   ],
+   "hits": [
+    {
+     "video_id": "GcBoV-RO-j0",
+     "title": "Midway 1942: The Morning America Turned the Tide | Real Color Footage",
+     "views": 1302211,
+     "minutes": 29.2,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "I5qNlOhOcdI",
+     "title": "Iwo Jima 1945: 36 Days of Savage Fighting | Real Color WW2 Documentary",
+     "views": 608400,
+     "minutes": 32.2,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "YCxUAj7p52Q",
+     "title": "Saipan 1944: The Battle Japan Could Not Afford to Lose | Real Color Footage",
+     "views": 405597,
+     "minutes": 29.6,
+     "published": "12d ago"
+    },
+    {
+     "video_id": "7K7EjPRjTb8",
+     "title": "Okinawa 1945: The Last Great Battle of World War II | Real Color Footage",
+     "views": 269338,
+     "minutes": 33.7,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "gMTS1HI752E",
+     "title": "Guam 1944: The American Island Japan Held for 31 Months | Real Color Footage",
+     "views": 117031,
+     "minutes": 30.0,
+     "published": "8d ago"
+    },
+    {
+     "video_id": "DKaGawNTPko",
+     "title": "Peleliu 1944: The Battle Admiral Halsey Tried to Call Off | Real Color Footage",
+     "views": 94929,
+     "minutes": 30.2,
+     "published": "3d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCD1BasgnltyEaAuaePjEjwA",
+   "channel": "Lived Inside",
+   "joined": "2026-10-01",
+   "subscribers": "13.8K",
+   "video_count": 17,
+   "total_views": 4313047,
+   "country": "",
+   "queries": [
+    "life inside ww2 tank",
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "5cucoNoffvw",
+     "title": "The Real Life Inside a T-34 in the Russian Winter",
+     "views": 1349495,
+     "minutes": 23.8,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "Sg8xM18unO0",
+     "title": "Three Months Inside a German Tiger Tank",
+     "views": 610379,
+     "minutes": 23.0,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "0u4biB58YEY",
+     "title": "How 5 Men Really Lived Inside a Sherman Tank",
+     "views": 255203,
+     "minutes": 22.9,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "nbff-66F33I",
+     "title": "Why Catalina Pilots Went Deaf in One Ear",
+     "views": 229884,
+     "minutes": 22.8,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCgFBk95Tg_ElJ9yXOv8BADQ",
+   "channel": "Hidden Warworks",
+   "joined": "2026-09-28",
+   "subscribers": "2.37K",
+   "video_count": 24,
+   "total_views": 1668331,
+   "country": "United States",
+   "queries": [
+    "ww2 submarine documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "-SN9xNQHFnE",
+     "title": "What It Was Like to Fly 20 Hours Inside a Catalina Hunting the Bismarck (WW2)",
+     "views": 149919,
+     "minutes": 27.6,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCkeSh3mzNz-XnFKEOJ0BbkQ",
+   "channel": "Branchline History",
+   "joined": "2026-10-15",
+   "subscribers": "5.43K",
+   "video_count": 20,
+   "total_views": 1637461,
+   "country": "United States",
+   "queries": [
+    "ww2 mistakes that changed the war"
+   ],
+   "hits": [
+    {
+     "video_id": "eZ0999GiG9I",
+     "title": "What If Hitler Had Made NO Mistakes?",
+     "views": 475683,
+     "minutes": 34.5,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC-cd39W3COnh4ZXSlM2_0rA",
+   "channel": "History Miscalculated",
+   "joined": "2026-09-25",
+   "subscribers": "4.59K",
+   "video_count": 28,
+   "total_views": 1567135,
+   "country": "Canada",
+   "queries": [
+    "what german soldiers thought of americans"
+   ],
+   "hits": [
+    {
+     "video_id": "jHKKpeCHDvo",
+     "title": "What Every Army Thought of American Soldiers",
+     "views": 291403,
+     "minutes": 23.2,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCshfHBo882QH2sEQD36AZLA",
+   "channel": "The Other Side of WW2 and After1945",
+   "joined": "2026-10-26",
+   "subscribers": "3.26K",
+   "video_count": 23,
+   "total_views": 1566989,
+   "country": "United States",
+   "queries": [
+    "d-day documentary",
+    "eastern front documentary",
+    "japanese soldiers reaction ww2",
+    "pacific war documentary",
+    "what german soldiers thought of americans"
+   ],
+   "hits": [
+    {
+     "video_id": "Noy4XqfFj9E",
+     "title": "How Germans Reacted When Hitler Declared War on America",
+     "views": 258402,
+     "minutes": 48.4,
+     "published": "6d ago"
+    },
+    {
+     "video_id": "GjA1uTUSEa0",
+     "title": "What Japan's Generals Said When Hiroshima Vanished",
+     "views": 218515,
+     "minutes": 23.8,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "bx_eOdCKNQo",
+     "title": "What German Soldiers Saw When America Invaded Germany",
+     "views": 104757,
+     "minutes": 23.8,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "zcmDo-67psE",
+     "title": "The Eastern Front Was Worse Than You Were Told",
+     "views": 49035,
+     "minutes": 24.4,
+     "published": "1mo ago"
+    },
+    {
+     "video_id": "sDzoGUlNtzM",
+     "title": "How German Soldiers Really Saw the American GI",
+     "views": 43327,
+     "minutes": 22.2,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "lqVzUfZIk30",
+     "title": "Why Nobody Woke Hitler on D-Day/ real WW2 footage",
+     "views": 38508,
+     "minutes": 46.7,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3uFjB3Z87zl0WvdY9KngJg",
+   "channel": "Bankrolled History",
+   "joined": "2026-09-26",
+   "subscribers": "5.46K",
+   "video_count": 11,
+   "total_views": 1564288,
+   "country": "United States",
+   "queries": [
+    "ww2 what happened after the war"
+   ],
+   "hits": [
+    {
+     "video_id": "SCPRfUhNs94",
+     "title": "The Real Reason Germany Got Rich After Losing the War",
+     "views": 400673,
+     "minutes": 27.8,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCleHrXcB97IJM0ayXhgQp0Q",
+   "channel": "Ciak Italia",
+   "joined": "2026-11-04",
+   "subscribers": "4.1K",
+   "video_count": 26,
+   "total_views": 1514112,
+   "country": "Italy",
+   "queries": [
+    "ww2 pilot stories"
+   ],
+   "hits": [
+    {
+     "video_id": "8VtKCf-yGiE",
+     "title": "The Pilot Behind Enemy Lines HD EN YT",
+     "views": 83965,
+     "minutes": 105.5,
+     "published": "16h ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCru4Q3LNyNB5t_uIONV8J-Q",
+   "channel": "As Japan Recorded It",
+   "joined": "2026-10-10",
+   "subscribers": "4.04K",
+   "video_count": 61,
+   "total_views": 1322872,
+   "country": "Japan",
+   "queries": [
+    "japanese soldiers reaction ww2"
+   ],
+   "hits": [
+    {
+     "video_id": "-OtdoZOoGcw",
+     "title": "Why Did Japan Guard the Wrong Islands? Kwajalein (Japanese Records)",
+     "views": 35752,
+     "minutes": 29.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCM2Lj5_-mfQnZw-vWh2xPAA",
+   "channel": "WW2 Escape Stories and 7 more",
+   "joined": "2026-10-23",
+   "subscribers": "8.16K",
+   "video_count": 16,
+   "total_views": 1265835,
+   "country": "United States",
+   "queries": [
+    "ww2 pilot stories"
+   ],
+   "hits": [
+    {
+     "video_id": "cyCfGL5TGow",
+     "title": "The True Story of Chuck Yeager, the Downed Pilot Who Carried a Wounded Comrade Across the Pyrenees",
+     "views": 484081,
+     "minutes": 45.8,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "0MoAjl_m2co",
+     "title": "How an American Ace Escaped the Germans Disguised as a Woman: Ken Dahlberg | WW2 Documentary",
+     "views": 88992,
+     "minutes": 46.7,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "4PTj7oC8D9E",
+     "title": "The American WW2 Pilot Who Took Off With His Captors Still on the Wing: The Jack Ilfrey Story",
+     "views": 55046,
+     "minutes": 45.9,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "j7nxFE2m0os",
+     "title": "Why the Germans Never Caught America\u2019s Top Ace: The Bud Mahurin Story",
+     "views": 40061,
+     "minutes": 40.4,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCzG5opghptFgBPxyTDLys9g",
+   "channel": "InsideWorldWarTwo and 2 more",
+   "joined": "2026-08-10",
+   "subscribers": "8.91K",
+   "video_count": 17,
+   "total_views": 1257140,
+   "country": "United States",
+   "queries": [
+    "kamikaze documentary",
+    "pacific war documentary",
+    "ww2 full documentary",
+    "ww2 real color footage"
+   ],
+   "hits": [
+    {
+     "video_id": "B9aHz4XJGXg",
+     "title": "Battle of Midway in Color: Real Footage John Ford Filmed Under Fire",
+     "views": 427107,
+     "minutes": 42.2,
+     "published": "10d ago"
+    },
+    {
+     "video_id": "op3Ld8fauGw",
+     "title": "Iwo Jima in Color: Rare Footage Filmed by the Marines",
+     "views": 204507,
+     "minutes": 45.5,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "wcgwSwwFXA8",
+     "title": "Okinawa 1945: 82 Days of the Pacific War's Bloodiest Battle in Color",
+     "views": 128138,
+     "minutes": 46.4,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "wmUz2b5S1Mg",
+     "title": "Pearl Harbor Attack in Color: Real Footage Sailors Filmed Under Fire",
+     "views": 100042,
+     "minutes": 52.6,
+     "published": "12d ago"
+    },
+    {
+     "video_id": "BdeL3hdlzl8",
+     "title": "Kamikaze Attacks in Color: Rare Footage Filmed by the Navy",
+     "views": 87566,
+     "minutes": 43.9,
+     "published": "8d ago"
+    },
+    {
+     "video_id": "hNELqiBwgmY",
+     "title": "Saipan 1944 in Color: 25 Days That Put Tokyo Within B-29 Range",
+     "views": 74751,
+     "minutes": 51.6,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "YIwYq7owuVo",
+     "title": "Rare Color Footage of the Pacific War 1943\u20131945 \u2014 From Tarawa to Tokyo Bay",
+     "views": 28350,
+     "minutes": 55.2,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "ciqc9Owlirc",
+     "title": "What It Was Like on a WW2 Carrier Flight Deck, Filmed in Color",
+     "views": 25603,
+     "minutes": 51.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCgL6hAnJ7M90CwpdlI0lqcw",
+   "channel": "Legacy of Steel",
+   "joined": "2026-09-03",
+   "subscribers": "1.82K",
+   "video_count": 52,
+   "total_views": 1124583,
+   "country": "United States",
+   "queries": [
+    "what it was like ww2 soldier"
+   ],
+   "hits": [
+    {
+     "video_id": "drKRArH75Ew",
+     "title": "7 Things WWII Soldiers Were Forbidden to Do",
+     "views": 38257,
+     "minutes": 20.4,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCiDorOLEiU0q22teqW2lpMw",
+   "channel": "\u042d\u0445\u043e \u0424\u0440\u043e\u043d\u0442\u0430",
+   "joined": "2026-10-24",
+   "subscribers": "1.27K",
+   "video_count": 10,
+   "total_views": 1113643,
+   "country": "Russia",
+   "queries": [
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "mRuYPIMtDEA",
+     "title": "\u042f\u043f\u043e\u043d\u0441\u043a\u0438\u0439 \u0421\u0430\u043c\u043e\u043b\u0451\u0442-\u0421\u043c\u0435\u0440\u0442\u043d\u0438\u043a \u00ab\u041e\u043a\u0430\u00bb: \u0427\u0442\u043e \u0427\u0443\u0432\u0441\u0442\u0432\u043e\u0432\u0430\u043b \u041f\u0438\u043b\u043e\u0442 \u041a\u0430\u043c\u0438\u043a\u0430\u0434\u0437\u0435 \u041f\u0435\u0440\u0435\u0434 \u041f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u043c \u041f\u043e\u043b\u0451\u0442\u043e\u043c?",
+     "views": 958283,
+     "minutes": 32.0,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCBQqktJdnxJnf61IQ5FSz-g",
+   "channel": "The Insider Archive: War",
+   "joined": "2026-10-27",
+   "subscribers": "2.39K",
+   "video_count": 205,
+   "total_views": 1042173,
+   "country": "Australia",
+   "queries": [
+    "ww2 naval battle documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "PctPfiSFfIo",
+     "title": "Milne Bay 1942: Bayonets in the Dark. How Japan Suffered Its First Undoubted Defeat on Land",
+     "views": 97934,
+     "minutes": 61.2,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC8Ha-lPxrH1y8JObB0TIDSA",
+   "channel": "Behind The Armor",
+   "joined": "2026-10-30",
+   "subscribers": "1.69K",
+   "video_count": 23,
+   "total_views": 1022595,
+   "country": "United States",
+   "queries": [
+    "ww2 submarine documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "aMM_Ph_tO-w",
+     "title": "Every Compartment Inside a WW2 U-Boat Ranked From Safest to Deadliest",
+     "views": 268577,
+     "minutes": 20.2,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCiFR6ZNMCcl7BuCz_oUmVnA",
+   "channel": "Life on the Front",
+   "joined": "2026-10-16",
+   "subscribers": "2.74K",
+   "video_count": 21,
+   "total_views": 913402,
+   "country": "United States",
+   "queries": [
+    "german pow in america"
+   ],
+   "hits": [
+    {
+     "video_id": "XVGNm4C4kVY",
+     "title": "Your Life as a German POW in America (1943-1946)",
+     "views": 145977,
+     "minutes": 24.2,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCcNB03-pwubGDfejdRolKJw",
+   "channel": "Battle Archives and 2 more",
+   "joined": "2026-10-12",
+   "subscribers": "1.88K",
+   "video_count": 71,
+   "total_views": 910429,
+   "country": "United States",
+   "queries": [
+    "ww2 submarine documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "_rfT-0Iu7Yk",
+     "title": "USS Gurnard Survived Nearly 100 Depth Charges\u2014Then Surfaced to Finish the Job",
+     "views": 20149,
+     "minutes": 235.0,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbMNbU-k3NtaIF0ZWx5We5g",
+   "channel": "Der Ostkrieg",
+   "joined": "2026-09-30",
+   "subscribers": "2.16K",
+   "video_count": 26,
+   "total_views": 869238,
+   "country": "Germany",
+   "queries": [
+    "battle of stalingrad documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "pHaELmsOJLY",
+     "title": "\u201eWir marschierten ins endlose Nichts\u201c \u2013 Der brutale Weg der Wehrmacht durch die Steppe 1942",
+     "views": 105685,
+     "minutes": 58.6,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCSXgV7_wwR2KcQoMAoopcrg",
+   "channel": "AWM Cold War",
+   "joined": "2026-11-18",
+   "subscribers": "6.42K",
+   "video_count": 16,
+   "total_views": 865673,
+   "country": "",
+   "queries": [
+    "what german soldiers thought of americans"
+   ],
+   "hits": [
+    {
+     "video_id": "u7GH6YMEkvw",
+     "title": "What Soviet Soldiers REALLY Thought of American Weapons",
+     "views": 142215,
+     "minutes": 31.5,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC9PfbPL1hdzGfEdH1Bo-ulA",
+   "channel": "Battle cunning",
+   "joined": "2026-10-20",
+   "subscribers": "3.96K",
+   "video_count": 17,
+   "total_views": 844803,
+   "country": "Spain",
+   "queries": [
+    "d-day documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "o5CliAIF4Q0",
+     "title": "German Gunners on Omaha Ignored the Navy \u2014 Until US Destroyers Erased Their Bunkers",
+     "views": 431546,
+     "minutes": 23.2,
+     "published": "5d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCVVBwl3_YFnVSZhpN8q6Zag",
+   "channel": "WW2 Watchkeepers",
+   "joined": "2026-10-18",
+   "subscribers": "1.53K",
+   "video_count": 74,
+   "total_views": 824887,
+   "country": "United States",
+   "queries": [
+    "ww2 sniper story"
+   ],
+   "hits": [
+    {
+     "video_id": "0G7EZiE7J_g",
+     "title": "The \u201cBroken Glass Method\u201d: How U.S. Snipers Exposed Hidden Japanese Positions in Seconds",
+     "views": 84093,
+     "minutes": 65.5,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbwyQmkIUCRdPslq8o4hi9w",
+   "channel": "Night Hangar",
+   "joined": "2026-10-27",
+   "subscribers": "1.4K",
+   "video_count": 79,
+   "total_views": 714676,
+   "country": "Morocco",
+   "queries": [
+    "ww2 pilot stories"
+   ],
+   "hits": [
+    {
+     "video_id": "yDUPzdZmTR4",
+     "title": "Masters of the Air: The Real Story of the Bloody Hundredth | WW2 History for Sleep",
+     "views": 63579,
+     "minutes": 177.8,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "iXIqhU7EsbE",
+     "title": "Fall Asleep to the Entire Story of the B-17 Flying Fortress | WW2 History for Sleep",
+     "views": 21797,
+     "minutes": 171.5,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "VQj4tDjwDPs",
+     "title": "The Real Story Behind Twelve O'Clock High | WW2 History for Sleep",
+     "views": 21260,
+     "minutes": 171.7,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCRKbpSanrHunYP_LfUl897w",
+   "channel": "Inhabit History",
+   "joined": "2026-09-16",
+   "subscribers": "6.34K",
+   "video_count": 15,
+   "total_views": 650623,
+   "country": "United States",
+   "queries": [
+    "what it was like ww2 soldier"
+   ],
+   "hits": [
+    {
+     "video_id": "G7TeWyI8Po8",
+     "title": "10 Things Japanese Soldiers Couldn't Understand About the Americans",
+     "views": 248533,
+     "minutes": 24.8,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCDcjufNGwP21m4BjluLHvMQ",
+   "channel": "Hallowed Ground Today",
+   "joined": "2026-11-11",
+   "subscribers": "1.21K",
+   "video_count": 8,
+   "total_views": 636915,
+   "country": "Ukraine",
+   "queries": [
+    "ww2 naval battle documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "eViSFsHVkgE",
+     "title": "Why Is Japan Still Digging Up Iwo Jima?",
+     "views": 563979,
+     "minutes": 21.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCmtKIFeLU520VnZYBFkvgDQ",
+   "channel": "After The War and The America We Remember",
+   "joined": "2026-10-31",
+   "subscribers": "575",
+   "video_count": 17,
+   "total_views": 622314,
+   "country": "United States",
+   "queries": [
+    "ww2 what happened after the war"
+   ],
+   "hits": [
+    {
+     "video_id": "kmanYKPCoMY",
+     "title": "What Really Happened to the Wives of Nazi Leaders After WW2?",
+     "views": 47614,
+     "minutes": 28.9,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "2pOc21KmPL0",
+     "title": "What Really Happened to the Mistresses of Nazi Leaders After WW2?",
+     "views": 32462,
+     "minutes": 29.5,
+     "published": "4 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCniv8xMZ5ruXc9G89SyHL0g",
+   "channel": "Ostkrieg",
+   "joined": "2026-10-01",
+   "subscribers": "2.34K",
+   "video_count": 22,
+   "total_views": 592172,
+   "country": "United States",
+   "queries": [
+    "eastern front documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "Ac_6FXpDwV4",
+     "title": "\"We Didn't Think We'd Make It Out Alive\" \u2014 How the Wehrmacht Crushed the Soviets at Kerch",
+     "views": 108507,
+     "minutes": 58.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC40S2W_qgXAHdupac3MqGJQ",
+   "channel": "WW2 Women at War and 7 more",
+   "joined": "2026-10-19",
+   "subscribers": "6.69K",
+   "video_count": 19,
+   "total_views": 588799,
+   "country": "United States",
+   "queries": [
+    "ww2 pilot stories"
+   ],
+   "hits": [
+    {
+     "video_id": "tySnsqDtjWA",
+     "title": "The Tragic Story of Cornelia Fort \u2014 Face to Face With the Pearl Harbor Attack",
+     "views": 30633,
+     "minutes": 48.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCvK_caYGCJWrwGX04MEs6zA",
+   "channel": "Cr\u00f3nicas Olvidadas",
+   "joined": "2026-10-30",
+   "subscribers": "4.21K",
+   "video_count": 4,
+   "total_views": 551455,
+   "country": "United States",
+   "queries": [
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "gT2uIEtMhZc",
+     "title": "Toda la SEGUNDA GUERRA MUNDIAL Explicada en 1 Hora | Documental Completo",
+     "views": 535137,
+     "minutes": 63.2,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCH_yg50P7uflAFkYRlwf4gg",
+   "channel": "History Nerds",
+   "joined": "2026-10-31",
+   "subscribers": "1.69K",
+   "video_count": 167,
+   "total_views": 468881,
+   "country": "United States",
+   "queries": [
+    "eastern front documentary",
+    "ww2 what happened after the war"
+   ],
+   "hits": [
+    {
+     "video_id": "Nf3RaTQYlwQ",
+     "title": "Did Hitler Almost Win WW2?",
+     "views": 64958,
+     "minutes": 70.0,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "mvtgN0K16EY",
+     "title": "What Happened to Germany After Hitler Died?",
+     "views": 47793,
+     "minutes": 67.3,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCu4-1rNsom33zkHc6llfTUA",
+   "channel": "WW2 Colorized and 10 more",
+   "joined": "2026-10-06",
+   "subscribers": "5.12K",
+   "video_count": 24,
+   "total_views": 453702,
+   "country": "United States",
+   "queries": [
+    "ww2 naval battle documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "mO-tpl8Aq5A",
+     "title": "The Desperate Gamble That Broke Japan's Navy (Colorized WW2 Footage)",
+     "views": 30519,
+     "minutes": 47.0,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCX464G6-BkK9RhfW-9oro6Q",
+   "channel": "Logistics of Victory",
+   "joined": "2026-10-22",
+   "subscribers": "1.23K",
+   "video_count": 56,
+   "total_views": 434656,
+   "country": "United States",
+   "queries": [
+    "pacific war documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "2NjGvJLPXqI",
+     "title": "How 175 Fletcher-Class Destroyers Were Built, and Why They Became the Pacific's Workhorse",
+     "views": 211387,
+     "minutes": 20.1,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCDAzIN9p4ggUT6XUys-dq6Q",
+   "channel": "Inside Wartime Japan",
+   "joined": "2026-10-22",
+   "subscribers": "1.17K",
+   "video_count": 22,
+   "total_views": 410132,
+   "country": "United States",
+   "queries": [
+    "ww2 submarine documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "mpKEImSauqk",
+     "title": "Why American Submarine Batfish Could Sink Three Japanese Subs Even Under Cover of Darkness",
+     "views": 24900,
+     "minutes": 49.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCWyHPBTR_iBmXg_SV9yh6sA",
+   "channel": "History for Everyone",
+   "joined": "2026-10-20",
+   "subscribers": "1.27K",
+   "video_count": 33,
+   "total_views": 336213,
+   "country": "United States",
+   "queries": [
+    "ww2 what happened after the war"
+   ],
+   "hits": [
+    {
+     "video_id": "FmvxTDYRPN4",
+     "title": "Why the Japanese Came to Love MacArthur, the General Who Defeated Them",
+     "views": 232687,
+     "minutes": 38.2,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXkWqjbJG4SHWzUwcC_Jcgg",
+   "channel": "WW2 Lost Chronicles",
+   "joined": "2026-11-14",
+   "subscribers": "2.04K",
+   "video_count": 13,
+   "total_views": 324218,
+   "country": "",
+   "queries": [
+    "d-day documentary",
+    "german pow in america",
+    "ww2 documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "JQHGAQ1jarA",
+     "title": "A German POW Expected to Dig His Own Grave. What Happened Next Will Shock You.",
+     "views": 91139,
+     "minutes": 35.1,
+     "published": "5d ago"
+    },
+    {
+     "video_id": "AhJ2A2rylI4",
+     "title": "How Germans Actually Reacted When Hitler Declared War on America | WW2 Documentary",
+     "views": 66730,
+     "minutes": 55.1,
+     "published": "4 days ago"
+    },
+    {
+     "video_id": "vYub280AK6I",
+     "title": "German Gunners on Omaha Ignored the Navy \u2014 Until US Destroyers Erased Their Bunkers | Full Doc",
+     "views": 55442,
+     "minutes": 51.9,
+     "published": "2d ago"
+    },
+    {
+     "video_id": "VvYwUwgc7qg",
+     "title": "What D-Day Pilots Actually Saw and Why It Saved the Invasion | Real Gun Camera Film (1944)",
+     "views": 51334,
+     "minutes": 48.9,
+     "published": "9d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbYcNtefXfIV0_tJSG5oDdw",
+   "channel": "After 1945 and 2 more",
+   "joined": "2026-10-09",
+   "subscribers": "676",
+   "video_count": 19,
+   "total_views": 261245,
+   "country": "United States",
+   "queries": [
+    "ww2 what happened after the war"
+   ],
+   "hits": [
+    {
+     "video_id": "APEBQCnMPXI",
+     "title": "How Heinz Guderian Lived After the War",
+     "views": 157379,
+     "minutes": 20.3,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC6oEfBFzIDTpEy5Z7tRrgaw",
+   "channel": "IDOL_FILES",
+   "joined": "2026-10-12",
+   "subscribers": "262",
+   "video_count": 38,
+   "total_views": 259728,
+   "country": "South Korea",
+   "queries": [
+    "d-day documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "DiaOUlFzJAQ",
+     "title": "SUGA: The Media Trial That Almost Broke Him | A Documentary Film",
+     "views": 55729,
+     "minutes": 25.7,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2CMxQXjB1gar7THTuBh6Dg",
+   "channel": "\u0425\u0440\u043e\u043d\u0438\u043a\u0438 \u0412\u0435\u043b\u0438\u043a\u0438\u0445 \u0421\u0440\u0430\u0436\u0435\u043d\u0438\u0439",
+   "joined": "2026-11-11",
+   "subscribers": "635",
+   "video_count": 9,
+   "total_views": 228018,
+   "country": "Russia",
+   "queries": [
+    "battle of stalingrad documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "g6V7RIn3j8M",
+     "title": "\u041f\u043e\u0447\u0435\u043c\u0443 \u0413\u0438\u0442\u043b\u0435\u0440 \u043d\u0435 \u0441\u043c\u043e\u0433 \u0432\u0437\u044f\u0442\u044c \u041b\u0435\u043d\u0438\u043d\u0433\u0440\u0430\u0434? \u0422\u0430\u0439\u043d\u0430 \u043f\u0440\u043e\u0432\u0430\u043b\u0430 \u043e\u043f\u0435\u0440\u0430\u0446\u0438\u0438 \u00ab\u0421\u0435\u0432\u0435\u0440\u043d\u043e\u0435 \u0441\u0438\u044f\u043d\u0438\u0435\u00bb",
+     "views": 34890,
+     "minutes": 35.4,
+     "published": "5d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCg94sk0MNaj8dHH-t9owIZA",
+   "channel": "Behind the Rifle",
+   "joined": "2026-11-03",
+   "subscribers": "741",
+   "video_count": 31,
+   "total_views": 227052,
+   "country": "Brazil",
+   "queries": [
+    "what it was like ww2 soldier"
+   ],
+   "hits": [
+    {
+     "video_id": "_glllevdY_Q",
+     "title": "How Did German Soldiers Sleep in Tents Without Freezing to Death?",
+     "views": 54056,
+     "minutes": 31.2,
+     "published": "6d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCMLRhmcwqcqPcjNc_ySeBMA",
+   "channel": "Win or Walk",
+   "joined": "2026-11-06",
+   "subscribers": "2.09K",
+   "video_count": 24,
+   "total_views": 225784,
+   "country": "United States",
+   "queries": [
+    "what german soldiers thought of americans"
+   ],
+   "hits": [
+    {
+     "video_id": "-csEPYSVmUE",
+     "title": "What Zhukov Reported to Stalin About American Soldiers During WWII",
+     "views": 109632,
+     "minutes": 22.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCvTYsXtLPmjum7lZ_p81zEg",
+   "channel": "War Machines Explained and The America We Remember",
+   "joined": "2026-10-26",
+   "subscribers": "427",
+   "video_count": 9,
+   "total_views": 189535,
+   "country": "United States",
+   "queries": [
+    "ww2 weapons explained"
+   ],
+   "hits": [
+    {
+     "video_id": "uoONp2F2Gv8",
+     "title": "How the V-1 Pulsejet Engine Actually Worked",
+     "views": 94958,
+     "minutes": 27.1,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "e0lbK7A78Uo",
+     "title": "How the Karl-Ger\u00e4t 600mm Siege Mortar Actually Worked",
+     "views": 30236,
+     "minutes": 27.6,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC33LL2bk3F_Ac81rmaDYN2w",
+   "channel": "Europe with Bernard",
+   "joined": "2026-10-08",
+   "subscribers": "1.41K",
+   "video_count": 20,
+   "total_views": 187594,
+   "country": "",
+   "queries": [
+    "d-day documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "7TsDcDVtxSE",
+     "title": "How \"Neutral\" Ireland Quietly Helped Win D Day",
+     "views": 26872,
+     "minutes": 27.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCpxPdIQi7RPeP-EU7PLEmcg",
+   "channel": "Warnoctis",
+   "joined": "2026-11-12",
+   "subscribers": "1.07K",
+   "video_count": 12,
+   "total_views": 184740,
+   "country": "United States",
+   "queries": [
+    "what german soldiers thought of americans",
+    "ww2 what happened after the war"
+   ],
+   "hits": [
+    {
+     "video_id": "F1j9_5yBFFo",
+     "title": "What Life Was Really Like in Germany After Hitler (1945\u20131948)",
+     "views": 98229,
+     "minutes": 21.6,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "3LcZVcXQDxk",
+     "title": "What Germans Really Thought When the First Americans Walked In",
+     "views": 65406,
+     "minutes": 21.7,
+     "published": "5d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC7emb2PWJI_45ClSjP95c9g",
+   "channel": "Postul de lupt\u0103",
+   "joined": "2026-10-30",
+   "subscribers": "439",
+   "video_count": 6,
+   "total_views": 173741,
+   "country": "",
+   "queries": [
+    "battle of stalingrad documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "zE9P-WyA0BY",
+     "title": "De ce au pierit tancurile rom\u00e2ne\u0219ti la Cotul Donului, de\u0219i nimeni nu le-a lovit",
+     "views": 111252,
+     "minutes": 24.4,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCcc-9i2DEB0AwO4j5TvaVSw",
+   "channel": "Back Home 1943",
+   "joined": "2026-11-11",
+   "subscribers": "1.12K",
+   "video_count": 18,
+   "total_views": 166361,
+   "country": "United States",
+   "queries": [
+    "german pow in america"
+   ],
+   "hits": [
+    {
+     "video_id": "W5BsxbFRDOM",
+     "title": "German POWs Worked Iowa Farms. Grandma Answered Them in German",
+     "views": 157316,
+     "minutes": 24.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3xPgcXxNJuPsycOxbzK_2Q",
+   "channel": "World War 2 Frontline",
+   "joined": "2026-10-22",
+   "subscribers": "312",
+   "video_count": 28,
+   "total_views": 146210,
+   "country": "",
+   "queries": [
+    "eastern front documentary",
+    "kamikaze documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "cHz7b2JIHAM",
+     "title": "Kharkov Falls to Operation Bagration: How Stalin Broke Hitler's East",
+     "views": 52725,
+     "minutes": 51.2,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "2_h0fEB6ER4",
+     "title": "From Tarawa to Leyte Gulf: How the Marianas Turkey Shoot Broke Japan",
+     "views": 38843,
+     "minutes": 51.3,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCTHMh4AGDPxp39_zfy3fRBA",
+   "channel": "WW2 Testament",
+   "joined": "2026-11-17",
+   "subscribers": "450",
+   "video_count": 22,
+   "total_views": 140042,
+   "country": "United States",
+   "queries": [
+    "what german soldiers thought of americans"
+   ],
+   "hits": [
+    {
+     "video_id": "hJsHD0cJUKo",
+     "title": "What Made American Infantry So Dangerous? The German View of Fighting U.S. Troops",
+     "views": 42158,
+     "minutes": 70.7,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCY3sibdBWsPj4_iuu2DFgUA",
+   "channel": "Stunde Null",
+   "joined": "2026-11-05",
+   "subscribers": "509",
+   "video_count": 29,
+   "total_views": 135390,
+   "country": "",
+   "queries": [
+    "battle of stalingrad documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "8RJ0jMD5pG0",
+     "title": "ECHTE AUFNAHMEN: Man fragte Manstein, warum Stalingrad verloren ging. Er nannte einen fatalen Befehl",
+     "views": 24926,
+     "minutes": 26.6,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCumLKKUT70JkkHhk4s_KI9g",
+   "channel": "WW2 Animated History",
+   "joined": "2026-10-19",
+   "subscribers": "461",
+   "video_count": 22,
+   "total_views": 130196,
+   "country": "",
+   "queries": [
+    "ww2 mistakes that changed the war"
+   ],
+   "hits": [
+    {
+     "video_id": "WnI1RTuPUZM",
+     "title": "What If Hitler Played WW2 Perfectly?",
+     "views": 114091,
+     "minutes": 37.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCSESZ7cMf9iFzJoi8wX_XOQ",
+   "channel": "Station Chief",
+   "joined": "2026-11-06",
+   "subscribers": "231",
+   "video_count": 11,
+   "total_views": 72195,
+   "country": "United States",
+   "queries": [
+    "german pow in america"
+   ],
+   "hits": [
+    {
+     "video_id": "nB8Yrsh0h9s",
+     "title": "An American Guard Watched German POWs See America for the First Time",
+     "views": 68834,
+     "minutes": 21.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCQ7S9dLULY6msYMZde2tfmg",
+   "channel": "LLOLL Shadow Archives",
+   "joined": "2026-10-21",
+   "subscribers": "243",
+   "video_count": 31,
+   "total_views": 47895,
+   "country": "United States",
+   "queries": [
+    "ww2 untold stories"
+   ],
+   "hits": [
+    {
+     "video_id": "BwyM7aGf8p0",
+     "title": "The True Story of Violette Szabo \u2014 the Widow Who Went Back Into France and Never Came Home",
+     "views": 27526,
+     "minutes": 24.1,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC6lK816mn3Qm7XyLXbNCI7w",
+   "channel": "Mundo Registrado",
+   "joined": "2026-11-11",
+   "subscribers": "309",
+   "video_count": 13,
+   "total_views": 43594,
+   "country": "Brazil",
+   "queries": [
+    "battle of stalingrad documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "ExBXQNeY5MM",
+     "title": "A Segunda Guerra Mundial Inteira em 1 Hora | Document\u00e1rio Completo (1939\u20131945)",
+     "views": 41847,
+     "minutes": 65.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCAmFY45L6hg3zXatBY6KfhA",
+   "channel": "Iron Autopsy",
+   "joined": "2026-11-06",
+   "subscribers": "137",
+   "video_count": 4,
+   "total_views": 25540,
+   "country": "",
+   "queries": [
+    "german pow in america"
+   ],
+   "hits": [
+    {
+     "video_id": "rzdINncscSQ",
+     "title": "Why German Soldiers Were Shocked by 7 American Machines in WWII",
+     "views": 24618,
+     "minutes": 22.0,
+     "published": "3w ago"
+    }
+   ]
+  }
+ ]
+}
