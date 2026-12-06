@@ -1,0 +1,4946 @@
+{
+ "since": "2026-08-01",
+ "queries": [
+  "why americans are broke",
+  "why everything is so expensive in america",
+  "america housing crisis explained",
+  "us national debt explained",
+  "explained like you're 5 economy",
+  "social security changes explained",
+  "cost of living in america",
+  "malls dying across america",
+  "what happened to restaurant chain",
+  "why this american brand failed",
+  "things to never buy at costco",
+  "food brands to avoid",
+  "walmart is changing",
+  "why nobody lives in this state",
+  "why americans are leaving california",
+  "most dangerous cities in america",
+  "small town america dying",
+  "abandoned places in america",
+  "every us state explained",
+  "who owns america's farmland",
+  "richest families that own america",
+  "american history documentary",
+  "what life was like in 1970s america",
+  "things that no longer exist in america",
+  "wild west true story",
+  "american civil war documentary",
+  "every us president explained",
+  "us navy aircraft carrier life",
+  "us military explained",
+  "every fighter jet explained",
+  "how much truck drivers really make",
+  "your life as every rank",
+  "what it's like to work on an oil rig",
+  "what happened to american car brand",
+  "why americans stopped buying",
+  "pickup truck history",
+  "nfl players who",
+  "nba legends react",
+  "college football documentary",
+  "mlb documentary",
+  "police bodycam legal analysis",
+  "police interrogation documentary",
+  "courtroom sentencing reaction",
+  "retirement mistakes americans make",
+  "things retirees regret",
+  "every explained",
+  "what if hypothetical",
+  "ranking every",
+  "your life at every level",
+  "why britain is poor",
+  "what happened to british high street",
+  "uk economy explained",
+  "royal family documentary",
+  "british history documentary",
+  "why canada is in trouble",
+  "canada housing crisis explained",
+  "canada explained",
+  "why australia is empty",
+  "australia economy explained",
+  "richest families australia"
+ ],
+ "videos_scanned": 1646,
+ "channels_scanned": 1078,
+ "channels_without_join_date": 0,
+ "per_query": {
+  "why americans are broke": {
+   "channels": 24,
+   "new_channels": 5
+  },
+  "why everything is so expensive in america": {
+   "channels": 13,
+   "new_channels": 1
+  },
+  "america housing crisis explained": {
+   "channels": 25,
+   "new_channels": 2
+  },
+  "us national debt explained": {
+   "channels": 19,
+   "new_channels": 3
+  },
+  "explained like you're 5 economy": {
+   "channels": 6,
+   "new_channels": 2
+  },
+  "social security changes explained": {
+   "channels": 10,
+   "new_channels": 0
+  },
+  "cost of living in america": {
+   "channels": 35,
+   "new_channels": 10
+  },
+  "malls dying across america": {
+   "channels": 12,
+   "new_channels": 5
+  },
+  "what happened to restaurant chain": {
+   "channels": 24,
+   "new_channels": 3
+  },
+  "why this american brand failed": {
+   "channels": 20,
+   "new_channels": 2
+  },
+  "things to never buy at costco": {
+   "channels": 13,
+   "new_channels": 0
+  },
+  "food brands to avoid": {
+   "channels": 13,
+   "new_channels": 3
+  },
+  "walmart is changing": {
+   "channels": 18,
+   "new_channels": 3
+  },
+  "why nobody lives in this state": {
+   "channels": 10,
+   "new_channels": 1
+  },
+  "why americans are leaving california": {
+   "channels": 6,
+   "new_channels": 0
+  },
+  "most dangerous cities in america": {
+   "channels": 40,
+   "new_channels": 3
+  },
+  "small town america dying": {
+   "channels": 7,
+   "new_channels": 4
+  },
+  "abandoned places in america": {
+   "channels": 21,
+   "new_channels": 1
+  },
+  "every us state explained": {
+   "channels": 26,
+   "new_channels": 2
+  },
+  "who owns america's farmland": {
+   "channels": 7,
+   "new_channels": 2
+  },
+  "richest families that own america": {
+   "channels": 12,
+   "new_channels": 5
+  },
+  "american history documentary": {
+   "channels": 35,
+   "new_channels": 4
+  },
+  "what life was like in 1970s america": {
+   "channels": 19,
+   "new_channels": 4
+  },
+  "things that no longer exist in america": {
+   "channels": 21,
+   "new_channels": 4
+  },
+  "wild west true story": {
+   "channels": 20,
+   "new_channels": 1
+  },
+  "american civil war documentary": {
+   "channels": 21,
+   "new_channels": 5
+  },
+  "every us president explained": {
+   "channels": 15,
+   "new_channels": 0
+  },
+  "us navy aircraft carrier life": {
+   "channels": 23,
+   "new_channels": 4
+  },
+  "us military explained": {
+   "channels": 31,
+   "new_channels": 1
+  },
+  "every fighter jet explained": {
+   "channels": 17,
+   "new_channels": 3
+  },
+  "how much truck drivers really make": {
+   "channels": 10,
+   "new_channels": 1
+  },
+  "your life as every rank": {
+   "channels": 21,
+   "new_channels": 5
+  },
+  "what it's like to work on an oil rig": {
+   "channels": 13,
+   "new_channels": 2
+  },
+  "what happened to american car brand": {
+   "channels": 11,
+   "new_channels": 2
+  },
+  "why americans stopped buying": {
+   "channels": 19,
+   "new_channels": 9
+  },
+  "pickup truck history": {
+   "channels": 25,
+   "new_channels": 4
+  },
+  "nfl players who": {
+   "channels": 23,
+   "new_channels": 3
+  },
+  "nba legends react": {
+   "channels": 20,
+   "new_channels": 2
+  },
+  "college football documentary": {
+   "channels": 31,
+   "new_channels": 2
+  },
+  "mlb documentary": {
+   "channels": 17,
+   "new_channels": 1
+  },
+  "police bodycam legal analysis": {
+   "channels": 42,
+   "new_channels": 17
+  },
+  "police interrogation documentary": {
+   "channels": 64,
+   "new_channels": 15
+  },
+  "courtroom sentencing reaction": {
+   "channels": 39,
+   "new_channels": 4
+  },
+  "retirement mistakes americans make": {
+   "channels": 1,
+   "new_channels": 0
+  },
+  "things retirees regret": {
+   "channels": 1,
+   "new_channels": 0
+  },
+  "every explained": {
+   "channels": 35,
+   "new_channels": 2
+  },
+  "what if hypothetical": {
+   "channels": 25,
+   "new_channels": 7
+  },
+  "ranking every": {
+   "channels": 34,
+   "new_channels": 1
+  },
+  "your life at every level": {
+   "channels": 21,
+   "new_channels": 10
+  },
+  "why britain is poor": {
+   "channels": 16,
+   "new_channels": 1
+  },
+  "what happened to british high street": {
+   "channels": 6,
+   "new_channels": 1
+  },
+  "uk economy explained": {
+   "channels": 14,
+   "new_channels": 1
+  },
+  "royal family documentary": {
+   "channels": 34,
+   "new_channels": 3
+  },
+  "british history documentary": {
+   "channels": 33,
+   "new_channels": 4
+  },
+  "why canada is in trouble": {
+   "channels": 24,
+   "new_channels": 4
+  },
+  "canada housing crisis explained": {
+   "channels": 18,
+   "new_channels": 2
+  },
+  "canada explained": {
+   "channels": 21,
+   "new_channels": 5
+  },
+  "why australia is empty": {
+   "channels": 15,
+   "new_channels": 1
+  },
+  "australia economy explained": {
+   "channels": 19,
+   "new_channels": 1
+  },
+  "richest families australia": {
+   "channels": 11,
+   "new_channels": 3
+  }
+ },
+ "new_channels": [
+  {
+   "channel_id": "UCtoxoIsudLFxMl8HGMHF6wA",
+   "channel": "Bodycam C4",
+   "name": "Bodycam C4",
+   "joined": "2026-09-08",
+   "subscribers": "37.1K",
+   "video_count": 29,
+   "total_views": 23040244,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis",
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "oVXwqpZ6GJ0",
+     "title": "Predator Engineer Arrested in Front of His Family After Disturbing Videos Found on Computer",
+     "views": 463115,
+     "minutes": 43.8,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "8NImhSLscV0",
+     "title": "Predator Teacher Says She Fell in Love with Girl in Her Class",
+     "views": 396206,
+     "minutes": 22.0,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCz6KO_6H1WU2GGB9JX39QGw",
+   "channel": "Geo Map Animations",
+   "name": "Geo Map Animations",
+   "joined": "2026-08-12",
+   "subscribers": "29K",
+   "video_count": 115,
+   "total_views": 14250128,
+   "country": "United States",
+   "queries": [
+    "every us state explained"
+   ],
+   "hits": [
+    {
+     "video_id": "6cjAXvX0hXw",
+     "title": "50 US States Fight Until Only ONE Is Left! #1",
+     "views": 24139,
+     "minutes": 34.1,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCG4Du2Vw0Tj-T8_Pt90qJwg",
+   "channel": "Hypo Room",
+   "name": "Hypo Room",
+   "joined": "2026-11-01",
+   "subscribers": "44.1K",
+   "video_count": 47,
+   "total_views": 8434706,
+   "country": "Serbia",
+   "queries": [
+    "what if hypothetical"
+   ],
+   "hits": [
+    {
+     "video_id": "-ohrNzE3upg",
+     "title": "What If You and Your Crush Got Stuck in a Sauna?",
+     "views": 1090195,
+     "minutes": 21.2,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "JyuOmTd2f_w",
+     "title": "What If You Could See Who Loves You?",
+     "views": 384879,
+     "minutes": 13.8,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "Q0qP_p8oZLA",
+     "title": "What If You Were Invisible?",
+     "views": 219111,
+     "minutes": 11.2,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCYOfoV7p5AK_fOFqBDRWk_g",
+   "channel": "DOCS 187",
+   "name": "DOCS 187",
+   "joined": "2026-09-21",
+   "subscribers": "21.4K",
+   "video_count": 23,
+   "total_views": 7755449,
+   "country": "United States",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "J0GWpyReInI",
+     "title": "\u201cFriendly\u201d CHP Captain Has No Idea The FBI Is Tracking Her Hitman\u2019s Burner Phone",
+     "views": 550590,
+     "minutes": 22.8,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "-WimvIWgOFk",
+     "title": "\"Friendly\" Police Captain Busted Stealing $25K from Disabled Detective",
+     "views": 121158,
+     "minutes": 34.7,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXuajBBk_lhdQH3FRQfd5GA",
+   "channel": "Finance Stack and 2 more",
+   "name": "Finance Stack",
+   "joined": "2026-10-26",
+   "subscribers": "18.9K",
+   "video_count": 37,
+   "total_views": 6585557,
+   "country": "United Kingdom",
+   "queries": [
+    "america housing crisis explained",
+    "canada housing crisis explained",
+    "uk economy explained",
+    "us national debt explained"
+   ],
+   "hits": [
+    {
+     "video_id": "y2yzWyB6mWM",
+     "title": "If The AI Bubble Pops, Does The Global Economy Collapse?",
+     "views": 333644,
+     "minutes": 20.6,
+     "published": "3 weeks ago"
+    },
+    {
+     "video_id": "iGXXZrr4qew",
+     "title": "When The AI Bubble Pops, These Countries Go Bankrupt First",
+     "views": 135545,
+     "minutes": 24.2,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "uB_Rp9cVnOQ",
+     "title": "The Complete and Utter Destruction of The UK Economy",
+     "views": 82224,
+     "minutes": 22.2,
+     "published": "6d ago"
+    },
+    {
+     "video_id": "bd5Rnni_-7w",
+     "title": "WTF Is Happening To The US Housing Market (ft. Melody Wright)",
+     "views": 38236,
+     "minutes": 52.3,
+     "published": "4d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC_iZHiSZPWNWv2U9vxVpTFg",
+   "channel": "Colossal Feats",
+   "name": "Colossal Feats",
+   "joined": "2026-10-28",
+   "subscribers": "14.1K",
+   "video_count": 12,
+   "total_views": 6518355,
+   "country": "United States",
+   "queries": [
+    "what it's like to work on an oil rig"
+   ],
+   "hits": [
+    {
+     "video_id": "9WyoTnLzzuk",
+     "title": "Life Inside the World\u2019s Biggest Oil Rig: 84-Hour Weeks Out in the Atlantic",
+     "views": 930520,
+     "minutes": 20.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCtJ0DuSqk9r6utUA7Fwoa4Q",
+   "channel": "The War They Filmed",
+   "name": "The War They Filmed",
+   "joined": "2026-10-22",
+   "subscribers": "10.4K",
+   "video_count": 43,
+   "total_views": 6506892,
+   "country": "Thailand",
+   "queries": [
+    "american history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "GcBoV-RO-j0",
+     "title": "Midway 1942: The Morning America Turned the Tide | Real Color Footage",
+     "views": 1303248,
+     "minutes": 29.2,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCIKlsCSxKHNADQgNEyLY1tQ",
+   "channel": "The Backstory",
+   "name": "The Backstory",
+   "joined": "2026-10-16",
+   "subscribers": "19.9K",
+   "video_count": 31,
+   "total_views": 5154400,
+   "country": "United States",
+   "queries": [
+    "american history documentary",
+    "why this american brand failed"
+   ],
+   "hits": [
+    {
+     "video_id": "W-qb_e2nXBE",
+     "title": "What Really Happened to Every Product Trump Put His Name On",
+     "views": 907834,
+     "minutes": 28.6,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "YUNsnY-rINU",
+     "title": "What Really Happened to Every Plane Trump Bragged About",
+     "views": 630853,
+     "minutes": 28.7,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "RHmqEtvL9CI",
+     "title": "What Really Happened to Every Business Trump Ever Started",
+     "views": 48450,
+     "minutes": 62.2,
+     "published": "6d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCM_GDCfOvE6fPr0ipmuySuQ",
+   "channel": "Bodycam Insight TV",
+   "name": "Bodycam Insight TV",
+   "joined": "2026-10-17",
+   "subscribers": "5.08K",
+   "video_count": 81,
+   "total_views": 5034992,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "fDF2YY3eCrE",
+     "title": "Woman at a Dead End Swears She Is Waiting for an Uber - Then Says \"I'm Going to Jail Regardless\"",
+     "views": 305305,
+     "minutes": 40.7,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "ZCUaLHs06us",
+     "title": "Driver Refuses 4 Exit Orders at a Tint Stop - Then Cop Says \"You Talked Yourself Into Going to Jail\"",
+     "views": 172042,
+     "minutes": 23.3,
+     "published": "7 days ago"
+    },
+    {
+     "video_id": "mD6qCaLCATk",
+     "title": "Driver Told She Hit 122 MPH Says \"I Will Do Whatever You Need to Do\" - Then Argues Over Questions",
+     "views": 170052,
+     "minutes": 49.9,
+     "published": "3 weeks ago"
+    },
+    {
+     "video_id": "svi5gMwVhZA",
+     "title": "Drunk Driver Blows Four Tires on a Median, Says Her Car Is \"Abled\" - Then Tries to Walk Away",
+     "views": 24103,
+     "minutes": 26.6,
+     "published": "4 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCT1KVK5i8mCfhq6GY8_ZGLA",
+   "channel": "Souls of the Frontier",
+   "name": "Souls of the Frontier",
+   "joined": "2026-09-10",
+   "subscribers": "11.3K",
+   "video_count": 37,
+   "total_views": 4891532,
+   "country": "Brazil",
+   "queries": [
+    "wild west true story"
+   ],
+   "hits": [
+    {
+     "video_id": "xbrDNmi81mQ",
+     "title": "Everyone Ignored the Saloon Waitress\u2019s Bruises\u2026 Until the Most Feared Gunman Asked, \u201cWho Did This?\u201d",
+     "views": 1413746,
+     "minutes": 24.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC27jt1GaL9V7-WVW4_0zq7Q",
+   "channel": "Okeanos History",
+   "name": "Okeanos History",
+   "joined": "2026-10-20",
+   "subscribers": "9.22K",
+   "video_count": 37,
+   "total_views": 4847606,
+   "country": "United States",
+   "queries": [
+    "american civil war documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "VnYyJ4HAcHc",
+     "title": "The Real Reason Canada Never Became Part of the United States",
+     "views": 511740,
+     "minutes": 30.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCk-FXYHRDn4ZC7u3nH1ybnA",
+   "channel": "Where America Sleeps",
+   "name": "Where America Sleeps",
+   "joined": "2026-11-01",
+   "subscribers": "3.64K",
+   "video_count": 34,
+   "total_views": 4567520,
+   "country": "United States",
+   "queries": [
+    "cost of living in america"
+   ],
+   "hits": [
+    {
+     "video_id": "IaKf1A0WmLY",
+     "title": "Why So Many American Retirees REGRET Selling Their Homes for RV Life",
+     "views": 31385,
+     "minutes": 20.1,
+     "published": "15 hours ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCTVYaQJd4YZUuP3FonfvNcQ",
+   "channel": "SECTION VI ",
+   "name": "SECTION VI ",
+   "joined": "2026-11-11",
+   "subscribers": "7.18K",
+   "video_count": 27,
+   "total_views": 4564011,
+   "country": "Germany",
+   "queries": [
+    "every explained"
+   ],
+   "hits": [
+    {
+     "video_id": "EH5pYnHodjM",
+     "title": "THE GTA 6 MULTIVERSE: Every Ending Explained (Spoilers)",
+     "views": 645515,
+     "minutes": 39.7,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCseEOtD2qn3t1g0Y9oPZwiA",
+   "channel": "Channel 5 Documentaries",
+   "name": "Channel 5 Documentaries",
+   "joined": "2026-09-29",
+   "subscribers": "7.46K",
+   "video_count": 112,
+   "total_views": 4536759,
+   "country": "United Kingdom",
+   "queries": [
+    "british history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "LOWTfnGB1xc",
+     "title": "The Ships That Changed the World | S1, E2 | Brunel: The Man Who Built Britain",
+     "views": 40994,
+     "minutes": 45.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCwZt9quDXUG8g3QoPZw33GQ",
+   "channel": "Bodycam Captured",
+   "name": "Bodycam Captured",
+   "joined": "2026-10-05",
+   "subscribers": "22K",
+   "video_count": 38,
+   "total_views": 4443072,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "6Nu91U1S1yc",
+     "title": "Woman Tries to Cash a Man\u2019s $1,536 Treasury Check\u2026 Until Deputies Walk Into the Post Office",
+     "views": 393756,
+     "minutes": 31.6,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCBz7l4KkAVpvkeuixVhW0ww",
+   "channel": "America with Amos",
+   "name": "America with Amos",
+   "joined": "2026-08-31",
+   "subscribers": "14.2K",
+   "video_count": 49,
+   "total_views": 4191557,
+   "country": "United States",
+   "queries": [
+    "things that no longer exist in america"
+   ],
+   "hits": [
+    {
+     "video_id": "xcL4njMMKog",
+     "title": "Southern Oklahoma Is Hiding Something Most Americans Don\u2019t Know Exists",
+     "views": 107326,
+     "minutes": 64.8,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCIAOTahWMr-E_m866PSbubA",
+   "channel": "The Receipt Rebellion and Checkout Revolt",
+   "name": "The Receipt Rebellion",
+   "joined": "2026-09-29",
+   "subscribers": "2K",
+   "video_count": 53,
+   "total_views": 4100591,
+   "country": "",
+   "queries": [
+    "walmart is changing"
+   ],
+   "hits": [
+    {
+     "video_id": "hRMUBDHJ5JQ",
+     "title": "Walmart Is Making A Shocking Change - And Customers Are Outraged",
+     "views": 421917,
+     "minutes": 17.1,
+     "published": "5 days ago"
+    },
+    {
+     "video_id": "TXgOpGJhWBc",
+     "title": "Walmart's New Price Tags Leave Shoppers FURIOUS And Things Are Getting Worse",
+     "views": 296815,
+     "minutes": 20.6,
+     "published": "2d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCerF85MP27poqgdFfjokmLw",
+   "channel": "Consumer Watch",
+   "name": "Consumer Watch",
+   "joined": "2026-10-09",
+   "subscribers": "24.4K",
+   "video_count": 31,
+   "total_views": 3631152,
+   "country": "United States",
+   "queries": [
+    "food brands to avoid"
+   ],
+   "hits": [
+    {
+     "video_id": "FwHd_JP1u4E",
+     "title": "8 Cottage Cheese Brands To AVOID (ONLY 4 Are ACTUALLY  Worth Buying)",
+     "views": 410173,
+     "minutes": 28.5,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "3dfENs-HYos",
+     "title": "10 Egg Brands To NEVER BUY (ONLY 4 are ACTUALLY real Egg)",
+     "views": 174793,
+     "minutes": 29.4,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "kGSkWaPjWFs",
+     "title": "8 US Butter Brands To AVOID (ONLY 4 ACTUALLY Real Butter)",
+     "views": 115382,
+     "minutes": 27.5,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "2VvqAYOHnmw",
+     "title": "We Investigated 12 US Jams And What we Found on the label is BOMBSHELL",
+     "views": 63726,
+     "minutes": 30.8,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UClW98ec3oye5Lr6DeFWY58A",
+   "channel": "Sarah Johnson",
+   "name": "Sarah Johnson",
+   "joined": "2026-10-09",
+   "subscribers": "13K",
+   "video_count": 52,
+   "total_views": 3334240,
+   "country": "",
+   "queries": [
+    "america housing crisis explained"
+   ],
+   "hits": [
+    {
+     "video_id": "dkNeq5_T1-0",
+     "title": "America\u2019s $50 Trillion Housing Empire Is Collapsing \u2014 And Nobody Can Save It",
+     "views": 55601,
+     "minutes": 24.6,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXCubH3KWkv25xKUHscW3ZQ",
+   "channel": "Locker Leaks",
+   "name": "Locker Leaks",
+   "joined": "2026-08-17",
+   "subscribers": "4.78K",
+   "video_count": 119,
+   "total_views": 3299154,
+   "country": "United States",
+   "queries": [
+    "nba legends react"
+   ],
+   "hits": [
+    {
+     "video_id": "79d-jJ-MjpI",
+     "title": "NBA Legends Can't BELIEVE What LeBron James Is Still Doing at 41!",
+     "views": 118032,
+     "minutes": 27.9,
+     "published": "9d ago"
+    },
+    {
+     "video_id": "OQ49qdbRaJo",
+     "title": "NBA Legends DEBATE: Steph Curry at 38 Is Doing What Michael Jordan NEVER Could!",
+     "views": 70072,
+     "minutes": 32.7,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "4Z54pBjtTJY",
+     "title": "NBA Legends & Analysts REACT to LeBron James CARRYING the 76ers at 41!",
+     "views": 59509,
+     "minutes": 27.5,
+     "published": "4d ago"
+    },
+    {
+     "video_id": "0kP_VmA9GLs",
+     "title": "NBA Legends Have NEVER Seen Luka Doncic Like THIS\u2026 Is MVP Next?!",
+     "views": 51427,
+     "minutes": 24.2,
+     "published": "1mo ago"
+    },
+    {
+     "video_id": "ocBbWi5M8-E",
+     "title": "NBA Legends REACT to Giannis HUMILIATING the Bucks After They TRADED HIM!",
+     "views": 48754,
+     "minutes": 30.5,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "uZlRlz-Qj78",
+     "title": "NBA Legends REACT to Luka Doncic Sending a WARNING to the Entire NBA!",
+     "views": 28088,
+     "minutes": 26.0,
+     "published": "2d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC9-8bw91_PmfmVJaVdRpmEw",
+   "channel": "RiseDrama",
+   "name": "RiseDrama",
+   "joined": "2026-10-29",
+   "subscribers": "6.92K",
+   "video_count": 40,
+   "total_views": 3266513,
+   "country": "United States",
+   "queries": [
+    "your life as every rank"
+   ],
+   "hits": [
+    {
+     "video_id": "PpgrHyWHYIE",
+     "title": "They Mocked Him as F-Rank Trash\u2014But He's the Only SSS-Rank Life God Who Controls Life and Death!",
+     "views": 1092817,
+     "minutes": 81.6,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCvPmcfBpzBeNjmKDSQeIJJA",
+   "channel": "Prosecutor Matthew Hanson",
+   "name": "Prosecutor Matthew Hanson",
+   "joined": "2026-09-14",
+   "subscribers": "22.4K",
+   "video_count": 30,
+   "total_views": 3261644,
+   "country": "",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "40npQDdR9Bg",
+     "title": "TikTok Lawyer gets her Window Smashed by No-Nonsense Cop",
+     "views": 252470,
+     "minutes": 24.9,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "DvjvclF-xpc",
+     "title": "Internet Tough Guy Punches Cop and Eats the Concrete",
+     "views": 124198,
+     "minutes": 25.0,
+     "published": "5 days ago"
+    },
+    {
+     "video_id": "lYC4Sptdau4",
+     "title": "\"Powerful\" TikTok Lawyer Ruins her Entire Career after Arrest",
+     "views": 123355,
+     "minutes": 21.7,
+     "published": "4 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2mPFCvV_ouXK9EvYChhJUg",
+   "channel": "DECODE CRIME",
+   "name": "DECODE CRIME",
+   "joined": "2026-11-08",
+   "subscribers": "8.36K",
+   "video_count": 22,
+   "total_views": 3156308,
+   "country": "",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "HXs5iRtrxDk",
+     "title": "Cop Discovers Entire Family Executed During Welfare Check",
+     "views": 247297,
+     "minutes": 126.0,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCriVAhNeVKVCKoE3bJiwoXw",
+   "channel": "DefenseFronts",
+   "name": "DefenseFronts",
+   "joined": "2026-09-18",
+   "subscribers": "31.6K",
+   "video_count": 22,
+   "total_views": 3143070,
+   "country": "Czechia",
+   "queries": [
+    "every fighter jet explained"
+   ],
+   "hits": [
+    {
+     "video_id": "Efh8y1Vg4D0",
+     "title": "Why Are Russian Jets All Shaped Like THAT?",
+     "views": 209224,
+     "minutes": 60.0,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCZitDTRzSMR0B33KCcXJ6mA",
+   "channel": "Dr Frankenstein Stories and Dr Frankenstein",
+   "name": "Dr Frankenstein Stories",
+   "joined": "2026-08-28",
+   "subscribers": "4.61K",
+   "video_count": 34,
+   "total_views": 3057968,
+   "country": "United States",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "7ly4Xzzde7U",
+     "title": "Killer Duo Has No Idea Cops Already Know It's Them",
+     "views": 178630,
+     "minutes": 39.7,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCnIBcNI7y8R3jqmHfVLbHVw",
+   "channel": "economy lives matter",
+   "name": "economy lives matter",
+   "joined": "2026-11-01",
+   "subscribers": "8.8K",
+   "video_count": 30,
+   "total_views": 2998177,
+   "country": "Germany",
+   "queries": [
+    "cost of living in america",
+    "malls dying across america",
+    "why nobody lives in this state"
+   ],
+   "hits": [
+    {
+     "video_id": "bCp1hZ93Lpg",
+     "title": "Malls Are DYING Across America\u2026And the Retail Collapse Has Already Begun",
+     "views": 305939,
+     "minutes": 30.3,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "7ZECRMDTHwg",
+     "title": "Why Half of America Is EMPTY - NOBODY Wants to Live in These 9 States",
+     "views": 50985,
+     "minutes": 28.5,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "vy3zP0B-X-o",
+     "title": "Everyday Life in America Is Getting Scary Expensive - And It\u2019s Getting WORSE in 2026",
+     "views": 22388,
+     "minutes": 25.6,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCcdhwXOk-vlIFOLsSEpdfng",
+   "channel": "The History Files by Ravi",
+   "name": "The History Files by Ravi",
+   "joined": "2026-11-06",
+   "subscribers": "1.98K",
+   "video_count": 6,
+   "total_views": 2819303,
+   "country": "",
+   "queries": [
+    "british history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "YtBPvnguV_c",
+     "title": "\u0915\u093e\u0915\u094b\u0930\u0940 1925 \u0915\u0940 \u092a\u0942\u0930\u0940 \u0915\u0939\u093e\u0928\u0940 | Kakori Train Action Documentary",
+     "views": 732296,
+     "minutes": 25.0,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCcH1iB_3LiUk96TMostjhyA",
+   "channel": "Industria Nuestra",
+   "name": "Industria Nuestra",
+   "joined": "2026-09-15",
+   "subscribers": "18.4K",
+   "video_count": 31,
+   "total_views": 2628247,
+   "country": "",
+   "queries": [
+    "pickup truck history"
+   ],
+   "hits": [
+    {
+     "video_id": "tudEKB2pncM",
+     "title": "Chevrolet C10, la chata de San Mart\u00edn",
+     "views": 44744,
+     "minutes": 22.2,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCfEXk2sxgCfzJzHjplfyWuw",
+   "channel": "AirportCamFiles and 2 more",
+   "name": "AirportCamFiles",
+   "joined": "2026-10-17",
+   "subscribers": "3.13K",
+   "video_count": 49,
+   "total_views": 2561379,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "7R82hXugABE",
+     "title": "Unlawful Resistance at Airport \u2014 $2,100 Bond After Denied Boarding | Bodycam Analysis",
+     "views": 318620,
+     "minutes": 21.1,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCmC5Q2nJE_xnMchG_UR1elw",
+   "channel": "State Dossiers",
+   "name": "State Dossiers",
+   "joined": "2026-08-08",
+   "subscribers": "11.2K",
+   "video_count": 21,
+   "total_views": 2485869,
+   "country": "T\u00fcrkiye",
+   "queries": [
+    "american civil war documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "eOJzZHJFWnc",
+     "title": "The Real Reason China Never Invaded Taiwan",
+     "views": 1271043,
+     "minutes": 22.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCrq_LwknwB3P9rSWy5CLTvQ",
+   "channel": "PENNY",
+   "name": "PENNY",
+   "joined": "2026-10-16",
+   "subscribers": "14.6K",
+   "video_count": 23,
+   "total_views": 2294722,
+   "country": "",
+   "queries": [
+    "explained like you're 5 economy"
+   ],
+   "hits": [
+    {
+     "video_id": "TmlvDH0ZFB4",
+     "title": "Who Does America Owe $40 Trillion? (Explained Like You\u2019re 5)",
+     "views": 1160076,
+     "minutes": 14.8,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC1-RbQDdSM79lLGOOlzv3dA",
+   "channel": "Ann Sine",
+   "name": "Ann Sine",
+   "joined": "2026-08-24",
+   "subscribers": "13.6K",
+   "video_count": 56,
+   "total_views": 2199741,
+   "country": "",
+   "queries": [
+    "why everything is so expensive in america"
+   ],
+   "hits": [
+    {
+     "video_id": "RorReFsOACE",
+     "title": "America\u2019s New Factory Is Shaking the Entire Manufacturing Industry!",
+     "views": 65972,
+     "minutes": 37.5,
+     "published": "10h ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCM56j4N3iIJuIUsVa4rD-DA",
+   "channel": "American Explainer",
+   "name": "American Explainer",
+   "joined": "2026-08-09",
+   "subscribers": "2.28K",
+   "video_count": 46,
+   "total_views": 2141311,
+   "country": "Czechia",
+   "queries": [
+    "why americans stopped buying"
+   ],
+   "hits": [
+    {
+     "video_id": "v57et_60sJk",
+     "title": "Why America Stopped Buying Harleys",
+     "views": 532910,
+     "minutes": 9.3,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "aVuKsu5-yq4",
+     "title": "Why America Stopped Buying Oldsmobiles",
+     "views": 63990,
+     "minutes": 8.6,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCKiXcD78GU3TgVw-exPRzHQ",
+   "channel": "Born History",
+   "name": "Born History",
+   "joined": "2026-11-02",
+   "subscribers": "17.2K",
+   "video_count": 20,
+   "total_views": 2109939,
+   "country": "",
+   "queries": [
+    "american history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "EUPMCj2Lfy4",
+     "title": "TRUMP Lost Congress. History Says This Happens Next (in 30 Minutes)",
+     "views": 1581094,
+     "minutes": 30.3,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbGkzGKIawvLz_wTICJ-F1w",
+   "channel": "Paper Tales",
+   "name": "Paper Tales",
+   "joined": "2026-09-18",
+   "subscribers": "5.67K",
+   "video_count": 51,
+   "total_views": 1973061,
+   "country": "",
+   "queries": [
+    "ranking every"
+   ],
+   "hits": [
+    {
+     "video_id": "it8YcJE8_wg",
+     "title": "Ocarina of Time Remake vs N64 Side by Side: Every Character Ranked",
+     "views": 610237,
+     "minutes": 25.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCgYTGQaaVl--ma4BOX41-MA",
+   "channel": "When America Made Everything",
+   "name": "When America Made Everything",
+   "joined": "2026-09-02",
+   "subscribers": "9.88K",
+   "video_count": 43,
+   "total_views": 1955456,
+   "country": "United States",
+   "queries": [
+    "things that no longer exist in america"
+   ],
+   "hits": [
+    {
+     "video_id": "Stdfs-MLcyw",
+     "title": "30 American Companies That Made Products That Lasted 50 Years \u2014 Then Vanished",
+     "views": 623597,
+     "minutes": 71.5,
+     "published": "2 months ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC6jE4CxEKJNzc3cH6bv9ufQ",
+   "channel": "Court Report",
+   "name": "Court Report",
+   "joined": "2026-09-23",
+   "subscribers": "3.45K",
+   "video_count": 70,
+   "total_views": 1954952,
+   "country": "United States",
+   "queries": [
+    "nba legends react"
+   ],
+   "hits": [
+    {
+     "video_id": "UQ-pNOUfw9o",
+     "title": "NBA Legends Are Starting To FEAR What Luka Doncic Has Become!",
+     "views": 116786,
+     "minutes": 23.6,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "21bhAPs6rVs",
+     "title": "NBA Legends STUNNED By LeBron James At 41 \u2014 This Shouldn't Be Possible!",
+     "views": 82747,
+     "minutes": 20.4,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "1QCHOOiYUQo",
+     "title": "NBA Legends FINALLY REVEAL The TRUTH About Devin Booker\u2026 And It's SHOCKING!",
+     "views": 35275,
+     "minutes": 22.8,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "vhFSJZYjpeA",
+     "title": "NBA Legends & Players FEAR What Wembanyama Is Becoming At Just 22!",
+     "views": 32720,
+     "minutes": 26.9,
+     "published": "5d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCNahngdAM3VT6cKBvaK5Ncw",
+   "channel": "BROKE AMERICA",
+   "name": "BROKE AMERICA",
+   "joined": "2026-10-24",
+   "subscribers": "4.26K",
+   "video_count": 42,
+   "total_views": 1943575,
+   "country": "United States",
+   "queries": [
+    "cost of living in america",
+    "why americans are broke"
+   ],
+   "hits": [
+    {
+     "video_id": "OAW5hsnHAn4",
+     "title": "Americans Can't AFFORD Thanksgiving This Year\u2026 And It's Getting Bad",
+     "views": 221744,
+     "minutes": 28.3,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "d25OytOoDtQ",
+     "title": "Millions Of Americans Can't Find A Job... And Their Savings Are Running Out!",
+     "views": 141885,
+     "minutes": 28.1,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "vvTF90ZPut8",
+     "title": "Watch Americans Over 50 Get LAID OFF\u2026 Right Before Christmas",
+     "views": 114534,
+     "minutes": 28.5,
+     "published": "7d ago"
+    },
+    {
+     "video_id": "DL4yiJzbbo4",
+     "title": "Americans Are Posting Their Paychecks\u2026 And the Bills Are Eating Everything",
+     "views": 92000,
+     "minutes": 28.9,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "sxUIOizaquk",
+     "title": "Gen Z Can't Get Hired\u2026 So Their Parents' Retirement Pays the Bills",
+     "views": 65793,
+     "minutes": 29.4,
+     "published": "11d ago"
+    },
+    {
+     "video_id": "Mipn8f-ZdXM",
+     "title": "Millions of Americans Can't Afford Groceries Anymore\u2026 And They're Getting Angry",
+     "views": 54146,
+     "minutes": 28.5,
+     "published": "3 weeks ago"
+    },
+    {
+     "video_id": "WwAYJ8aNAzQ",
+     "title": "Americans Are Working Full-Time and Still Going Broke\u2026 And They're Exhausted",
+     "views": 51813,
+     "minutes": 28.6,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "CnwCWgcVFN4",
+     "title": "Watch Americans Over 50 Look Up Their Social Security\u2026 And Panic",
+     "views": 34565,
+     "minutes": 31.6,
+     "published": "5 days ago"
+    },
+    {
+     "video_id": "2YGZYvABYHY",
+     "title": "Homelessness Is EXPLODING Across America\u2026 People Are Living on the Streets With No Hope",
+     "views": 31173,
+     "minutes": 29.4,
+     "published": "2 weeks ago"
+    },
+    {
+     "video_id": "wFgF3KoqFvo",
+     "title": "Americans Are Getting Laid Off\u2026 Thousands of Families Struggle to Survive",
+     "views": 24562,
+     "minutes": 28.1,
+     "published": "3 weeks ago"
+    },
+    {
+     "video_id": "nsb6a9dPv6w",
+     "title": "Corporate Workers Are Burning Out\u2026 And the Paycheck Isn't Worth It Anymore",
+     "views": 20630,
+     "minutes": 29.5,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCUWXL17QrqtdQa8oEyS-1lw",
+   "channel": "Lightyear Drama and Novalune Drama",
+   "name": "Lightyear Drama",
+   "joined": "2026-10-27",
+   "subscribers": "5.63K",
+   "video_count": 35,
+   "total_views": 1937394,
+   "country": "United States",
+   "queries": [
+    "richest families that own america"
+   ],
+   "hits": [
+    {
+     "video_id": "6clvHT1NqVc",
+     "title": "He Built a Billion-Dollar Empire in Secret\u2014Now His Own Family Must Face the Truth!",
+     "views": 1912121,
+     "minutes": 96.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCWaIevxRbiclQiz8Otx-FFw",
+   "channel": "Main Street Years",
+   "name": "Main Street Years",
+   "joined": "2026-08-06",
+   "subscribers": "9.74K",
+   "video_count": 32,
+   "total_views": 1923728,
+   "country": "Brazil",
+   "queries": [
+    "what life was like in 1970s america"
+   ],
+   "hits": [
+    {
+     "video_id": "eR-dPMI0fWk",
+     "title": "What Christmas Was Like in the 1960s and 70s (50 Things That Are Gone Forever)",
+     "views": 195371,
+     "minutes": 33.5,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLcyyQMwJjEtkU3qcZ3Lk-w",
+   "channel": "Paycheckology",
+   "name": "Paycheckology",
+   "joined": "2026-10-14",
+   "subscribers": "14.6K",
+   "video_count": 23,
+   "total_views": 1904745,
+   "country": "United Kingdom",
+   "queries": [
+    "what if hypothetical"
+   ],
+   "hits": [
+    {
+     "video_id": "7pFtnqBqMx8",
+     "title": "Israel's Secret Nuclear Arsenal: What If It Was Ever Used?",
+     "views": 20069,
+     "minutes": 34.1,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCPnp6_ovB4sWsm8hn7gUMWw",
+   "channel": "Aussie Fortunes and British Fortunes",
+   "name": "Aussie Fortunes",
+   "joined": "2026-08-21",
+   "subscribers": "5.54K",
+   "video_count": 22,
+   "total_views": 1904310,
+   "country": "Australia",
+   "queries": [
+    "richest families australia",
+    "richest families that own america"
+   ],
+   "hits": [
+    {
+     "video_id": "2ZUvnhMZ6O0",
+     "title": "This is The RICHEST MALAYSIAN Family In Australia..",
+     "views": 232464,
+     "minutes": 23.1,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "lbd185XAsqs",
+     "title": "This is The RICHEST CHINESE Family That OWNS Australia...",
+     "views": 196264,
+     "minutes": 20.6,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "VUXPwrlHfvY",
+     "title": "These Are The RICHEST Families That OWN MELBOURNE...One Turned CARDBOARD Into BILLIONS",
+     "views": 182253,
+     "minutes": 22.5,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "i_9e7fd-eHs",
+     "title": "This is The RICHEST GREEK Family in AUSTRALIA...",
+     "views": 123452,
+     "minutes": 24.4,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "z0uWRtGuAfU",
+     "title": "This is The RICHEST ITALIAN Family in AUSTRALIA...",
+     "views": 95730,
+     "minutes": 23.5,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "lR3TBsoF-aY",
+     "title": "This Is The RICHEST Family That OWNS SYDNEY...",
+     "views": 84349,
+     "minutes": 28.2,
+     "published": "2 months ago"
+    },
+    {
+     "video_id": "y1IbeYXk2zE",
+     "title": "These Are The RICHEST Families That OWN Australia's Biggest CATTLE STATIONS...",
+     "views": 80539,
+     "minutes": 21.8,
+     "published": "1mo ago"
+    },
+    {
+     "video_id": "L5msotPZeeg",
+     "title": "These Are The RICHEST Families That OWN AUCKLAND...One Built A GLOBAL Empire From ONE TRUCK",
+     "views": 76254,
+     "minutes": 26.5,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "S-r_VjGBZ44",
+     "title": "Behind the Gold Coast's Wealth: Power, Land and Dynasties",
+     "views": 22638,
+     "minutes": 22.7,
+     "published": "2 months ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCZdEh7toy6ifuHmPoIIXUAQ",
+   "channel": "PATROL WATCH and 2 more",
+   "name": "PATROL WATCH",
+   "joined": "2026-10-20",
+   "subscribers": "6.1K",
+   "video_count": 38,
+   "total_views": 1896032,
+   "country": "Vietnam",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "kN6y0ebUP_w",
+     "title": "23-Year-Old Killer Has No Idea Cops Have Been Watching Him For 6 Months",
+     "views": 455003,
+     "minutes": 59.7,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UChYHpP-Tadv2ckEn4yt05zg",
+   "channel": "The Frontline File",
+   "name": "The Frontline File",
+   "joined": "2026-11-01",
+   "subscribers": "11.9K",
+   "video_count": 27,
+   "total_views": 1895447,
+   "country": "India",
+   "queries": [
+    "us military explained"
+   ],
+   "hits": [
+    {
+     "video_id": "s3PydZu9rXg",
+     "title": "A Drone Filmed This American's Last Stand on an Al-Qaeda Mountain",
+     "views": 83254,
+     "minutes": 20.5,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCNpsNF3p4Ii5gVfAWxx7Pag",
+   "channel": "Tapes & Numbers",
+   "name": "Tapes &amp; Numbers",
+   "joined": "2026-10-08",
+   "subscribers": "3.3K",
+   "video_count": 27,
+   "total_views": 1822399,
+   "country": "United States",
+   "queries": [
+    "college football documentary",
+    "nfl players who"
+   ],
+   "hits": [
+    {
+     "video_id": "4OlEkM2rcHM",
+     "title": "Role Players Who Think They're Stars",
+     "views": 350688,
+     "minutes": 30.7,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "oGWp6ZDpPJE",
+     "title": "The Team The NCAA Wants You To Forget",
+     "views": 62588,
+     "minutes": 32.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLUoRw_v0vmIteZQwz-UuHA",
+   "channel": "\ub9cc\uc57d\uc5d0?",
+   "name": "\ub9cc\uc57d\uc5d0?",
+   "joined": "2026-10-25",
+   "subscribers": "5.03K",
+   "video_count": 50,
+   "total_views": 1762914,
+   "country": "South Korea",
+   "queries": [
+    "what if hypothetical"
+   ],
+   "hits": [
+    {
+     "video_id": "EwgWd5HdmBM",
+     "title": "What if Goguryeo or Baekje had unified the Three Kingdoms?",
+     "views": 154417,
+     "minutes": 24.8,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCNiq8e4gp8SzQ8Ujs6EAn7A",
+   "channel": "Excelsior!",
+   "name": "Excelsior!",
+   "joined": "2026-10-24",
+   "subscribers": "2.5K",
+   "video_count": 31,
+   "total_views": 1662166,
+   "country": "Bulgaria",
+   "queries": [
+    "every explained"
+   ],
+   "hits": [
+    {
+     "video_id": "peNfDmsy2QA",
+     "title": "Every Marvel Universe Explained Before Avengers: Doomsday",
+     "views": 93259,
+     "minutes": 39.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCl-yCZTV62lEzjFz0fCzqKA",
+   "channel": "The Answer Lab and Yankee Explainer",
+   "name": "The Answer Lab",
+   "joined": "2026-10-31",
+   "subscribers": "4.65K",
+   "video_count": 40,
+   "total_views": 1607134,
+   "country": "Canada",
+   "queries": [
+    "what if hypothetical"
+   ],
+   "hits": [
+    {
+     "video_id": "thRU_7RTDOs",
+     "title": "What Happens If America Is Hit by a Nuclear Attack? Iran-USA War",
+     "views": 130251,
+     "minutes": 23.3,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "wlZWvp2w9hM",
+     "title": "What Happens If All the Countries Unite and Attack the USA?",
+     "views": 48102,
+     "minutes": 20.3,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCeJMt8kTZKKRVVzO_bKJQbg",
+   "channel": "Case Signal",
+   "name": "Case Signal",
+   "joined": "2026-10-29",
+   "subscribers": "3.23K",
+   "video_count": 11,
+   "total_views": 1563618,
+   "country": "",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "V-klfhfbE84",
+     "title": "Evil Cop Has No Idea She Is About to Be Arrested",
+     "views": 1330199,
+     "minutes": 51.1,
+     "published": "10 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCQJgSVcwIyWiBu3gsw2IK5Q",
+   "channel": "Mr. Silence",
+   "name": "Mr. Silence",
+   "joined": "2026-11-02",
+   "subscribers": "4.16K",
+   "video_count": 15,
+   "total_views": 1555773,
+   "country": "United States",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "mDtdX9vr06Q",
+     "title": "74-Year-Old Serial Killer Has No Idea The Woman At His Door Is With Police",
+     "views": 388410,
+     "minutes": 45.7,
+     "published": "2 weeks ago"
+    },
+    {
+     "video_id": "IHnIOXXLkUQ",
+     "title": "66-Year-Old Serial Killer Thinks He's In Handcuffs By Mistake (He's Not)",
+     "views": 305174,
+     "minutes": 48.9,
+     "published": "8 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCFpu3-gzPKDR6sAIzAJ165A",
+   "channel": "Kiwi Products Uncovered and NZ Cars Uncovered",
+   "name": "Kiwi Products Uncovered",
+   "joined": "2026-11-07",
+   "subscribers": "11.7K",
+   "video_count": 20,
+   "total_views": 1538317,
+   "country": "New Zealand",
+   "queries": [
+    "food brands to avoid"
+   ],
+   "hits": [
+    {
+     "video_id": "KA8V1atNsao",
+     "title": "10 Chocolate Brands in New Zealand to AVOID \u2014 And 3 That Still Make REAL Chocolate",
+     "views": 55726,
+     "minutes": 21.3,
+     "published": "13d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCCRQneGez7F3Q4ZV93czWkw",
+   "channel": "Where America Went for Fun",
+   "name": "Where America Went for Fun",
+   "joined": "2026-09-02",
+   "subscribers": "4.45K",
+   "video_count": 34,
+   "total_views": 1449926,
+   "country": "United States",
+   "queries": [
+    "what life was like in 1970s america"
+   ],
+   "hits": [
+    {
+     "video_id": "YKDK7zJNex0",
+     "title": "30 Things 1970s Carnival Workers Did After the Crowds Went Home",
+     "views": 65386,
+     "minutes": 66.5,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCc7nWFkFbbE0qv5PeBfgwvQ",
+   "channel": "Kensington Herald",
+   "name": "Kensington Herald",
+   "joined": "2026-10-18",
+   "subscribers": "9.93K",
+   "video_count": 43,
+   "total_views": 1384703,
+   "country": "",
+   "queries": [
+    "royal family documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "ekTzufH0Dxs",
+     "title": "William Kept Catherine's Surprise Secret For Months And Even Camilla Was CLUELESS",
+     "views": 279251,
+     "minutes": 35.5,
+     "published": "4d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCm_-ZM7kNPYN2Or3O_Su-og",
+   "channel": "The Royal Deathbed",
+   "name": "The Royal Deathbed",
+   "joined": "2026-09-29",
+   "subscribers": "4.44K",
+   "video_count": 28,
+   "total_views": 1383583,
+   "country": "",
+   "queries": [
+    "royal family documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "FAHQu6z6Nmw",
+     "title": "Queen Elizabeth II's FINAL 48 Hours at Balmoral Hour by Hour (What the Palace Didn't Say)",
+     "views": 411999,
+     "minutes": 51.8,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCQgpR9FHozk9ynC-DIYGbUw",
+   "channel": "Plain Joe Levels",
+   "name": "Plain Joe Levels",
+   "joined": "2026-10-01",
+   "subscribers": "4.8K",
+   "video_count": 10,
+   "total_views": 1339202,
+   "country": "Poland",
+   "queries": [
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "pb3eTHXYXnM",
+     "title": "Your Life at Every Level of Buying a $3,000 Quonset Hut",
+     "views": 462147,
+     "minutes": 20.9,
+     "published": "4w ago"
+    },
+    {
+     "video_id": "QKPn1VDvUUI",
+     "title": "Your Life at Every Level of Buying an Abandoned House in Japan ($7,000)",
+     "views": 112139,
+     "minutes": 22.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCjd1ezzZvgK4UvFumj2zWYQ",
+   "channel": "Dirt Cheap Levels",
+   "name": "Dirt Cheap Levels",
+   "joined": "2026-10-27",
+   "subscribers": "4.44K",
+   "video_count": 29,
+   "total_views": 1326776,
+   "country": "United States",
+   "queries": [
+    "cost of living in america",
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "L9IekQUwlSI",
+     "title": "Your Life at Every Level of Retiring to Puerto Rico on $1,800 a Month",
+     "views": 273004,
+     "minutes": 26.1,
+     "published": "12d ago"
+    },
+    {
+     "video_id": "QB1QKi5G7fc",
+     "title": "Your Life at Every Level of Retiring to Costa Rica on $1,900 a Month",
+     "views": 157475,
+     "minutes": 24.5,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "cGV9B3quQEQ",
+     "title": "Your Life at Every Level of Renting a $550 Room in a Boarding House at 62",
+     "views": 142069,
+     "minutes": 24.1,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "6DiEAx8cxgQ",
+     "title": "Your Life at Every Level of Living in the Arizona Desert for $180 at 67",
+     "views": 105198,
+     "minutes": 24.8,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "cidyKsaNN2w",
+     "title": "Your Life at Every Level of Renting a Beach House for $900 a Month",
+     "views": 42040,
+     "minutes": 22.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCEEXgh3tEnMEejIboMADDOQ",
+   "channel": "Atlas Of War",
+   "name": "Atlas Of War",
+   "joined": "2026-10-29",
+   "subscribers": "1.77K",
+   "video_count": 93,
+   "total_views": 1321547,
+   "country": "",
+   "queries": [
+    "what if hypothetical"
+   ],
+   "hits": [
+    {
+     "video_id": "u7G0UfVELOQ",
+     "title": "Can Indonesia Conquer The World?",
+     "views": 70182,
+     "minutes": 45.7,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCtsFNFkM1_66j1USSgs-dAg",
+   "channel": "Lost American Stores & Shopping and Lost American Memories",
+   "name": "Lost American Stores &amp; Shopping",
+   "joined": "2026-08-24",
+   "subscribers": "4.19K",
+   "video_count": 40,
+   "total_views": 1315002,
+   "country": "United States",
+   "queries": [
+    "things that no longer exist in america"
+   ],
+   "hits": [
+    {
+     "video_id": "RgmIAf0ib0U",
+     "title": "30 Things Every 1960s Department Store Had That You Never See Anymore",
+     "views": 795881,
+     "minutes": 35.4,
+     "published": "2 months ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC4792TjQsr5iAnpntG5XQ0w",
+   "channel": "Law Decoded",
+   "name": "Law Decoded",
+   "joined": "2026-09-09",
+   "subscribers": "3.09K",
+   "video_count": 57,
+   "total_views": 1309730,
+   "country": "",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "61yT073EY8Q",
+     "title": "Why Did a Barricade Stop Turn Into an OVI Arrest? | Legal Analysis",
+     "views": 46517,
+     "minutes": 21.3,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCK2GAzCSctpXFqxEdtifVLA",
+   "channel": "The Dream American and 3 more",
+   "name": "The Dream American",
+   "joined": "2026-11-14",
+   "subscribers": "1.55K",
+   "video_count": 17,
+   "total_views": 1306454,
+   "country": "United States",
+   "queries": [
+    "why americans are broke"
+   ],
+   "hits": [
+    {
+     "video_id": "GJwowLyhI2s",
+     "title": "Realtors Got WAY Too Greedy\u2026 Now They're Going Broke",
+     "views": 121464,
+     "minutes": 28.3,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCRQndu323xVS4c2kVlXbN-g",
+   "channel": "Secret Vault and Explorer Vault",
+   "name": "Secret Vault",
+   "joined": "2026-10-27",
+   "subscribers": "3.12K",
+   "video_count": 21,
+   "total_views": 1285477,
+   "country": "",
+   "queries": [
+    "american history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "fZC5XVlCqUE",
+     "title": "After 75 Years, a Drone Finally Went Inside the USS Arizona \u2014 What It Captured Stunned Historians",
+     "views": 683551,
+     "minutes": 32.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC377RnrvGTUgTDqHnQLlI5A",
+   "channel": "Bodycam Verdict and 2 more",
+   "name": "Bodycam Verdict",
+   "joined": "2026-10-10",
+   "subscribers": "3.04K",
+   "video_count": 48,
+   "total_views": 1229658,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "3dS8GKwpiU4",
+     "title": "Evicted Tenant Yells \"I'm Not Gonna Chill Out!\" and Slaps Cop's Glasses Off His Face",
+     "views": 432487,
+     "minutes": 20.8,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UClaUoce9MdNyfUWnqOsYgKQ",
+   "channel": "Ballistory",
+   "name": "Ballistory",
+   "joined": "2026-08-14",
+   "subscribers": "4.1K",
+   "video_count": 84,
+   "total_views": 1220872,
+   "country": "United States",
+   "queries": [
+    "every fighter jet explained"
+   ],
+   "hits": [
+    {
+     "video_id": "3FBDTn87WUk",
+     "title": "Every Type of Fighter Aircraft Explained",
+     "views": 41526,
+     "minutes": 30.5,
+     "published": "3 months ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCmlFMR5U9aMY47DVM8ha3rQ",
+   "channel": "CASEVEX",
+   "name": "CASEVEX",
+   "joined": "2026-11-05",
+   "subscribers": "2.73K",
+   "video_count": 25,
+   "total_views": 1208789,
+   "country": "United States",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "hHSNLWvDFlY",
+     "title": "18-Year-Old Girl Had No Idea Shooting Three Homeless Men Was Caught on Camera",
+     "views": 859352,
+     "minutes": 29.7,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "E0Lyvb36azM",
+     "title": "18-Year-Old Girl Stabs Best Friend, Then Goes Home to Sleep , Unaware It Was Caught on Camera",
+     "views": 254745,
+     "minutes": 29.8,
+     "published": "3 weeks ago"
+    },
+    {
+     "video_id": "pOhE8aM5zxI",
+     "title": "20-Year-Old Girl Casually Goes Shopping, Unaware She's About to Be Arrested for MURDER.",
+     "views": 25463,
+     "minutes": 28.9,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCsC4kiJ9EjKRnWpqcrcrong",
+   "channel": "Case zero Files",
+   "name": "Case zero Files",
+   "joined": "2026-11-13",
+   "subscribers": "2.3K",
+   "video_count": 12,
+   "total_views": 1081513,
+   "country": "United States",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "Wx_u4c9YgfY",
+     "title": "Football Coach has No Idea Police Are About to Arrest Him After 38 Years",
+     "views": 218654,
+     "minutes": 35.7,
+     "published": "12 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCK8GDDs-D3mw4twymURexyw",
+   "channel": "Law Revealed",
+   "name": "Law Revealed",
+   "joined": "2026-09-09",
+   "subscribers": "1.91K",
+   "video_count": 47,
+   "total_views": 1061279,
+   "country": "",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "bPrKD8SEo34",
+     "title": "\u201cI Will Sue You!\u201d \u2014 OVI Stop Turns Into a Struggle | Legal Analysis",
+     "views": 66557,
+     "minutes": 25.2,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC_Kw6jfD192QdGQ9fiTxVug",
+   "channel": "Zeddx Studios",
+   "name": "Zeddx Studios",
+   "joined": "2026-11-06",
+   "subscribers": "3.81K",
+   "video_count": 7,
+   "total_views": 1040630,
+   "country": "Sweden",
+   "queries": [
+    "what if hypothetical"
+   ],
+   "hits": [
+    {
+     "video_id": "kk15aQr0SYs",
+     "title": "What If Riyadh Reached 100 Degrees for 10 Days?",
+     "views": 288784,
+     "minutes": 20.4,
+     "published": "4d ago"
+    },
+    {
+     "video_id": "HKvn6WUgsKY",
+     "title": "What If the Earth Moved 10 Million Centimeters Away From the Sun Every Day?",
+     "views": 162786,
+     "minutes": 22.0,
+     "published": "1d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCm2SplrVcKtfcB_bKAvL3rw",
+   "channel": "Police Bodycam99",
+   "name": "Police Bodycam99",
+   "joined": "2026-11-19",
+   "subscribers": "3.25K",
+   "video_count": 11,
+   "total_views": 1037432,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "_z1eKKQFTXA",
+     "title": "Neighbor Dispute Turns Violent: Woman Punched, Left With a Black Eye | Legal Analysis",
+     "views": 116327,
+     "minutes": 24.6,
+     "published": "10 days ago"
+    },
+    {
+     "video_id": "OuyQ9P2JuFc",
+     "title": "Neighbors Fight Over One Power Outlet, Then a Knife Comes Out | Bodycam Legal Breakdown",
+     "views": 25976,
+     "minutes": 22.9,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCnGo1ASqKWY-I_UH-iLVVRg",
+   "channel": "Vault & Status",
+   "name": "Vault &amp; Status",
+   "joined": "2026-09-22",
+   "subscribers": "4.55K",
+   "video_count": 53,
+   "total_views": 1036645,
+   "country": "United States",
+   "queries": [
+    "richest families that own america",
+    "who owns america's farmland"
+   ],
+   "hits": [
+    {
+     "video_id": "CjuOKb1cG3w",
+     "title": "These Are The RICHEST Families That Quietly OWN The BIGGEST Farms In KANSAS...",
+     "views": 80738,
+     "minutes": 24.4,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "-m_y6XF3rSc",
+     "title": "These Are The RICHEST Families That OWN The BIGGEST Farms In NORTH DAKOTA...",
+     "views": 38731,
+     "minutes": 23.7,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "9RHkKiGzCU0",
+     "title": "These Are The RICHEST Families That OWN The BIGGEST Farms In NEBRASKA...",
+     "views": 37374,
+     "minutes": 23.2,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "9fpcmLbK3zk",
+     "title": "These Are The RICHEST Families That OWN The BIGGEST Farms In OHIO...#1 Raised The WHITE HOUSE Turkey",
+     "views": 31203,
+     "minutes": 23.8,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "OWn7_bHCEDI",
+     "title": "These Are The RICHEST Families That OWN The BIGGEST Farms In IOWA...",
+     "views": 29234,
+     "minutes": 23.8,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCAlgUJlZivr_D0zcp9F8zMg",
+   "channel": "INTERROGATION DOMAIN",
+   "name": "INTERROGATION DOMAIN",
+   "joined": "2026-10-12",
+   "subscribers": "2.73K",
+   "video_count": 10,
+   "total_views": 1013543,
+   "country": "",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "e_iwSzREbzY",
+     "title": "\u201cFriendly\u201d Predator Jail Guard Has No Idea Police Already Have the Supply Closet Footage",
+     "views": 831926,
+     "minutes": 41.2,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCz_At8E-l5mYvoJB9ovxRRA",
+   "channel": "America's Richest Indians",
+   "name": "America&#39;s Richest Indians",
+   "joined": "2026-10-03",
+   "subscribers": "6K",
+   "video_count": 19,
+   "total_views": 1011663,
+   "country": "United States",
+   "queries": [
+    "richest families that own america"
+   ],
+   "hits": [
+    {
+     "video_id": "QhzcyR2WxEM",
+     "title": "The Richest Indian American in Florida",
+     "views": 44740,
+     "minutes": 20.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCMW7d8m9hV-_e8_uK6iRSsQ",
+   "channel": "Cam Legal Lens",
+   "name": "Cam Legal Lens",
+   "joined": "2026-10-09",
+   "subscribers": "1.98K",
+   "video_count": 30,
+   "total_views": 968663,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "PxtPn87ka8Y",
+     "title": "She Gave Cops a Fake Name During a DUI Stop - Then Finds Her License Was Suspended | Legal Breakdown",
+     "views": 144803,
+     "minutes": 25.1,
+     "published": "12 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXawTqFT7hyFnqhxaQ8vAcA",
+   "channel": "Couch Judge",
+   "name": "Couch Judge",
+   "joined": "2026-10-20",
+   "subscribers": "1.54K",
+   "video_count": 14,
+   "total_views": 953812,
+   "country": "",
+   "queries": [
+    "why americans are broke"
+   ],
+   "hits": [
+    {
+     "video_id": "nLdvAnC4v0Q",
+     "title": "What Julius Understands About Being Broke That Nobody Else Does | Everybody Hates Chris",
+     "views": 350261,
+     "minutes": 20.4,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC9wxoZ4CnQX6L60lMbU_ouw",
+   "channel": "Lost American TV Nights",
+   "name": "Lost American TV Nights",
+   "joined": "2026-09-28",
+   "subscribers": "4.6K",
+   "video_count": 21,
+   "total_views": 936975,
+   "country": "United States",
+   "queries": [
+    "things that no longer exist in america"
+   ],
+   "hits": [
+    {
+     "video_id": "Z59wZcPzYoU",
+     "title": "20 Strange Things Americans Watched on UHF Before Cable Took Over",
+     "views": 184808,
+     "minutes": 45.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2OGp7GzAX46HTr2u7iD18Q",
+   "channel": "Explained Like You\u00b4re Five",
+   "name": "Explained Like You\u00b4re Five",
+   "joined": "2026-10-16",
+   "subscribers": "7.13K",
+   "video_count": 50,
+   "total_views": 926716,
+   "country": "Brazil",
+   "queries": [
+    "explained like you're 5 economy"
+   ],
+   "hits": [
+    {
+     "video_id": "j0ub_SCT00I",
+     "title": "Why the 2026 Midterms Could Shake the Global Economy \u2014 Explained Like You\u2019re 5",
+     "views": 85031,
+     "minutes": 21.7,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "k5vPXpUT6iQ",
+     "title": "Why Everyone Feels Broke in a \u201cStrong\u201d US Economy \u2014 Explained Like You\u2019re 5",
+     "views": 72460,
+     "minutes": 19.4,
+     "published": "1 month ago"
+    },
+    {
+     "video_id": "ZLLGbbw3ylE",
+     "title": "Why China Had to Restart Its Entire Economy \u2014 Explained Like You\u2019re 5",
+     "views": 24220,
+     "minutes": 21.1,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCmVpIdDD8XLPcNbqytnEzjA",
+   "channel": "Campeones de M\u00e9xico",
+   "name": "Campeones de M\u00e9xico",
+   "joined": "2026-10-24",
+   "subscribers": "2.31K",
+   "video_count": 15,
+   "total_views": 919733,
+   "country": "",
+   "queries": [
+    "mlb documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "41cXnmFvB0k",
+     "title": "H\u00e9ctor Espino: el BABE RUTH mexicano que le dijo NO a Grandes Ligas",
+     "views": 149205,
+     "minutes": 24.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCRBrF9P-Qf6FnbEL0Bkvyaw",
+   "channel": "Let Us Explain It",
+   "name": "Let Us Explain It",
+   "joined": "2026-10-08",
+   "subscribers": "2.92K",
+   "video_count": 20,
+   "total_views": 916791,
+   "country": "Brazil",
+   "queries": [
+    "canada explained"
+   ],
+   "hits": [
+    {
+     "video_id": "-uCR-o8vfxc",
+     "title": "Americans CAN'T EXPLAIN Why One City Still Celebrates a Canadian Soldier",
+     "views": 130713,
+     "minutes": 22.1,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "gFZvejSQYTw",
+     "title": "Americans CAN'T EXPLAIN Why Canadians Leave Their Poppies on One Soldier's Tomb",
+     "views": 91083,
+     "minutes": 21.2,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2CF-5q0NxY0bYlT18cyQTw",
+   "channel": "Shaft Alley",
+   "name": "Shaft Alley",
+   "joined": "2026-11-02",
+   "subscribers": "2.7K",
+   "video_count": 14,
+   "total_views": 915305,
+   "country": "T\u00fcrkiye",
+   "queries": [
+    "american civil war documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "F-uqTYqfrF0",
+     "title": "A Civil War Ironclad Sat in River Mud for 102 Years \u2014 What Was Still Inside?",
+     "views": 211001,
+     "minutes": 31.6,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC8zJOPLgg9bhgMYdNSklI0Q",
+   "channel": "Maven Life and Maven Fallout",
+   "name": "Maven Life",
+   "joined": "2026-09-26",
+   "subscribers": "2.22K",
+   "video_count": 26,
+   "total_views": 913608,
+   "country": "United States",
+   "queries": [
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "JE-Trot7Hqk",
+     "title": "Your Life at Every Level of Starting Over With Just $500",
+     "views": 163399,
+     "minutes": 19.1,
+     "published": "13 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCAllwSrRcbrgIGp_h7J4kyA",
+   "channel": "Last Resort and What Happened America?",
+   "name": "Last Resort",
+   "joined": "2026-09-17",
+   "subscribers": "2.09K",
+   "video_count": 14,
+   "total_views": 912762,
+   "country": "",
+   "queries": [
+    "malls dying across america"
+   ],
+   "hits": [
+    {
+     "video_id": "YjuzBdey_sM",
+     "title": "New Jersey's $5 Billion Mall Is Already DYING",
+     "views": 505737,
+     "minutes": 22.4,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "I-k-MeWp_Tw",
+     "title": "Remember Mall Of America? It's DEAD Now",
+     "views": 38579,
+     "minutes": 21.1,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCsKblYbR9c0DUxtEYwwxSLw",
+   "channel": "Verdict Unfiltered",
+   "name": "Verdict Unfiltered",
+   "joined": "2026-10-01",
+   "subscribers": "1.41K",
+   "video_count": 139,
+   "total_views": 905564,
+   "country": "United States",
+   "queries": [
+    "courtroom sentencing reaction"
+   ],
+   "hits": [
+    {
+     "video_id": "kNkMPbM3tgo",
+     "title": "Judge Gives Her One Last Chance\u2026 Then Sends Her to Prison for 11 Months!",
+     "views": 27500,
+     "minutes": 51.1,
+     "published": "2 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC1nbxC2QFFdJJzkF9BbVwxQ",
+   "channel": "Legend POV",
+   "name": "Legend POV",
+   "joined": "2026-08-03",
+   "subscribers": "4.41K",
+   "video_count": 48,
+   "total_views": 898951,
+   "country": "United States",
+   "queries": [
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "Fbxa-Zbkj4o",
+     "title": "POV: Your Life at Every Level of Building a Self-Sufficient Island Home",
+     "views": 67360,
+     "minutes": 21.3,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLqwY0DjwbPgWN9iCK4GgXg",
+   "channel": "Legal Line TV and 2 more",
+   "name": "Legal Line TV",
+   "joined": "2026-10-25",
+   "subscribers": "1.99K",
+   "video_count": 31,
+   "total_views": 898596,
+   "country": "Vietnam",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "lrchPrlA8vI",
+     "title": "She Says 'I'm a Great Mom' - Then Cops Confront Her With the Videos | Legal Breakdown",
+     "views": 170271,
+     "minutes": 22.3,
+     "published": "4 weeks ago"
+    },
+    {
+     "video_id": "LNttJi5SrQ4",
+     "title": "Man Demands a Flight to Milwaukee \u2014 Then Gets Arrested at the Airport | Legal Breakdown",
+     "views": 142242,
+     "minutes": 20.5,
+     "published": "3 weeks ago"
+    },
+    {
+     "video_id": "JPVnhWJvMgE",
+     "title": "Security Stopped Her at the Exit \u2014 Wait Until You See What Was Hidden Under Her Outfit",
+     "views": 64106,
+     "minutes": 20.8,
+     "published": "10 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UClLw8UZ4S0FevtoqN7RRzKw",
+   "channel": "Every Level HQ",
+   "name": "Every Level HQ",
+   "joined": "2026-10-29",
+   "subscribers": "2.77K",
+   "video_count": 15,
+   "total_views": 897397,
+   "country": "United States",
+   "queries": [
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "r_wF5yCFldI",
+     "title": "Buying an $8,500 Vending Machine Route: Reality vs. Internet Math at Every Level",
+     "views": 185360,
+     "minutes": 35.5,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "yEC-qfKJWI4",
+     "title": "Your Life at Every Level of Surviving Maine Winter in a $4,500 Tent House",
+     "views": 147666,
+     "minutes": 31.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCvucF_mFRinLbYDsj5dokHw",
+   "channel": "Averdict",
+   "name": "Averdict",
+   "joined": "2026-11-08",
+   "subscribers": "1.46K",
+   "video_count": 12,
+   "total_views": 880282,
+   "country": "India",
+   "queries": [
+    "every us state explained"
+   ],
+   "hits": [
+    {
+     "video_id": "E_IsBsWV5Ok",
+     "title": "The Worst Tragedy From Every US State",
+     "views": 422061,
+     "minutes": 26.9,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCCde35DkXLnjgjJmV-hVOfg",
+   "channel": "\u0428\u043a\u0443\u0440\u0430 \u042d\u043f\u043e\u0445",
+   "name": "\u0428\u043a\u0443\u0440\u0430 \u042d\u043f\u043e\u0445",
+   "joined": "2026-10-01",
+   "subscribers": "5.71K",
+   "video_count": 21,
+   "total_views": 877073,
+   "country": "Russia",
+   "queries": [
+    "your life as every rank"
+   ],
+   "hits": [
+    {
+     "video_id": "maRAHSBozEg",
+     "title": "Your life at every rank of a dragonborn",
+     "views": 95702,
+     "minutes": 27.0,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "rK2HYdZ2GCA",
+     "title": "Your Life at Every Necromancer Rank",
+     "views": 80043,
+     "minutes": 27.8,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "tMLH7JOuhUU",
+     "title": "Your Life at Every Rank Among the Djinn",
+     "views": 64126,
+     "minutes": 32.5,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCQjs7zOZkK6mpGc-NZeWODQ",
+   "channel": "When College Football Was Football",
+   "name": "When College Football Was Football",
+   "joined": "2026-09-14",
+   "subscribers": "2.22K",
+   "video_count": 30,
+   "total_views": 854615,
+   "country": "United States",
+   "queries": [
+    "college football documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "dsUlPrd5oP4",
+     "title": "15 College Football Powerhouses That Fell From Glory \u2014 and Why",
+     "views": 113579,
+     "minutes": 48.9,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "O3bKUqagoTk",
+     "title": "15 College Football Upsets That Destroyed National Title Dreams",
+     "views": 23732,
+     "minutes": 38.2,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCnXlPV0kCh0rxjnBRUCL85A",
+   "channel": "\u0b86\u0bb5\u0ba3\u0bae\u0bcd \u0ba4\u0bae\u0bbf\u0bb4\u0bcd | Aavanam Tamil",
+   "name": "\u0b86\u0bb5\u0ba3\u0bae\u0bcd \u0ba4\u0bae\u0bbf\u0bb4\u0bcd | Aavanam Tamil",
+   "joined": "2026-09-05",
+   "subscribers": "4.21K",
+   "video_count": 13,
+   "total_views": 849443,
+   "country": "India",
+   "queries": [
+    "british history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "sPs1-oemiFo",
+     "title": "Who Discovered Ooty? | Ooty History | Documentary",
+     "views": 707732,
+     "minutes": 20.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCax2n9Tkxwp6OH695ceBhQw",
+   "channel": "Final Statement",
+   "name": "Final Statement",
+   "joined": "2026-10-06",
+   "subscribers": "1.81K",
+   "video_count": 20,
+   "total_views": 840776,
+   "country": "",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "h9g9p94NlXs",
+     "title": "15-Year-Old Killer Thought He Got Away With It\u2026 He Got LIFE",
+     "views": 272645,
+     "minutes": 61.5,
+     "published": "3 weeks ago"
+    },
+    {
+     "video_id": "EZt-hAKA3aA",
+     "title": "Worried Neighbor Leads Cops To Man's Terrifying Secret",
+     "views": 99752,
+     "minutes": 45.8,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXMTBzbXgPxB3kmcMhHAEJA",
+   "channel": "Then Nobody Did",
+   "name": "Then Nobody Did",
+   "joined": "2026-10-22",
+   "subscribers": "2.47K",
+   "video_count": 21,
+   "total_views": 799832,
+   "country": "United States",
+   "queries": [
+    "malls dying across america"
+   ],
+   "hits": [
+    {
+     "video_id": "zMgZrAjxgI4",
+     "title": "The Real Reason American Malls Died (It Wasn't Amazon)",
+     "views": 60156,
+     "minutes": 31.9,
+     "published": "13d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCbGXJ9e4AGzcOldjYDt9epA",
+   "channel": "BGBID Channel",
+   "name": "BGBID Channel",
+   "joined": "2026-10-28",
+   "subscribers": "3.49K",
+   "video_count": 23,
+   "total_views": 775567,
+   "country": "United States",
+   "queries": [
+    "malls dying across america"
+   ],
+   "hits": [
+    {
+     "video_id": "EckN7o5ECys",
+     "title": "POV: You Buy a Dead Mall for $100",
+     "views": 39006,
+     "minutes": 24.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCHCoPIuhdnmKDnfGy-DIyVg",
+   "channel": "Tired Tom and 2 more",
+   "name": "Tired Tom",
+   "joined": "2026-10-01",
+   "subscribers": "1.12K",
+   "video_count": 27,
+   "total_views": 767236,
+   "country": "United States",
+   "queries": [
+    "cost of living in america"
+   ],
+   "hits": [
+    {
+     "video_id": "_Ja4ojPbuMM",
+     "title": "Millions of Americans Can\u2019t Afford Groceries Anymore \u2014 And No One is Stopping It",
+     "views": 31287,
+     "minutes": 20.8,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCFrW0pniTZgN-j3th69xtzg",
+   "channel": "Miranda Interrogations",
+   "name": "Miranda Interrogations",
+   "joined": "2026-10-25",
+   "subscribers": "15K",
+   "video_count": 8,
+   "total_views": 761283,
+   "country": "United States",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "7W4px-4m4P4",
+     "title": "Parents Think They're Going Home After Killing Their 2-Month-Old Son",
+     "views": 603892,
+     "minutes": 39.7,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCawXwDX79kc1XrhaSzHTrPQ",
+   "channel": " Crime Case Review",
+   "name": " Crime Case Review",
+   "joined": "2026-10-17",
+   "subscribers": "4.51K",
+   "video_count": 27,
+   "total_views": 746586,
+   "country": "United States",
+   "queries": [
+    "courtroom sentencing reaction"
+   ],
+   "hits": [
+    {
+     "video_id": "cognPiwnSHw",
+     "title": "Naresh Bhatt Barely Reacted When the Jury Said GUILTY. Mamta's Family Did| Mamta Kafle Bhatt Verdict",
+     "views": 44281,
+     "minutes": 27.9,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCyTWbtniAfZlj8w_mZdxPGg",
+   "channel": "Macro Tradecraft",
+   "name": "Macro Tradecraft",
+   "joined": "2026-10-14",
+   "subscribers": "4.56K",
+   "video_count": 44,
+   "total_views": 734441,
+   "country": "Pakistan",
+   "queries": [
+    "us national debt explained"
+   ],
+   "hits": [
+    {
+     "video_id": "HOxC3HXMVsA",
+     "title": "Gold Fell Nearly 30% While U.S. Debt Hit $40 Trillion | Stanley Druckenmiller",
+     "views": 47571,
+     "minutes": 24.1,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UClJ1B7jAnrjBaSRu_5J1Q6Q",
+   "channel": "Open Crime Cases",
+   "name": "Open Crime Cases",
+   "joined": "2026-10-19",
+   "subscribers": "1.55K",
+   "video_count": 21,
+   "total_views": 650495,
+   "country": "United States",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "u2H_DRj0rwQ",
+     "title": "Family Man Has No Idea His DNA Already Matched A 1993 MURDER",
+     "views": 373319,
+     "minutes": 24.6,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UChUxAQJfP_-S7U6exQ3HG2A",
+   "channel": "Quietonomy",
+   "name": "Quietonomy",
+   "joined": "2026-08-06",
+   "subscribers": "930",
+   "video_count": 39,
+   "total_views": 644409,
+   "country": "Canada",
+   "queries": [
+    "what happened to restaurant chain"
+   ],
+   "hits": [
+    {
+     "video_id": "xTOcaLSAagk",
+     "title": "KFC Used to Rule American Chicken. What Happened?",
+     "views": 30119,
+     "minutes": 23.1,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCZjHpEP6cRzEbg1uSkTkDdA",
+   "channel": "Billionaire Files",
+   "name": "Billionaire Files",
+   "joined": "2026-11-13",
+   "subscribers": "3.09K",
+   "video_count": 17,
+   "total_views": 642864,
+   "country": "",
+   "queries": [
+    "us national debt explained"
+   ],
+   "hits": [
+    {
+     "video_id": "Cl-YwPVl4EM",
+     "title": "Who Does America Owe $40 Trillion? (Explained Like You\u2019re 5)",
+     "views": 510258,
+     "minutes": 20.4,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCdNHJmGvgpmBcu4h9yXSzkQ",
+   "channel": "Unsung Regiments",
+   "name": "Unsung Regiments",
+   "joined": "2026-10-27",
+   "subscribers": "4K",
+   "video_count": 51,
+   "total_views": 617914,
+   "country": "Ukraine",
+   "queries": [
+    "british history documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "v5T6KYQ1EYg",
+     "title": "The Gurkhas: Why Every Army Feared the Men With the Kukri",
+     "views": 238087,
+     "minutes": 53.1,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCspXNdPZZr03OOaXXIwRMgQ",
+   "channel": "Grocery News Daily and Prepper Daily News",
+   "name": "Grocery News Daily",
+   "joined": "2026-10-21",
+   "subscribers": "1.77K",
+   "video_count": 28,
+   "total_views": 613884,
+   "country": "United States",
+   "queries": [
+    "why americans stopped buying"
+   ],
+   "hits": [
+    {
+     "video_id": "suN3Qc-2N3w",
+     "title": "Millions of Americans Have STOPPED Buying Soda and The Industry Is in Trouble",
+     "views": 23695,
+     "minutes": 53.4,
+     "published": "13d ago"
+    },
+    {
+     "video_id": "9J_8UVn8RIM",
+     "title": "Millions of Americans Have STOPPED Buying Beer And Big Brands Are Panicking",
+     "views": 21678,
+     "minutes": 50.1,
+     "published": "5d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCSulkAEW8IcB6TKDsamdCqg",
+   "channel": "Bird\u2019s Eye History Canada",
+   "name": "Bird\u2019s Eye History Canada",
+   "joined": "2026-11-05",
+   "subscribers": "1.29K",
+   "video_count": 11,
+   "total_views": 588376,
+   "country": "Canada",
+   "queries": [
+    "canada explained"
+   ],
+   "hits": [
+    {
+     "video_id": "-lUxRmld8M4",
+     "title": "The Invasion That Should Have Taken Upper Canada Before Noon: Queenston Heights, 1812",
+     "views": 195253,
+     "minutes": 24.9,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCubQzinsWMpp1bUR_mxseMA",
+   "channel": "LegalCam",
+   "name": "LegalCam",
+   "joined": "2026-09-09",
+   "subscribers": "1.21K",
+   "video_count": 48,
+   "total_views": 559332,
+   "country": "",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "ehl6KKZPlRo",
+     "title": "\u201cOver a Ticket?!\u201d \u2013 Defiant Driver Resists Arrest, Threatens Cops | Legal Analysis",
+     "views": 21170,
+     "minutes": 22.4,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCWpfmkIlHt66VG57Rfe1TyA",
+   "channel": "Factstalgia and Zarpado English",
+   "name": "Factstalgia",
+   "joined": "2026-09-02",
+   "subscribers": "2.47K",
+   "video_count": 32,
+   "total_views": 558792,
+   "country": "United States",
+   "queries": [
+    "what life was like in 1970s america"
+   ],
+   "hits": [
+    {
+     "video_id": "AUr99qffYuY",
+     "title": "1 HOUR of FACTS About Being a Kid in 1970 That Will Make You Cry",
+     "views": 60772,
+     "minutes": 55.5,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCOC4PvH9SYcgAgiTvhfoG0w",
+   "channel": "\u0420\u0430\u043d\u0433\u0438 \u0416\u0438\u0437\u043d\u0438",
+   "name": "\u0420\u0430\u043d\u0433\u0438 \u0416\u0438\u0437\u043d\u0438",
+   "joined": "2026-10-11",
+   "subscribers": "1.72K",
+   "video_count": 30,
+   "total_views": 555038,
+   "country": "United States",
+   "queries": [
+    "your life as every rank"
+   ],
+   "hits": [
+    {
+     "video_id": "Fk3Bz10hYWA",
+     "title": "Your Life at Every Rank of the Russian Empire's Table of Ranks",
+     "views": 247568,
+     "minutes": 25.7,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "6MKlaxIhoWw",
+     "title": "Your Life at Every Rank in the GRU",
+     "views": 136987,
+     "minutes": 23.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCiKres1JxVtJhW8up640dxA",
+   "channel": "Gord Wallace",
+   "name": "Gord Wallace",
+   "joined": "2026-10-23",
+   "subscribers": "2.72K",
+   "video_count": 16,
+   "total_views": 550018,
+   "country": "Canada",
+   "queries": [
+    "why canada is in trouble"
+   ],
+   "hits": [
+    {
+     "video_id": "Fly3XIC5PmU",
+     "title": "America Taxed Canada\u2019s Fish \u2014 Now Watch Who Just Bought It",
+     "views": 158072,
+     "minutes": 20.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2hRxnc91tqvo66tlckDDQQ",
+   "channel": "Every Outcome",
+   "name": "Every Outcome",
+   "joined": "2026-11-05",
+   "subscribers": "1.86K",
+   "video_count": 17,
+   "total_views": 548008,
+   "country": "United States",
+   "queries": [
+    "american civil war documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "g2wNU9opfQA",
+     "title": "Could the South Win the Civil War? I Ran 500,000 Simulations",
+     "views": 113176,
+     "minutes": 26.6,
+     "published": "4w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCxaH80P5oSzbEFlB5XXbPcw",
+   "channel": "Not For Long",
+   "name": "Not For Long",
+   "joined": "2026-11-25",
+   "subscribers": "247",
+   "video_count": 17,
+   "total_views": 524419,
+   "country": "",
+   "queries": [
+    "nfl players who"
+   ],
+   "hits": [
+    {
+     "video_id": "ofn3G2bnFD0",
+     "title": "NFL Players Who Went Broke: Where Are They Now?",
+     "views": 422261,
+     "minutes": 15.9,
+     "published": "2 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCCk5RQHZuUrfNVjLb68SYSw",
+   "channel": "Everything Questioned",
+   "name": "Everything Questioned",
+   "joined": "2026-10-08",
+   "subscribers": "2.42K",
+   "video_count": 22,
+   "total_views": 516645,
+   "country": "United States",
+   "queries": [
+    "cost of living in america"
+   ],
+   "hits": [
+    {
+     "video_id": "j0H01dCECJg",
+     "title": "They Said Prep for 90 Days  A Third of Americans Can't Pay $400 in Cash",
+     "views": 23043,
+     "minutes": 44.2,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCgqj9yYpM7BcQHAZ-adxOVw",
+   "channel": "Money History",
+   "name": "Money History",
+   "joined": "2026-10-21",
+   "subscribers": "2.63K",
+   "video_count": 9,
+   "total_views": 505941,
+   "country": "",
+   "queries": [
+    "richest families that own america"
+   ],
+   "hits": [
+    {
+     "video_id": "UHOpBU5EOVM",
+     "title": "The $164B Cargill Empire: The Only Family WALL STREET Can't Touch...",
+     "views": 248792,
+     "minutes": 29.0,
+     "published": "13d ago"
+    },
+    {
+     "video_id": "-Nsh5JqtcF4",
+     "title": "These Are The RICHEST Families That OWN America's Biggest Land Empires...",
+     "views": 64335,
+     "minutes": 26.5,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCwc31__g8PVxDt8jaIFRelA",
+   "channel": "STAR BY STAR",
+   "name": "STAR BY STAR",
+   "joined": "2026-10-27",
+   "subscribers": "3.44K",
+   "video_count": 11,
+   "total_views": 500158,
+   "country": "",
+   "queries": [
+    "american civil war documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "bSUhL25F2e8",
+     "title": "Tobacco, Cotton & Human | ECONOMY OF THE SLAVE SOUTH",
+     "views": 308508,
+     "minutes": 114.0,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "JPtfBdOMcB0",
+     "title": "MISSISSIPPI: Cotton Kings, the Devil's Crossroads and the Deadliest Fight for Freedom",
+     "views": 82573,
+     "minutes": 68.7,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "zepw559hTL8",
+     "title": "Life, Work, and Punishments | THE HARD LIFE OF SLAVES in the USA",
+     "views": 68975,
+     "minutes": 122.5,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCfacCGzrC5Ll96X7dIwgmnA",
+   "channel": "Navy Vanguard",
+   "name": "Navy Vanguard",
+   "joined": "2026-08-08",
+   "subscribers": "870",
+   "video_count": 48,
+   "total_views": 487758,
+   "country": "Romania",
+   "queries": [
+    "us navy aircraft carrier life"
+   ],
+   "hits": [
+    {
+     "video_id": "AV0ytxPgl5A",
+     "title": "1.3 Million Gallons in 3 Hours: How America\u2019s Largest Carrier Refuels at Sea",
+     "views": 25376,
+     "minutes": 20.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCM2cRk0VlJUqXNjUGuaPrLg",
+   "channel": "Declassified Cam and The Convict Cam",
+   "name": "Declassified Cam",
+   "joined": "2026-11-30",
+   "subscribers": "1.95K",
+   "video_count": 6,
+   "total_views": 481042,
+   "country": "",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "54r0wH0jTbw",
+     "title": "Welfare Check Uncovers Washington State Worst House Of HORRORS (Bodycam)",
+     "views": 465567,
+     "minutes": 26.4,
+     "published": "5 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCWTH7h6vuHywm5dHEHUEaAg",
+   "channel": "Beyond the Buzz",
+   "name": "Beyond the Buzz",
+   "joined": "2026-10-12",
+   "subscribers": "1.21K",
+   "video_count": 28,
+   "total_views": 476484,
+   "country": "",
+   "queries": [
+    "pickup truck history"
+   ],
+   "hits": [
+    {
+     "video_id": "-Tu1v_4IwRc",
+     "title": "REO Is Back: America\u2019s Oldest Truck Brand Has a $21,500 Truck. Here\u2019s the Catch",
+     "views": 385785,
+     "minutes": 24.6,
+     "published": "12d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC_Xr0YzxAFrhG32Di9BUFyA",
+   "channel": "Oklahoma Backstory and Iowa Backstory",
+   "name": "Oklahoma Backstory",
+   "joined": "2026-10-03",
+   "subscribers": "2.7K",
+   "video_count": 34,
+   "total_views": 475277,
+   "country": "United States",
+   "queries": [
+    "what happened to restaurant chain"
+   ],
+   "hits": [
+    {
+     "video_id": "ut8-Vihlkfs",
+     "title": "Why Nobody Wants to Eat at Sonic Anymore",
+     "views": 23495,
+     "minutes": 20.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCyDRHrPlNeWdV994E7JPrjg",
+   "channel": "Canadian Car Life",
+   "name": "Canadian Car Life",
+   "joined": "2026-10-02",
+   "subscribers": "1.6K",
+   "video_count": 32,
+   "total_views": 473750,
+   "country": "",
+   "queries": [
+    "why canada is in trouble"
+   ],
+   "hits": [
+    {
+     "video_id": "OD5B0WoFmbM",
+     "title": "Millions of Canadians Are OUTRAGED After BYD's Bombshell Announcement",
+     "views": 106345,
+     "minutes": 32.6,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCzZmwx0WBGh--XShlR29uBg",
+   "channel": "Crisis dividend and Once Richer",
+   "name": "Crisis dividend",
+   "joined": "2026-10-19",
+   "subscribers": "3.03K",
+   "video_count": 18,
+   "total_views": 467293,
+   "country": "Spain",
+   "queries": [
+    "canada explained"
+   ],
+   "hits": [
+    {
+     "video_id": "CulxkQyHUbQ",
+     "title": "Why Hormuz Just Filled Canada\u2019s $34 Billion Pipeline",
+     "views": 154154,
+     "minutes": 30.1,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "Y_uNB1iyUjA",
+     "title": "Why Canada Just Fast-Tracked a $44 Billion Second Pipeline",
+     "views": 25942,
+     "minutes": 31.8,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqQqlQGxGkWYs9BghKrFkXw",
+   "channel": "Bleeding Glory",
+   "name": "Bleeding Glory",
+   "joined": "2026-11-20",
+   "subscribers": "2.32K",
+   "video_count": 9,
+   "total_views": 462661,
+   "country": "United States",
+   "queries": [
+    "nfl players who"
+   ],
+   "hits": [
+    {
+     "video_id": "vz-DvWERJHA",
+     "title": "15 NFL Players Who Were Murdered \u2014 And What Happened to Their Killers",
+     "views": 211167,
+     "minutes": 67.2,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2iqJOnKUH2bI4BI8Wl11Rg",
+   "channel": "POV file",
+   "name": "POV file",
+   "joined": "2026-08-15",
+   "subscribers": "1.05K",
+   "video_count": 60,
+   "total_views": 426165,
+   "country": "United States",
+   "queries": [
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "gv-yW-D5Vcs",
+     "title": "POV Every Level of Becoming Richer Than Your Friends",
+     "views": 111225,
+     "minutes": 29.2,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCt9eguYOjKJFdDBhcZEahxA",
+   "channel": "OATH TRACKER",
+   "name": "OATH TRACKER",
+   "joined": "2026-10-15",
+   "subscribers": "258",
+   "video_count": 14,
+   "total_views": 423450,
+   "country": "",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "yoVqP7IsF1U",
+     "title": "Cop Laughed After Breaking a Man's Ankle. Then He Watched the Bodycam Under Oath",
+     "views": 24321,
+     "minutes": 22.2,
+     "published": "13d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCtnqLi8X1_Mu-B984AnwzFg",
+   "channel": "Oregon Reality",
+   "name": "Oregon Reality",
+   "joined": "2026-10-13",
+   "subscribers": "3K",
+   "video_count": 17,
+   "total_views": 417589,
+   "country": "Pakistan",
+   "queries": [
+    "small town america dying"
+   ],
+   "hits": [
+    {
+     "video_id": "us3FBiAKSak",
+     "title": "12 Oregon Towns Local Say Are Dying   And Why Nobody's Saving Them",
+     "views": 25251,
+     "minutes": 23.0,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCpqDFYnYITJ0l2rKtYYJpNQ",
+   "channel": "Canadian Fortunes",
+   "name": "Canadian Fortunes",
+   "joined": "2026-11-14",
+   "subscribers": "1.52K",
+   "video_count": 4,
+   "total_views": 412139,
+   "country": "Canada",
+   "queries": [
+    "richest families australia"
+   ],
+   "hits": [
+    {
+     "video_id": "_kHE1q2Tp6c",
+     "title": "The RICHEST ITALIAN & JEWISH Dynasties That OWN TORONTO\u2026One Turned CONCRETE Into $18B\u2026",
+     "views": 195069,
+     "minutes": 27.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC9IU6-VwswjTun0yyOyP0jA",
+   "channel": "Last Census",
+   "name": "Last Census",
+   "joined": "2026-10-27",
+   "subscribers": "1.77K",
+   "video_count": 12,
+   "total_views": 407079,
+   "country": "",
+   "queries": [
+    "most dangerous cities in america",
+    "small town america dying"
+   ],
+   "hits": [
+    {
+     "video_id": "IXwD2_stt_0",
+     "title": "11 Illinois Factory Towns That Died When the Plant Closed",
+     "views": 46452,
+     "minutes": 39.4,
+     "published": "3w ago"
+    },
+    {
+     "video_id": "avzqP5pRtiU",
+     "title": "10 Illinois Towns Where Locals Warn You: \"Don't Stop After Dark\"",
+     "views": 38794,
+     "minutes": 44.9,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCJc3_nB5nFwwHcnIW05J-sg",
+   "channel": "Dollar Report",
+   "name": "Dollar Report",
+   "joined": "2026-11-17",
+   "subscribers": "1.08K",
+   "video_count": 15,
+   "total_views": 402261,
+   "country": "",
+   "queries": [
+    "why americans stopped buying"
+   ],
+   "hits": [
+    {
+     "video_id": "eEOqQ7r3p0U",
+     "title": "Americans Have STOPPED Buying Soda And Big Brands Are Panicking",
+     "views": 272237,
+     "minutes": 48.4,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "c8l-xXpp1KE",
+     "title": "Nobody's Buying Beer Anymore, and the Giants of the Industry Are Freaking Out",
+     "views": 76069,
+     "minutes": 52.0,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3I3Cc2x4fKta3MlVTacixg",
+   "channel": "Canada Recharted",
+   "name": "Canada Recharted",
+   "joined": "2026-10-25",
+   "subscribers": "873",
+   "video_count": 20,
+   "total_views": 387691,
+   "country": "",
+   "queries": [
+    "canada housing crisis explained"
+   ],
+   "hits": [
+    {
+     "video_id": "p7vjYVUcSB0",
+     "title": "Why Vancouver Is Canada\u2019s Odd One Out",
+     "views": 24534,
+     "minutes": 20.7,
+     "published": "5d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCX_Ym5BPHfuNIMxYIq-b4eg",
+   "channel": "SkyDiscover",
+   "name": "SkyDiscover",
+   "joined": "2026-10-18",
+   "subscribers": "860",
+   "video_count": 8,
+   "total_views": 363791,
+   "country": "United States",
+   "queries": [
+    "canada explained"
+   ],
+   "hits": [
+    {
+     "video_id": "nfzkwyldKw4",
+     "title": "Every Airplane Manufacturer Explained in 22 Minutes",
+     "views": 41354,
+     "minutes": 22.5,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCOZMWxXK7ni10QEeEXrGz3g",
+   "channel": "Cop Lens",
+   "name": "Cop Lens",
+   "joined": "2026-08-28",
+   "subscribers": "951",
+   "video_count": 12,
+   "total_views": 361383,
+   "country": "United States",
+   "queries": [
+    "police interrogation documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "zfpwOrHC7S0",
+     "title": "Daughter Kills Mother, Then Pretended To Be Her For Months!",
+     "views": 349435,
+     "minutes": 30.0,
+     "published": "6 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCEwFF3uzYSEixZEJwLm067Q",
+   "channel": "Ontario Revealed",
+   "name": "Ontario Revealed",
+   "joined": "2026-11-16",
+   "subscribers": "1.05K",
+   "video_count": 13,
+   "total_views": 326587,
+   "country": "Canada",
+   "queries": [
+    "small town america dying"
+   ],
+   "hits": [
+    {
+     "video_id": "pEVxNUTdp6c",
+     "title": "10 Ontario Towns Locals Say Are Dying (And Why Nobody's Saving Them)",
+     "views": 60336,
+     "minutes": 32.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCWxm7nWVOW4masxsiQYaPWg",
+   "channel": "O'Shannassy's Dispatches from Collapse",
+   "name": "O&#39;Shannassy&#39;s Dispatches from Collapse",
+   "joined": "2026-10-15",
+   "subscribers": "2.14K",
+   "video_count": 29,
+   "total_views": 321545,
+   "country": "Australia",
+   "queries": [
+    "australia economy explained"
+   ],
+   "hits": [
+    {
+     "video_id": "wRJs_CmiKXw",
+     "title": "Former BlackRock Australia CEO Reveals The Most Mismanaged Economy In The World",
+     "views": 59220,
+     "minutes": 66.6,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCrft5lwwlZwOXvXllwNzyiA",
+   "channel": "Iowa Views",
+   "name": "Iowa Views",
+   "joined": "2026-11-15",
+   "subscribers": "1.67K",
+   "video_count": 6,
+   "total_views": 318708,
+   "country": "Pakistan",
+   "queries": [
+    "most dangerous cities in america"
+   ],
+   "hits": [
+    {
+     "video_id": "WFefaBhSPws",
+     "title": "10 Most Hated Iowa Towns \u2014 #3 Will Genuinely Shock You",
+     "views": 108097,
+     "minutes": 24.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCOgyCEZuRZqi2BvhnqxXI-g",
+   "channel": "Untold Washington",
+   "name": "Untold Washington",
+   "joined": "2026-11-09",
+   "subscribers": "532",
+   "video_count": 24,
+   "total_views": 313971,
+   "country": "Brazil",
+   "queries": [
+    "most dangerous cities in america"
+   ],
+   "hits": [
+    {
+     "video_id": "mDO8F5FcZ6Y",
+     "title": "12 Washington Towns So DANGEROUS Even Locals Stay Away After Dark!",
+     "views": 56794,
+     "minutes": 27.0,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCnNx-w98Kdx7oeCKUSCxzHw",
+   "channel": "3 Hours of Growing Up in America",
+   "name": "3 Hours of Growing Up in America",
+   "joined": "2026-10-28",
+   "subscribers": "1.41K",
+   "video_count": 10,
+   "total_views": 305209,
+   "country": "United States",
+   "queries": [
+    "what life was like in 1970s america"
+   ],
+   "hits": [
+    {
+     "video_id": "Zpc6KdGRrBU",
+     "title": "100 Things You Remember If You Grew Up Poor in 1960s and 1970s America (3 HOURS)",
+     "views": 73196,
+     "minutes": 176.7,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqGTHEx05BAy7hL35VlmgOQ",
+   "channel": "Gordon Reed",
+   "name": "Gordon Reed",
+   "joined": "2026-10-28",
+   "subscribers": "1.66K",
+   "video_count": 16,
+   "total_views": 304055,
+   "country": "",
+   "queries": [
+    "canada explained"
+   ],
+   "hits": [
+    {
+     "video_id": "Gn5QOtF-Og8",
+     "title": "Every Canadian Senior Must Do This Before December 31 Or Pay For It Until 2028",
+     "views": 125665,
+     "minutes": 23.8,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC0n45uOFmFbJyhmOvotyUHg",
+   "channel": "Grim Ledger",
+   "name": "Grim Ledger",
+   "joined": "2026-11-13",
+   "subscribers": "3.45K",
+   "video_count": 49,
+   "total_views": 301844,
+   "country": "Hungary",
+   "queries": [
+    "your life as every rank"
+   ],
+   "hits": [
+    {
+     "video_id": "167S6CPvl7I",
+     "title": "Your Life as an Imperial Guardsman | Warhammer 40K Animated Film",
+     "views": 171570,
+     "minutes": 66.3,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCzMz5c_puXuxpRpxdegEsMA",
+   "channel": "Justice Brief Files",
+   "name": "Justice Brief Files",
+   "joined": "2026-10-20",
+   "subscribers": "1.17K",
+   "video_count": 15,
+   "total_views": 299074,
+   "country": "",
+   "queries": [
+    "courtroom sentencing reaction"
+   ],
+   "hits": [
+    {
+     "video_id": "VDlF84nEcgM",
+     "title": "Judge Raquel WARNS Defendant of 99 Years\u2026 He STILL Rejects the 15-Year Deal!",
+     "views": 24920,
+     "minutes": 42.8,
+     "published": "3 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCctLBNAbT3_tKgKzRtYGD0g",
+   "channel": "Fourth Amendment Cam",
+   "name": "Fourth Amendment Cam",
+   "joined": "2026-10-10",
+   "subscribers": "1.18K",
+   "video_count": 35,
+   "total_views": 290085,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "CWC1x9ELWgY",
+     "title": "\"I'm Not Getting In Without A Lawyer!\" \u2014 Dunkin' Donuts DUI Suspect Standoff Backfires",
+     "views": 40097,
+     "minutes": 25.8,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCZ5lg8P0YXMPhm7qLeC0Jgg",
+   "channel": "Prairie Tales",
+   "name": "Prairie Tales",
+   "joined": "2026-11-22",
+   "subscribers": "841",
+   "video_count": 9,
+   "total_views": 281458,
+   "country": "United States",
+   "queries": [
+    "abandoned places in america"
+   ],
+   "hits": [
+    {
+     "video_id": "4HfpBybMRhY",
+     "title": "Abandoned by Her Husband, She Inherited a Cabin \u2014 Someone Was Living Inside | Full Drama Film",
+     "views": 40312,
+     "minutes": 34.0,
+     "published": "1d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC9veCJJojn2r-z_gLDwjvnw",
+   "channel": "Inside the Ranks Canada",
+   "name": "Inside the Ranks Canada",
+   "joined": "2026-11-15",
+   "subscribers": "945",
+   "video_count": 19,
+   "total_views": 280067,
+   "country": "Canada",
+   "queries": [
+    "why canada is in trouble"
+   ],
+   "hits": [
+    {
+     "video_id": "W6zv4dfFZw0",
+     "title": "What the First 24 Hours at Canada's Last Military Prison Do to a Convicted Soldier",
+     "views": 37654,
+     "minutes": 32.4,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCPQcWzHNWoVSC2tw3w2srYw",
+   "channel": "The Aisle Report",
+   "name": "The Aisle Report",
+   "joined": "2026-08-01",
+   "subscribers": "1.38K",
+   "video_count": 34,
+   "total_views": 279618,
+   "country": "Canada",
+   "queries": [
+    "walmart is changing"
+   ],
+   "hits": [
+    {
+     "video_id": "Mhvg4HgLqeQ",
+     "title": "12 BIG CHANGES Coming To Walmart In 2027! What Shoppers Need to Know",
+     "views": 95826,
+     "minutes": 20.5,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCAit4miJU_YKVH9X_-Ev3Vw",
+   "channel": "Arrest Camera Files",
+   "name": "Arrest Camera Files",
+   "joined": "2026-10-24",
+   "subscribers": "1.37K",
+   "video_count": 35,
+   "total_views": 273289,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "Q-DAkapDPSE",
+     "title": "Scammers Target 100-Year-Old Woman for $10,000 and Claim \"I'm Waiting for My Ride\"",
+     "views": 129417,
+     "minutes": 27.7,
+     "published": "4 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLVrVQVEV1QIBYt7bRo-hSA",
+   "channel": "Knighted Fortunes",
+   "name": "Knighted Fortunes",
+   "joined": "2026-10-25",
+   "subscribers": "1.06K",
+   "video_count": 12,
+   "total_views": 270454,
+   "country": "United States",
+   "queries": [
+    "richest families australia"
+   ],
+   "hits": [
+    {
+     "video_id": "S4K8rXAzVjo",
+     "title": "These Are The RICHEST Families That OWN Australia\u2019s Biggest CATTLE STATIONS..More Land Than Portugal",
+     "views": 85354,
+     "minutes": 16.1,
+     "published": "2 weeks ago"
+    },
+    {
+     "video_id": "HEU3k9YkgjY",
+     "title": "These Are The RICHEST Families That OWN PERTH...One Woman Owns More Land Than BELGIUM",
+     "views": 81861,
+     "minutes": 21.7,
+     "published": "7d ago"
+    },
+    {
+     "video_id": "XyF7YPU4q_k",
+     "title": "These Are The RICHEST Families That OWN QUEENSLAND...One Turned RUBBISH Into BILLIONS",
+     "views": 65459,
+     "minutes": 21.8,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "mYKtRrqlcQc",
+     "title": "These Are The RICHEST MALAYSIAN Families In Australia...One Taxi Driver Built A CITY",
+     "views": 29651,
+     "minutes": 22.8,
+     "published": "12d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCzDSjTtUYPemIQ_8vv4XzHg",
+   "channel": "Brandon Explains",
+   "name": "Brandon Explains",
+   "joined": "2026-11-13",
+   "subscribers": "1.78K",
+   "video_count": 10,
+   "total_views": 263767,
+   "country": "United States",
+   "queries": [
+    "cost of living in america"
+   ],
+   "hits": [
+    {
+     "video_id": "0NC8ZTdbHNw",
+     "title": "SADLY! Americans Are BREAKING DOWN as the Cost of Living Becomes Unbearable!",
+     "views": 99310,
+     "minutes": 38.1,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCFyEIw_XZ2m8Z-Qc4sRvcDw",
+   "channel": "The Lunch Pail Years",
+   "name": "The Lunch Pail Years",
+   "joined": "2026-10-18",
+   "subscribers": "1.37K",
+   "video_count": 21,
+   "total_views": 263431,
+   "country": "United States",
+   "queries": [
+    "us navy aircraft carrier life"
+   ],
+   "hits": [
+    {
+     "video_id": "t0RWKqlcDn8",
+     "title": "What Life Aboard a 1960s Navy \"Tin Can\" Was Really Like",
+     "views": 30853,
+     "minutes": 39.8,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC8YYXWrOScimjrW7vsoosmA",
+   "channel": "SGLabelExposed",
+   "name": "SGLabelExposed",
+   "joined": "2026-08-22",
+   "subscribers": "900",
+   "video_count": 24,
+   "total_views": 258170,
+   "country": "Brazil",
+   "queries": [
+    "food brands to avoid"
+   ],
+   "hits": [
+    {
+     "video_id": "gZ8nO0WPhZA",
+     "title": "7 Singapore Milk Brands to AVOID And 3 That Are ACTUALLY Real Milk",
+     "views": 150103,
+     "minutes": 29.2,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCoOd-7d-5o7fKl6fXjVcNLw",
+   "channel": "Meniology",
+   "name": "Meniology",
+   "joined": "2026-09-28",
+   "subscribers": "1.06K",
+   "video_count": 12,
+   "total_views": 256716,
+   "country": "United States",
+   "queries": [
+    "why americans are broke"
+   ],
+   "hits": [
+    {
+     "video_id": "jt01sTvCNSg",
+     "title": "How American Men BROKE Modern Feminism",
+     "views": 71748,
+     "minutes": 23.8,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCztgR16Idr8_UcuQOAMsDgQ",
+   "channel": "Dead Badge and 2 more",
+   "name": "Dead Badge",
+   "joined": "2026-10-01",
+   "subscribers": "1.06K",
+   "video_count": 25,
+   "total_views": 254521,
+   "country": "United States",
+   "queries": [
+    "pickup truck history"
+   ],
+   "hits": [
+    {
+     "video_id": "Jet6OamrHhs",
+     "title": "The Fascinating Story of the Chevy S-10: GM's Little Truck That Took Over America",
+     "views": 22393,
+     "minutes": 34.2,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCr4UwgEKSwwbtl6kLua3L-w",
+   "channel": "DUI Bodycam Review",
+   "name": "DUI Bodycam Review",
+   "joined": "2026-10-10",
+   "subscribers": "1.92K",
+   "video_count": 54,
+   "total_views": 250836,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "6v3MaleknY4",
+     "title": "Woman Locks Car Doors and Calls 911 on Police Before Window Shatters: \"The Car Ain't Driving Man!\"",
+     "views": 20496,
+     "minutes": 23.0,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCNeLkokstjKedicbVEP5cBg",
+   "channel": "Texan Heritage ",
+   "name": "Texan Heritage ",
+   "joined": "2026-08-10",
+   "subscribers": "596",
+   "video_count": 23,
+   "total_views": 230079,
+   "country": "United States",
+   "queries": [
+    "who owns america's farmland"
+   ],
+   "hits": [
+    {
+     "video_id": "HN8djjWf4cQ",
+     "title": "The Billionaire Who Quietly Became America's Biggest Farmland Owner",
+     "views": 67800,
+     "minutes": 13.9,
+     "published": "2 months ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCI7lR0b575xJHkBTjrKhEcA",
+   "channel": "Milo Measures",
+   "name": "Milo Measures",
+   "joined": "2026-08-26",
+   "subscribers": "1.24K",
+   "video_count": 14,
+   "total_views": 228565,
+   "country": "Netherlands",
+   "queries": [
+    "us navy aircraft carrier life"
+   ],
+   "hits": [
+    {
+     "video_id": "ySkKC2YrS-Y",
+     "title": "Your Life at Every Level of Buying a 1\u00a2 Aircraft Carrier",
+     "views": 23907,
+     "minutes": 22.7,
+     "published": "12d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC9YHXV7NxyB-Z9pun-BJctA",
+   "channel": "British Money Map",
+   "name": "British Money Map",
+   "joined": "2026-10-31",
+   "subscribers": "1.17K",
+   "video_count": 6,
+   "total_views": 221792,
+   "country": "United Kingdom",
+   "queries": [
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "yxRAUuHLCqg",
+     "title": "Your Life at Every Level of Living Off-Grid on a \u00a331K Plot in Britain",
+     "views": 136187,
+     "minutes": 30.6,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLRlvw-ZCAkZNflfPFNIoIw",
+   "channel": "Templar Reports",
+   "name": "Templar Reports",
+   "joined": "2026-09-27",
+   "subscribers": "2.4K",
+   "video_count": 80,
+   "total_views": 220136,
+   "country": "",
+   "queries": [
+    "what happened to british high street"
+   ],
+   "hits": [
+    {
+     "video_id": "jzYTwr8wiF8",
+     "title": "Luton needs Restore Britain  #restore #fyp",
+     "views": 22509,
+     "minutes": 35.4,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCQjIh5c2lvdPC0aiZ6A3BFQ",
+   "channel": "Nobody Wrote You Down",
+   "name": "Nobody Wrote You Down",
+   "joined": "2026-09-12",
+   "subscribers": "551",
+   "video_count": 19,
+   "total_views": 218316,
+   "country": "Australia",
+   "queries": [
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "2GlvwhcCTCM",
+     "title": "Your Life at Every Level of Shoplifting ($4 to $20M)",
+     "views": 151888,
+     "minutes": 13.1,
+     "published": "1 month ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC2M4hGYezcw0meR1hGtbW8Q",
+   "channel": "American Navy Life Remembered",
+   "name": "American Navy Life Remembered",
+   "joined": "2026-10-16",
+   "subscribers": "906",
+   "video_count": 16,
+   "total_views": 213063,
+   "country": "United States",
+   "queries": [
+    "us navy aircraft carrier life"
+   ],
+   "hits": [
+    {
+     "video_id": "G7UHFYZHb_I",
+     "title": "25 Unwritten Rules Sailors Learned the Hard Way on a 1960s U.S. Navy Destroyer",
+     "views": 48756,
+     "minutes": 40.6,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqxC2Qp7TtPFNuw21CL2Sgg",
+   "channel": "Dora",
+   "name": "Dora",
+   "joined": "2026-11-01",
+   "subscribers": "590",
+   "video_count": 36,
+   "total_views": 202258,
+   "country": "United States",
+   "queries": [
+    "why americans stopped buying"
+   ],
+   "hits": [
+    {
+     "video_id": "1tU0Hbxc3_Y",
+     "title": "Millions of Americans Have STOPPED Buying Chips and Snacks \u2014 The Reason Will SHOCK You!",
+     "views": 29728,
+     "minutes": 15.2,
+     "published": "11 days ago"
+    },
+    {
+     "video_id": "7fOLByBT87k",
+     "title": "Millions of Americans Have STOPPED Buying Coffee \u2014 The Reason Will SHOCK You!",
+     "views": 28432,
+     "minutes": 21.7,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCvTYsXtLPmjum7lZ_p81zEg",
+   "channel": "War Machines Explained and The America We Remember",
+   "name": "War Machines Explained",
+   "joined": "2026-10-26",
+   "subscribers": "427",
+   "video_count": 9,
+   "total_views": 189535,
+   "country": "United States",
+   "queries": [
+    "every fighter jet explained"
+   ],
+   "hits": [
+    {
+     "video_id": "uoONp2F2Gv8",
+     "title": "How the V-1 Pulsejet Engine Actually Worked",
+     "views": 94958,
+     "minutes": 27.1,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCWsw1yI48Mle5Th-gCRa_lA",
+   "channel": "Prepper Daily News",
+   "name": "Prepper Daily News",
+   "joined": "2026-10-22",
+   "subscribers": "395",
+   "video_count": 17,
+   "total_views": 180107,
+   "country": "",
+   "queries": [
+    "why americans stopped buying"
+   ],
+   "hits": [
+    {
+     "video_id": "rSRY4yZQukQ",
+     "title": "Candies Aren't Selling Anymore and America's Candy Giants Are PANICKING",
+     "views": 44592,
+     "minutes": 46.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCKRKnOjdIS_qT1uC4shvsZg",
+   "channel": "Every Level",
+   "name": "Every Level",
+   "joined": "2026-11-16",
+   "subscribers": "366",
+   "video_count": 17,
+   "total_views": 176086,
+   "country": "United States",
+   "queries": [
+    "how much truck drivers really make",
+    "what it's like to work on an oil rig"
+   ],
+   "hits": [
+    {
+     "video_id": "koIdfLS_QF4",
+     "title": "Your Life at Every Level of Becoming a Trucker at 52",
+     "views": 66048,
+     "minutes": 25.9,
+     "published": "2w ago"
+    },
+    {
+     "video_id": "HuRTd3mcV4U",
+     "title": "Your Life at Every Level of Working the North Dakota Oil Boom",
+     "views": 30817,
+     "minutes": 26.3,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCjG-HC-d3tmZfdiNhXGmmXA",
+   "channel": "Royals Dark Truth",
+   "name": "Royals Dark Truth",
+   "joined": "2026-10-22",
+   "subscribers": "479",
+   "video_count": 15,
+   "total_views": 174416,
+   "country": "",
+   "queries": [
+    "royal family documentary"
+   ],
+   "hits": [
+    {
+     "video_id": "6dEl1F89UPE",
+     "title": "20 Most Shocking Secrets Hidden By Europe's Royal Families",
+     "views": 97853,
+     "minutes": 45.5,
+     "published": "1mo ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC761If970AvDC8voZEoeemA",
+   "channel": "Charlie New York",
+   "name": "Charlie New York",
+   "joined": "2026-10-24",
+   "subscribers": "907",
+   "video_count": 18,
+   "total_views": 160831,
+   "country": "",
+   "queries": [
+    "small town america dying"
+   ],
+   "hits": [
+    {
+     "video_id": "zS8lp0mU_nI",
+     "title": "15 Hudson Valley Towns That Are Slowly Dying (And Why)",
+     "views": 94493,
+     "minutes": 26.9,
+     "published": "11d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC_sH-rGAoeH6u5xv3psuLHw",
+   "channel": "Dead Car",
+   "name": "CarLore",
+   "joined": "2026-09-09",
+   "subscribers": "1.48K",
+   "video_count": 13,
+   "total_views": 145768,
+   "country": "United States",
+   "queries": [
+    "what happened to american car brand"
+   ],
+   "hits": [
+    {
+     "video_id": "grQs4OBZG58",
+     "title": "The 10 Rarest American Cars You Weren't Supposed to See",
+     "views": 92897,
+     "minutes": 20.6,
+     "published": "10d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCXGb3TO5HVjgVX1uj5BE7Vg",
+   "channel": "Bianca Pereira",
+   "name": "Bianca Pereira",
+   "joined": "2026-09-07",
+   "subscribers": "580",
+   "video_count": 10,
+   "total_views": 138361,
+   "country": "",
+   "queries": [
+    "why australia is empty"
+   ],
+   "hits": [
+    {
+     "video_id": "TaPkRVFb8q0",
+     "title": "13 Western Australia Towns Where Brand New Homes Are Sitting EMPTY 2026",
+     "views": 20974,
+     "minutes": 23.6,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCD5kWS3dbBQ8fp5aSIM9jJA",
+   "channel": "Danish Future",
+   "name": "Danish Future",
+   "joined": "2026-11-21",
+   "subscribers": "800",
+   "video_count": 14,
+   "total_views": 131942,
+   "country": "",
+   "queries": [
+    "why this american brand failed"
+   ],
+   "hits": [
+    {
+     "video_id": "LW1OwLYdNGs",
+     "title": "Denmark Just Built What Google and IBM Feared Most",
+     "views": 72992,
+     "minutes": 21.1,
+     "published": "4d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCY997hQaqqOhkBBv2RAUkng",
+   "channel": "BunniVerse World",
+   "name": "BunniVerse World",
+   "joined": "2026-08-15",
+   "subscribers": "1.1K",
+   "video_count": 3,
+   "total_views": 129606,
+   "country": "United States",
+   "queries": [
+    "your life as every rank"
+   ],
+   "hits": [
+    {
+     "video_id": "Ri7nInCdV5c",
+     "title": "S-Rank Dungeon \u00b7 Anomaly Dungeon \u00b7 Dungeon System \u00b7 Chinese Donghua \u00b7 Dungeon Survival",
+     "views": 122875,
+     "minutes": 93.1,
+     "published": "9d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC0CiYWMuujfIII5T1DvuOGQ",
+   "channel": "Offroad Oddity Archive",
+   "name": "Offroad Oddity Archive",
+   "joined": "2026-10-12",
+   "subscribers": "475",
+   "video_count": 12,
+   "total_views": 121752,
+   "country": "United States",
+   "queries": [
+    "pickup truck history"
+   ],
+   "hits": [
+    {
+     "video_id": "XuhXdSN_jVY",
+     "title": "Walker Evans Revived His Old Dodge With a 400-HP LS3 \u2014 Then Returned to Class 8 Racing",
+     "views": 34782,
+     "minutes": 43.0,
+     "published": "11d ago"
+    },
+    {
+     "video_id": "6MqFCxC7Snc",
+     "title": "Herbst Put a Big-Block Ford V8 in the Land Shark \u2014 Then Changed Class 1 Desert Racing",
+     "views": 25154,
+     "minutes": 42.2,
+     "published": "12d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC90zJawkHAiP-ESU2wXgODw",
+   "channel": "America In Transition",
+   "name": "America In Transition",
+   "joined": "2026-11-27",
+   "subscribers": "803",
+   "video_count": 9,
+   "total_views": 119011,
+   "country": "United States",
+   "queries": [
+    "walmart is changing"
+   ],
+   "hits": [
+    {
+     "video_id": "uQxGinXpuvw",
+     "title": "Walmart Shoppers Are FURIOUS \u2014 The Price On The Shelf Is No Longer The Price You Pay",
+     "views": 74905,
+     "minutes": 28.6,
+     "published": "5d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC45KxsV7oUw7Y6nkOIUp8Sg",
+   "channel": "Morris Explains",
+   "name": "Morris Explains",
+   "joined": "2026-09-19",
+   "subscribers": "546",
+   "video_count": 47,
+   "total_views": 112447,
+   "country": "United States",
+   "queries": [
+    "cost of living in america"
+   ],
+   "hits": [
+    {
+     "video_id": "H28xy7oku6Y",
+     "title": "Your Life at Every Level of Living Without a Car in America",
+     "views": 70242,
+     "minutes": 20.1,
+     "published": "2 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCM0TnxIo5a1nYDcAr60CGMA",
+   "channel": "Full Throttle Pursuit",
+   "name": "Full Throttle Pursuit",
+   "joined": "2026-10-30",
+   "subscribers": "1.16K",
+   "video_count": 33,
+   "total_views": 107441,
+   "country": "United States",
+   "queries": [
+    "police bodycam legal analysis"
+   ],
+   "hits": [
+    {
+     "video_id": "sIpuuXexDnE",
+     "title": "\"I'm Gonna Sue Y'all!\" Driver With Open Container Insists She's Sober Through 4 Roadside Tests",
+     "views": 29861,
+     "minutes": 21.5,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCIXmK6Gswi0hKF9XUGDXrug",
+   "channel": "Hard Economy",
+   "name": "Hard Economy",
+   "joined": "2026-11-08",
+   "subscribers": "87",
+   "video_count": 10,
+   "total_views": 103856,
+   "country": "Chile",
+   "queries": [
+    "why americans stopped buying"
+   ],
+   "hits": [
+    {
+     "video_id": "r8VqTdqQdRc",
+     "title": "Why Americans Quit Buying Soda \u2014 Pepsi Is Now Panicking",
+     "views": 101682,
+     "minutes": 21.8,
+     "published": "8d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UClPsAhd-CAubjiV6AWu0F9w",
+   "channel": "Kiwi Science Report",
+   "name": "Kiwi Science Report",
+   "joined": "2026-11-06",
+   "subscribers": "433",
+   "video_count": 14,
+   "total_views": 103637,
+   "country": "Brazil",
+   "queries": [
+    "malls dying across america"
+   ],
+   "hits": [
+    {
+     "video_id": "JFSn95XELis",
+     "title": "Malls Are DYING Across New Zealand\u2026And the Retail Collapse Has Already Begun",
+     "views": 42912,
+     "minutes": 31.2,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCyIikye2FnuWaNO6LpXELdA",
+   "channel": "Robert Uncovers",
+   "name": "Robert Uncovers",
+   "joined": "2026-09-17",
+   "subscribers": "679",
+   "video_count": 5,
+   "total_views": 94792,
+   "country": "United States",
+   "queries": [
+    "why americans are broke"
+   ],
+   "hits": [
+    {
+     "video_id": "Y93Pfr2kUvM",
+     "title": "Watch People Go BROKE Paying Rent and Move Into Hotels Instead",
+     "views": 45931,
+     "minutes": 37.0,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCzG-qD5M0Ojw9Sn1lNTYIEg",
+   "channel": "CANADA UNDERWORLD  and Let\u2019s Talk Crime",
+   "name": "CANADA UNDERWORLD ",
+   "joined": "2026-10-30",
+   "subscribers": "511",
+   "video_count": 14,
+   "total_views": 93232,
+   "country": "Spain",
+   "queries": [
+    "why canada is in trouble"
+   ],
+   "hits": [
+    {
+     "video_id": "MUcQL9Upioc",
+     "title": "The Bacon Brothers: Canada\u2019s Most Dangerous Crime Family",
+     "views": 47847,
+     "minutes": 26.3,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCTGC1AkKScpmSIRcBZHIpRg",
+   "channel": "DeepHaul Discovery",
+   "name": "DeepHaul Discovery",
+   "joined": "2026-11-01",
+   "subscribers": "221",
+   "video_count": 12,
+   "total_views": 92314,
+   "country": "United States",
+   "queries": [
+    "why americans stopped buying"
+   ],
+   "hits": [
+    {
+     "video_id": "cYCQvXVimac",
+     "title": "Why America Stopped Eating Gulf Shrimp \u2013 The Vietnamese Shrimpers Who Survived Everything",
+     "views": 82935,
+     "minutes": 20.2,
+     "published": "7d ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCTMmlTjydkgT2BD_rBXDj6w",
+   "channel": "CurioSapiens US",
+   "name": "CurioSapiens US",
+   "joined": "2026-10-14",
+   "subscribers": "298",
+   "video_count": 6,
+   "total_views": 80550,
+   "country": "Dominican Republic",
+   "queries": [
+    "what if hypothetical"
+   ],
+   "hits": [
+    {
+     "video_id": "oSUTxmuzr40",
+     "title": "What would happen if the 100-megaton Tsar Bomba fell on Washington?",
+     "views": 52545,
+     "minutes": 33.9,
+     "published": "3w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCdkHf9xsphlBlFMQdha73og",
+   "channel": "Court 24X",
+   "name": "Court 24X",
+   "joined": "2026-11-14",
+   "subscribers": "263",
+   "video_count": 13,
+   "total_views": 77131,
+   "country": "",
+   "queries": [
+    "courtroom sentencing reaction"
+   ],
+   "hits": [
+    {
+     "video_id": "H__5ylTV6h4",
+     "title": "He Stole Cop Guns at 18\u2026 Then Told the Judge \u201cI Was Just Young and Dumb\u201d",
+     "views": 24036,
+     "minutes": 50.7,
+     "published": "3 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCdv7bHZEkh_P8mL-2BDOoNg",
+   "channel": "Tier by Tier",
+   "name": "Tier by Tier",
+   "joined": "2026-10-31",
+   "subscribers": "120",
+   "video_count": 18,
+   "total_views": 70784,
+   "country": "",
+   "queries": [
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "ZZqBQk6AeIw",
+     "title": "Your Life at Every Level of Quitting a $68,000 Job for Uber",
+     "views": 25816,
+     "minutes": 23.6,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCaFsD3M2nVoLInsFwgeEiqA",
+   "channel": "Black Coffee Economics",
+   "name": "Black Coffee Economics",
+   "joined": "2026-11-13",
+   "subscribers": "233",
+   "video_count": 8,
+   "total_views": 67184,
+   "country": "United States",
+   "queries": [
+    "why americans stopped buying"
+   ],
+   "hits": [
+    {
+     "video_id": "YQNIg8YJR2g",
+     "title": "Who Will Buy $71,000 Trucks If the Middle Class Can\u2019t Afford Them?",
+     "views": 47511,
+     "minutes": 33.4,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCRqiaENtxVAiqfPdgOwzERQ",
+   "channel": "Fill Your Pantry USA",
+   "name": "Fill Your Pantry USA",
+   "joined": "2026-09-30",
+   "subscribers": "356",
+   "video_count": 23,
+   "total_views": 66826,
+   "country": "",
+   "queries": [
+    "why americans stopped buying"
+   ],
+   "hits": [
+    {
+     "video_id": "Q2a-HZ1Mlqo",
+     "title": "Americans Are SUDDENLY Walking Away From WALMART, and Retailers Are Panicking",
+     "views": 34254,
+     "minutes": 58.9,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCfNvD1vJHm4IHLy9_5QocBA",
+   "channel": "The Car Ledger",
+   "name": "The Car Ledger",
+   "joined": "2026-10-07",
+   "subscribers": "219",
+   "video_count": 17,
+   "total_views": 59965,
+   "country": "",
+   "queries": [
+    "what happened to american car brand"
+   ],
+   "hits": [
+    {
+     "video_id": "qiOXiJhlaCM",
+     "title": "Why Are All Cars Gray Now? (It's Not an Accident)",
+     "views": 54537,
+     "minutes": 11.2,
+     "published": "1 day ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCLWZxZEVea4Zh6PtXaDlR4w",
+   "channel": "Scott & Jean: Our Life in the Philippines",
+   "name": "Scott &amp; Jean: Our Life in the Philippines",
+   "joined": "2026-09-23",
+   "subscribers": "382",
+   "video_count": 23,
+   "total_views": 58765,
+   "country": "United States",
+   "queries": [
+    "cost of living in america"
+   ],
+   "hits": [
+    {
+     "video_id": "Q54W3WczfAA",
+     "title": "American Moves to the Philippines: How He Paid Off 80% of His Debt in Just 1 Year!",
+     "views": 35665,
+     "minutes": 21.5,
+     "published": "3 weeks ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC3dSt66doDNjRXbsbBAJn3w",
+   "channel": "Meck POV Guy",
+   "name": "Meck POV Guy",
+   "joined": "2026-09-19",
+   "subscribers": "191",
+   "video_count": 14,
+   "total_views": 54472,
+   "country": "United States",
+   "queries": [
+    "your life at every level"
+   ],
+   "hits": [
+    {
+     "video_id": "u-vSA0y5g94",
+     "title": "Your Life at Every Level of Living in a Remote Forest Cabin",
+     "views": 39289,
+     "minutes": 34.6,
+     "published": "5 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCeMgZhQFygVMz2kTvgncLQw",
+   "channel": "JASON NEWS",
+   "name": "JASON NEWS",
+   "joined": "2026-11-14",
+   "subscribers": "105",
+   "video_count": 20,
+   "total_views": 47937,
+   "country": "",
+   "queries": [
+    "what happened to restaurant chain"
+   ],
+   "hits": [
+    {
+     "video_id": "QRy1wEhh5Qw",
+     "title": "America\u2019s $1.5 Trillion Restaurant Industry Is Falling Apart \u2014 And Nobody Can Save It",
+     "views": 21766,
+     "minutes": 26.7,
+     "published": "2w ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UClcBUa4jpJAhPWIAHjbuo1w",
+   "channel": "Beyond Debate ",
+   "name": "Beyond Debate ",
+   "joined": "2026-11-16",
+   "subscribers": "38",
+   "video_count": 29,
+   "total_views": 37458,
+   "country": "",
+   "queries": [
+    "cost of living in america"
+   ],
+   "hits": [
+    {
+     "video_id": "XCc0pSwtREc",
+     "title": "Watch Americans INSTANTLY Regret Moving to Texas for Cheaper Living",
+     "views": 26000,
+     "minutes": 22.7,
+     "published": "7 days ago"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCqVMYl5u9JhzoN9mzF3owKw",
+   "channel": "Lost History",
+   "name": "Lost History",
+   "joined": "2026-11-04",
+   "subscribers": "200",
+   "video_count": 14,
+   "total_views": 26444,
+   "country": "United States",
+   "queries": [
+    "why britain is poor"
+   ],
+   "hits": [
+    {
+     "video_id": "hXwE6hBGL8k",
+     "title": "Why Did Singapore Get Rich While Jamaica Stayed Poor? In 34 Minutes",
+     "views": 23335,
+     "minutes": 34.0,
+     "published": "4w ago"
+    }
+   ]
+  }
+ ]
+}

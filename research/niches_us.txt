@@ -1,0 +1,15 @@
+# Clusters found in the US/UK/Canada/Australia winners scan. Used by hit_rate.py.
+US consumer economy | kw: americans, america's, america is, stopped buying, cost of living, can't afford, going broke, malls, retail, walmart, restaurant chain, shoppers, middle class | why americans stopped buying | americans can't afford | cost of living in america | malls dying across america | walmart shoppers | restaurant chains closing | americans are going broke | retail collapse america
+Dying and hated towns by state or province | kw: towns, town\b, cities that, counties, places to live, neighborhoods | towns that are slowly dying | most hated towns | most dangerous towns locals | factory towns that died | worst places to live in | small town america dying | ontario towns
+Every X explained | kw: every .{2,40} explained, all \d+ .{2,40} explained, explained in \d+ minutes | every explained | every type explained | every us army explained | every house style explained | every rank explained | every color explained
+Your life at every level | kw: every level, every rank, your life as, your life at, at each level | your life at every level | your life as every rank | at every level of | your life as
+What if hypotheticals | kw: what if | what if hypothetical | what if every | what if you | what if the world
+Canada stories | kw: canada, canadian, ontario, alberta, toronto, quebec, vancouver, british columbia, carney, cpp\b | canada explained | why canada | canada economy | canadian seniors | ontario towns | canada history documentary | canada military
+Britain stories | kw: britain, british, brits, uk\b, england, english towns, london | why britain | brits are | uk explained | british towns dying | uk economy explained | british history documentary
+Australia stories | kw: australia, aussie, sydney, melbourne, queensland, perth | why australia | australia explained | australian towns | australia economy explained | richest families australia
+Police bodycam and interrogation | kw: bodycam, police, cop\b, cops, arrest, interrogat, officer, has no idea, welfare check | police bodycam | police interrogation | has no idea police | police bodycam legal analysis | welfare check bodycam
+Food brands to avoid | kw: brands to avoid, to avoid, brands in, brands that | food brands to avoid | brands to avoid | bread brands to avoid | coffee brands to avoid
+Richest families and dynasties | kw: richest, dynast, families that own, fortunes, billionaire famil | richest families that own | richest families in | old money families | who owns
+NFL and NBA lists | kw: nfl, nba | nfl players who | nba players who | nfl stars who lost | nba legends
+Social Security and seniors | kw: social security, seniors, retire, medicare, born before | social security changes | seniors must know | retirement mistakes | medicare changes
+US history from archive film | kw: 19\d\d, 18\d\d, civil war, ww2, wwii, vietnam, president, real footage, army, navy, marines | american history documentary | real footage documentary | american civil war documentary | us presidents history | vietnam war real footage
