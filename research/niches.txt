@@ -1,0 +1,37 @@
+# label | search query | second query. Used by hit_rate.py.
+WW2 history | ww2 documentary | what german soldiers thought
+Cold War and Vietnam | cold war documentary | vietnam war documentary
+Ancient and medieval history | roman empire documentary | medieval life documentary
+Entire history of X | the entire history of | complete history explained
+History for sleep | boring history for sleep | history to fall asleep to
+Bible stories | bible stories explained | bible documentary
+Mythology | mythology explained | greek mythology stories
+Shipwrecks and sea survival | shipwreck documentary | survival at sea true story
+Disasters and air crashes | disaster documentary | air crash investigation
+True crime | true crime documentary | missing person case solved
+Bodycam and court | bodycam documentary | courtroom sentencing documentary
+Scary stories | true scary stories | horror stories narrated
+Wildlife | wildlife documentary | animal documentary
+Ocean and deep sea | deep sea documentary | ocean documentary
+Space | space documentary | universe documentary
+Science explained | science explained documentary | physics explained
+Engineering and megaprojects | megaprojects explained | how it's made factory
+Life inside machines and jobs | life inside the world's biggest | what it's like to work on
+Business rise and fall | the rise and fall of documentary | business documentary
+Economy and finance news | economy explained | financial crisis explained
+Personal finance | personal finance explained | how to invest for beginners
+Geopolitics | geopolitics explained | why this country is collapsing
+Africa documentaries | africa documentary | african history documentary
+Geography | geography explained | why nobody lives here
+Psychology and stoicism | dark psychology | stoicism
+Philosophy | philosophy explained | carl jung explained
+Advice for seniors | advice for over 60 | retirement psychology explained
+Celebrity and Hollywood stories | old hollywood stories | the tragic story of
+Music artist stories | music documentary | the story of the band
+Football (soccer) stories | football documentary | football legend story
+American sports stories | nba documentary | nfl documentary
+Cars | car documentary | car history
+Tech and AI | tech documentary | ai explained
+Gaming | video game documentary | game lore explained
+Movie and TV recaps | movie recap | full series recap
+Sci-fi and revenge story narration | hfy sci-fi story | revenge story narrated
